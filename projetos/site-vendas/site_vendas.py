@@ -44,7 +44,7 @@ if botao_cadastrar:
         st.error("A quantidade deve ser maior que zero.")
     else:
         # Criar uma nova venda
-        nova_venda = [data, vendedor, produto, valor, quantidade]
+        nova_venda = [data, vendedor, produto, quantidade, valor]
 
         # Encontrar a próxima linha disponível
         ultima_linha = len(tabela_vendas)
