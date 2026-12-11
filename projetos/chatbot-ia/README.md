@@ -24,8 +24,8 @@ O projeto permite enviar mensagens para o modelo de inteligência artificial atr
 
 ```text
 chatbot-ia/
-├── .streamlit/
-│   └── secrets.toml
+├── .streamlit/          # Criada localmente
+│   └── secrets.toml     # Arquivo local, não enviado ao GitHub
 ├── chatbot.py
 ├── requirements.txt
 └── README.md
@@ -51,11 +51,13 @@ Instale as dependências:
 pip install -r requirements.txt
 ```
 
-Configure sua chave da API no arquivo `.streamlit/secrets.toml`:
+Crie a pasta `.streamlit` e, dentro dela, o arquivo `secrets.toml`. Adicione sua chave da API:
 
 ```toml
 GEMINI_API_KEY = "sua-chave-aqui"
 ```
+
+**Observação:** o arquivo `secrets.toml` é local e está listado no `.gitignore` para evitar que sua chave de API seja enviada ao GitHub.
 
 Inicie a aplicação:
 
