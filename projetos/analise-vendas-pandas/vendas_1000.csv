@@ -1,0 +1,1001 @@
+﻿id_venda,data_venda,id_cliente,cliente,vendedor,produto,categoria,quantidade,valor_unitario,desconto_percentual,valor_bruto,valor_desconto,valor_total,forma_pagamento,parcelas,canal_venda,cidade,uf,status_venda
+1,2025-04-15,72,Cliente 072,Patrícia Gomes,Impressora,Escritório,2,598.77,0,1197.54,0.0,1197.54,Cartão de Crédito,12,Televendas,São Paulo,SP,Concluída
+2,2026-07-29,14,Cliente 014,João Santos,Tablet,Eletrônicos,1,783.43,0,783.43,0.0,783.43,Transferência,1,Televendas,São Paulo,SP,Concluída
+3,2025-12-15,217,Cliente 217,Fernanda Costa,Smart TV,Eletrônicos,10,2963.13,20,29631.3,5926.26,23705.04,Cartão de Crédito,3,Site,Fortaleza,CE,Cancelada
+4,2025-02-14,136,Cliente 136,Diego Carvalho,Smartphone,Eletrônicos,2,1326.63,0,2653.26,0.0,2653.26,Cartão de Débito,1,Marketplace,Campinas,SP,Concluída
+5,2026-08-15,186,Cliente 186,João Santos,Caixa de Som,Eletrônicos,7,186.68,0,1306.76,0.0,1306.76,Transferência,1,Loja Física,Goiânia,GO,Concluída
+6,2025-10-12,195,Cliente 195,Bruno Martins,Monitor,Informática,5,2374.88,20,11874.4,2374.88,9499.52,PIX,1,Aplicativo,São Paulo,SP,Concluída
+7,2026-07-01,88,Cliente 088,Diego Carvalho,Smartphone,Eletrônicos,4,3982.81,15,15931.24,2389.69,13541.55,PIX,1,Site,Goiânia,GO,Concluída
+8,2025-11-29,113,Cliente 113,André Nunes,Tablet,Eletrônicos,5,3470.67,15,17353.35,2603.0,14750.35,Transferência,1,Loja Física,Belém,PA,Concluída
+9,2025-08-06,162,Cliente 162,Patrícia Gomes,Notebook,Informática,6,4523.84,0,27143.04,0.0,27143.04,Transferência,1,Marketplace,São Paulo,SP,Concluída
+10,2025-09-27,276,Cliente 276,Diego Carvalho,Caixa de Som,Eletrônicos,8,257.16,0,2057.28,0.0,2057.28,Transferência,1,Televendas,São Paulo,SP,Concluída
+11,2025-02-18,47,Cliente 047,André Nunes,Mesa,Escritório,7,1083.49,0,7584.43,0.0,7584.43,Boleto,1,Loja Física,Curitiba,PR,Concluída
+12,2026-06-26,240,Cliente 240,Fernanda Costa,Teclado,Informática,7,334.53,5,2341.71,117.09,2224.62,Transferência,1,Televendas,Rio de Janeiro,RJ,Concluída
+13,2025-10-28,58,Cliente 058,Juliana Rocha,Notebook,Informática,2,5449.64,10,10899.28,1089.93,9809.35,Cartão de Débito,1,Site,Jundiaí,SP,Concluída
+14,2025-11-02,55,Cliente 055,André Nunes,Webcam,Informática,5,683.13,20,3415.65,683.13,2732.52,Transferência,1,Televendas,Salvador,BA,Concluída
+15,2026-05-16,166,Cliente 166,Ana Souza,Teclado,Informática,6,402.63,10,2415.78,241.58,2174.2,PIX,1,Loja Física,Curitiba,PR,Cancelada
+16,2026-05-13,44,Cliente 044,André Nunes,Caixa de Som,Eletrônicos,5,363.4,0,1817.0,0.0,1817.0,PIX,1,Loja Física,Brasília,DF,Cancelada
+17,2026-06-25,136,Cliente 136,André Nunes,Cadeira,Escritório,3,536.17,5,1608.51,80.43,1528.08,Cartão de Crédito,10,Marketplace,Curitiba,PR,Cancelada
+18,2026-01-18,205,Cliente 205,Bruno Martins,Caixa de Som,Eletrônicos,9,930.79,15,8377.11,1256.57,7120.54,Cartão de Débito,1,Televendas,São Paulo,SP,Concluída
+19,2025-08-14,118,Cliente 118,Ana Souza,Monitor,Informática,4,808.84,0,3235.36,0.0,3235.36,Transferência,1,Loja Física,Brasília,DF,Concluída
+20,2025-09-01,264,Cliente 264,Fernanda Costa,Notebook,Informática,4,3422.42,0,13689.68,0.0,13689.68,PIX,1,Marketplace,Campinas,SP,Concluída
+21,2025-04-07,98,Cliente 098,Carlos Lima,Teclado,Informática,10,326.25,0,3262.5,0.0,3262.5,Boleto,1,Marketplace,Belo Horizonte,MG,Concluída
+22,2026-02-17,32,Cliente 032,Diego Carvalho,Tablet,Eletrônicos,8,3118.74,0,24949.92,0.0,24949.92,PIX,1,Aplicativo,Goiânia,GO,Concluída
+23,2025-07-07,217,Cliente 217,Fernanda Costa,Mouse,Informática,4,115.56,10,462.24,46.22,416.02,Cartão de Crédito,8,Site,Belo Horizonte,MG,Concluída
+24,2026-07-08,26,Cliente 026,André Nunes,Mouse,Informática,8,294.33,20,2354.64,470.93,1883.71,PIX,1,Loja Física,Curitiba,PR,Cancelada
+25,2025-03-02,206,Cliente 206,Mariana Alves,Caixa de Som,Eletrônicos,4,282.94,5,1131.76,56.59,1075.17,Cartão de Crédito,7,Loja Física,Belo Horizonte,MG,Cancelada
+26,2025-06-08,250,Cliente 250,João Santos,Headset,Informática,8,328.23,15,2625.84,393.88,2231.96,Transferência,1,Aplicativo,Belém,PA,Concluída
+27,2025-02-21,30,Cliente 030,Lucas Ribeiro,Notebook,Informática,10,5627.93,0,56279.3,0.0,56279.3,Cartão de Débito,1,Marketplace,Belém,PA,Concluída
+28,2025-03-11,36,Cliente 036,Patrícia Gomes,Roteador,Informática,9,242.8,10,2185.2,218.52,1966.68,Cartão de Crédito,4,Marketplace,Recife,PE,Concluída
+29,2026-03-06,42,Cliente 042,Patrícia Gomes,Caixa de Som,Eletrônicos,10,370.84,10,3708.4,370.84,3337.56,Transferência,1,Televendas,Fortaleza,CE,Concluída
+30,2026-02-10,136,Cliente 136,Mariana Alves,Smartphone,Eletrônicos,5,1839.59,15,9197.95,1379.69,7818.26,Cartão de Crédito,11,Aplicativo,Campinas,SP,Concluída
+31,2026-07-05,38,Cliente 038,João Santos,Caixa de Som,Eletrônicos,2,110.25,10,220.5,22.05,198.45,PIX,1,Televendas,Brasília,DF,Concluída
+32,2026-03-25,81,Cliente 081,André Nunes,Caixa de Som,Eletrônicos,6,1068.95,0,6413.7,0.0,6413.7,Cartão de Débito,1,Televendas,Campinas,SP,Concluída
+33,2025-05-18,54,Cliente 054,Fernanda Costa,Mesa,Escritório,9,463.69,20,4173.21,834.64,3338.57,Cartão de Débito,1,Loja Física,Curitiba,PR,Concluída
+34,2025-07-28,176,Cliente 176,Patrícia Gomes,Webcam,Informática,9,193.27,0,1739.43,0.0,1739.43,Cartão de Crédito,11,Aplicativo,Brasília,DF,Concluída
+35,2025-12-08,2,Cliente 002,Beatriz Melo,Headset,Informática,1,187.38,5,187.38,9.37,178.01,PIX,1,Site,Jundiaí,SP,Concluída
+36,2025-01-10,288,Cliente 288,Carlos Lima,Headset,Informática,3,661.1,10,1983.3,198.33,1784.97,Boleto,1,Loja Física,Belém,PA,Cancelada
+37,2025-06-01,283,Cliente 283,Juliana Rocha,Webcam,Informática,3,427.35,20,1282.05,256.41,1025.64,Transferência,1,Site,Campinas,SP,Concluída
+38,2025-12-29,53,Cliente 053,Beatriz Melo,Smartphone,Eletrônicos,1,5035.05,0,5035.05,0.0,5035.05,Cartão de Crédito,9,Marketplace,Goiânia,GO,Cancelada
+39,2025-01-26,212,Cliente 212,Mariana Alves,Webcam,Informática,3,655.46,0,1966.38,0.0,1966.38,Cartão de Crédito,12,Aplicativo,Salvador,BA,Concluída
+40,2025-02-09,196,Cliente 196,André Nunes,Tablet,Eletrônicos,4,1447.06,20,5788.24,1157.65,4630.59,PIX,1,Marketplace,Belém,PA,Concluída
+41,2025-07-17,13,Cliente 013,Juliana Rocha,Roteador,Informática,8,392.73,20,3141.84,628.37,2513.47,Cartão de Crédito,6,Aplicativo,São Paulo,SP,Concluída
+42,2025-01-29,170,Cliente 170,Carlos Lima,SSD 1TB,Informática,5,445.04,10,2225.2,222.52,2002.68,Transferência,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+43,2026-06-08,224,Cliente 224,Carlos Lima,Headset,Informática,1,199.13,5,199.13,9.96,189.17,Cartão de Débito,1,Marketplace,Campinas,SP,Concluída
+44,2025-07-21,276,Cliente 276,Rafael Oliveira,Monitor,Informática,5,775.46,5,3877.3,193.87,3683.43,Transferência,1,Marketplace,Fortaleza,CE,Concluída
+45,2025-11-13,260,Cliente 260,Patrícia Gomes,Impressora,Escritório,6,1765.15,15,10590.9,1588.63,9002.27,Cartão de Débito,1,Marketplace,Recife,PE,Concluída
+46,2026-08-06,90,Cliente 090,Fernanda Costa,Webcam,Informática,5,432.65,0,2163.25,0.0,2163.25,Boleto,1,Marketplace,Rio de Janeiro,RJ,Concluída
+47,2026-04-22,165,Cliente 165,Bruno Martins,Notebook,Informática,5,4146.82,5,20734.1,1036.7,19697.4,Transferência,1,Marketplace,Brasília,DF,Concluída
+48,2025-10-18,44,Cliente 044,Camila Ferreira,Cadeira,Escritório,8,1500.92,20,12007.36,2401.47,9605.89,Cartão de Crédito,11,Televendas,Belém,PA,Concluída
+49,2025-02-17,13,Cliente 013,João Santos,Roteador,Informática,4,644.78,0,2579.12,0.0,2579.12,Cartão de Crédito,8,Televendas,São Paulo,SP,Concluída
+50,2026-05-22,197,Cliente 197,Juliana Rocha,Mouse,Informática,8,180.19,15,1441.52,216.23,1225.29,Cartão de Crédito,4,Site,Brasília,DF,Concluída
+51,2025-02-21,238,Cliente 238,Camila Ferreira,Notebook,Informática,2,5768.79,0,11537.58,0.0,11537.58,Transferência,1,Site,Salvador,BA,Concluída
+52,2025-11-21,287,Cliente 287,Beatriz Melo,Mouse,Informática,8,98.67,5,789.36,39.47,749.89,Transferência,1,Marketplace,Goiânia,GO,Concluída
+53,2026-04-06,244,Cliente 244,Fernanda Costa,Webcam,Informática,9,356.04,10,3204.36,320.44,2883.92,Cartão de Crédito,4,Aplicativo,Belo Horizonte,MG,Concluída
+54,2025-08-29,147,Cliente 147,Fernanda Costa,Cadeira,Escritório,8,1258.79,0,10070.32,0.0,10070.32,PIX,1,Aplicativo,Belo Horizonte,MG,Concluída
+55,2025-03-07,110,Cliente 110,Juliana Rocha,Cadeira,Escritório,2,550.64,0,1101.28,0.0,1101.28,Cartão de Crédito,7,Aplicativo,Rio de Janeiro,RJ,Concluída
+56,2026-08-13,11,Cliente 011,Juliana Rocha,Tablet,Eletrônicos,1,1279.14,5,1279.14,63.96,1215.18,Transferência,1,Marketplace,Rio de Janeiro,RJ,Concluída
+57,2025-08-14,280,Cliente 280,Bruno Martins,Smartphone,Eletrônicos,5,4365.99,20,21829.95,4365.99,17463.96,Transferência,1,Site,Rio de Janeiro,RJ,Concluída
+58,2026-04-24,85,Cliente 085,Larissa Barros,Smart TV,Eletrônicos,1,3505.4,15,3505.4,525.81,2979.59,Boleto,1,Site,Goiânia,GO,Cancelada
+59,2026-03-15,43,Cliente 043,Mariana Alves,Cadeira,Escritório,1,1665.05,10,1665.05,166.5,1498.55,PIX,1,Marketplace,Brasília,DF,Concluída
+60,2025-10-12,195,Cliente 195,Beatriz Melo,Headset,Informática,7,358.97,5,2512.79,125.64,2387.15,Cartão de Débito,1,Marketplace,Campinas,SP,Concluída
+61,2025-03-12,115,Cliente 115,Beatriz Melo,Mouse,Informática,8,65.62,10,524.96,52.5,472.46,Cartão de Débito,1,Loja Física,Fortaleza,CE,Concluída
+62,2026-04-30,65,Cliente 065,Patrícia Gomes,Monitor,Informática,4,2126.69,10,8506.76,850.68,7656.08,Cartão de Crédito,2,Televendas,Salvador,BA,Cancelada
+63,2025-06-17,59,Cliente 059,Fernanda Costa,Smart TV,Eletrônicos,5,5357.8,0,26789.0,0.0,26789.0,Transferência,1,Loja Física,Brasília,DF,Concluída
+64,2025-09-06,39,Cliente 039,Carlos Lima,Caixa de Som,Eletrônicos,5,733.38,5,3666.9,183.34,3483.56,Cartão de Crédito,12,Aplicativo,Rio de Janeiro,RJ,Concluída
+65,2026-03-15,273,Cliente 273,Patrícia Gomes,Mesa,Escritório,2,1843.4,10,3686.8,368.68,3318.12,Cartão de Débito,1,Aplicativo,Fortaleza,CE,Concluída
+66,2026-01-06,222,Cliente 222,Patrícia Gomes,Impressora,Escritório,6,574.67,5,3448.02,172.4,3275.62,PIX,1,Marketplace,Belo Horizonte,MG,Concluída
+67,2026-05-11,276,Cliente 276,Bruno Martins,Tablet,Eletrônicos,3,2754.63,15,8263.89,1239.58,7024.31,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+68,2025-09-07,231,Cliente 231,Beatriz Melo,Mesa,Escritório,5,1014.03,0,5070.15,0.0,5070.15,Cartão de Débito,1,Marketplace,Recife,PE,Concluída
+69,2025-08-06,250,Cliente 250,Rafael Oliveira,Impressora,Escritório,7,1205.97,5,8441.79,422.09,8019.7,Cartão de Crédito,5,Aplicativo,Campinas,SP,Concluída
+70,2026-02-21,124,Cliente 124,Bruno Martins,Mesa,Escritório,5,1422.63,10,7113.15,711.32,6401.83,PIX,1,Televendas,São Paulo,SP,Concluída
+71,2025-10-29,48,Cliente 048,João Santos,Webcam,Informática,8,487.54,5,3900.32,195.02,3705.3,PIX,1,Marketplace,Belo Horizonte,MG,Concluída
+72,2026-07-18,218,Cliente 218,Rafael Oliveira,Headset,Informática,10,389.38,10,3893.8,389.38,3504.42,Cartão de Débito,1,Aplicativo,Curitiba,PR,Concluída
+73,2025-05-03,162,Cliente 162,Diego Carvalho,Headset,Informática,5,303.52,0,1517.6,0.0,1517.6,Cartão de Crédito,9,Site,Belém,PA,Concluída
+74,2025-04-13,145,Cliente 145,André Nunes,Webcam,Informática,8,265.9,10,2127.2,212.72,1914.48,Transferência,1,Site,Curitiba,PR,Concluída
+75,2025-02-16,141,Cliente 141,Ana Souza,Smartphone,Eletrônicos,3,2290.43,15,6871.29,1030.69,5840.6,Cartão de Crédito,9,Aplicativo,Curitiba,PR,Concluída
+76,2026-05-06,241,Cliente 241,Bruno Martins,Teclado,Informática,8,132.06,0,1056.48,0.0,1056.48,Cartão de Débito,1,Aplicativo,Brasília,DF,Concluída
+77,2026-05-19,206,Cliente 206,Carlos Lima,Notebook,Informática,5,6305.51,5,31527.55,1576.38,29951.17,PIX,1,Televendas,Recife,PE,Concluída
+78,2025-05-02,128,Cliente 128,Camila Ferreira,Notebook,Informática,3,3692.35,10,11077.05,1107.7,9969.35,PIX,1,Marketplace,Jundiaí,SP,Concluída
+79,2025-11-01,227,Cliente 227,André Nunes,SSD 1TB,Informática,10,386.07,10,3860.7,386.07,3474.63,Boleto,1,Televendas,Rio de Janeiro,RJ,Cancelada
+80,2025-08-05,107,Cliente 107,Fernanda Costa,Headset,Informática,10,573.35,10,5733.5,573.35,5160.15,PIX,1,Loja Física,Belém,PA,Concluída
+81,2025-10-26,241,Cliente 241,Ana Souza,Teclado,Informática,9,120.78,0,1087.02,0.0,1087.02,Boleto,1,Site,Rio de Janeiro,RJ,Concluída
+82,2026-03-12,102,Cliente 102,Carlos Lima,Headset,Informática,8,171.96,0,1375.68,0.0,1375.68,Transferência,1,Televendas,Jundiaí,SP,Concluída
+83,2026-08-06,158,Cliente 158,Larissa Barros,Teclado,Informática,5,428.92,0,2144.6,0.0,2144.6,Cartão de Crédito,5,Marketplace,Fortaleza,CE,Concluída
+84,2026-03-25,253,Cliente 253,Carlos Lima,Webcam,Informática,5,519.84,0,2599.2,0.0,2599.2,Transferência,1,Televendas,Curitiba,PR,Concluída
+85,2025-01-22,295,Cliente 295,Beatriz Melo,Tablet,Eletrônicos,6,2390.4,0,14342.4,0.0,14342.4,Cartão de Crédito,11,Aplicativo,Recife,PE,Concluída
+86,2026-08-23,93,Cliente 093,Juliana Rocha,SSD 1TB,Informática,3,501.14,15,1503.42,225.51,1277.91,Cartão de Débito,1,Marketplace,Belo Horizonte,MG,Cancelada
+87,2025-12-04,83,Cliente 083,Juliana Rocha,Smart TV,Eletrônicos,6,3600.91,0,21605.46,0.0,21605.46,PIX,1,Marketplace,Goiânia,GO,Concluída
+88,2025-04-29,166,Cliente 166,Beatriz Melo,Tablet,Eletrônicos,9,802.75,0,7224.75,0.0,7224.75,Cartão de Débito,1,Marketplace,Campinas,SP,Concluída
+89,2025-07-12,28,Cliente 028,Camila Ferreira,Roteador,Informática,1,632.98,10,632.98,63.3,569.68,Boleto,1,Aplicativo,Belo Horizonte,MG,Concluída
+90,2025-10-22,68,Cliente 068,Bruno Martins,Smart TV,Eletrônicos,8,5323.95,0,42591.6,0.0,42591.6,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+91,2025-01-15,283,Cliente 283,Camila Ferreira,Impressora,Escritório,10,2108.66,15,21086.6,3162.99,17923.61,Cartão de Débito,1,Marketplace,Salvador,BA,Concluída
+92,2025-10-26,256,Cliente 256,Camila Ferreira,Roteador,Informática,2,479.93,0,959.86,0.0,959.86,Cartão de Crédito,12,Aplicativo,Goiânia,GO,Concluída
+93,2026-06-05,98,Cliente 098,Diego Carvalho,Smart TV,Eletrônicos,8,2794.28,10,22354.24,2235.42,20118.82,Boleto,1,Site,Salvador,BA,Concluída
+94,2025-10-17,2,Cliente 002,Diego Carvalho,Headset,Informática,7,368.11,20,2576.77,515.35,2061.42,Cartão de Débito,1,Aplicativo,Curitiba,PR,Concluída
+95,2025-12-07,177,Cliente 177,Camila Ferreira,Mesa,Escritório,8,1964.21,5,15713.68,785.68,14928.0,Boleto,1,Televendas,Curitiba,PR,Concluída
+96,2025-08-28,197,Cliente 197,André Nunes,Caixa de Som,Eletrônicos,6,1056.56,15,6339.36,950.9,5388.46,Transferência,1,Marketplace,São Paulo,SP,Concluída
+97,2026-05-23,78,Cliente 078,Ana Souza,Webcam,Informática,8,523.14,20,4185.12,837.02,3348.1,Boleto,1,Site,Rio de Janeiro,RJ,Concluída
+98,2026-04-13,270,Cliente 270,Ana Souza,Mesa,Escritório,6,1971.98,20,11831.88,2366.38,9465.5,PIX,1,Site,Belo Horizonte,MG,Concluída
+99,2025-03-24,204,Cliente 204,André Nunes,Impressora,Escritório,3,695.92,20,2087.76,417.55,1670.21,Cartão de Débito,1,Aplicativo,Jundiaí,SP,Concluída
+100,2025-02-06,278,Cliente 278,Lucas Ribeiro,Roteador,Informática,9,416.41,0,3747.69,0.0,3747.69,Boleto,1,Loja Física,Goiânia,GO,Concluída
+101,2025-04-13,51,Cliente 051,Bruno Martins,Impressora,Escritório,5,2494.98,15,12474.9,1871.23,10603.67,Boleto,1,Site,Recife,PE,Concluída
+102,2026-01-19,184,Cliente 184,Juliana Rocha,Caixa de Som,Eletrônicos,1,150.59,20,150.59,30.12,120.47,Cartão de Débito,1,Site,Fortaleza,CE,Concluída
+103,2026-01-27,41,Cliente 041,Lucas Ribeiro,Tablet,Eletrônicos,10,2609.04,0,26090.4,0.0,26090.4,Cartão de Crédito,11,Site,Salvador,BA,Concluída
+104,2025-01-10,131,Cliente 131,Larissa Barros,Mesa,Escritório,3,856.33,15,2568.99,385.35,2183.64,Boleto,1,Marketplace,Jundiaí,SP,Concluída
+105,2026-03-11,154,Cliente 154,Diego Carvalho,Impressora,Escritório,9,858.05,5,7722.45,386.12,7336.33,Transferência,1,Aplicativo,Campinas,SP,Concluída
+106,2026-01-26,122,Cliente 122,Lucas Ribeiro,Headset,Informática,4,849.54,20,3398.16,679.63,2718.53,PIX,1,Aplicativo,Belo Horizonte,MG,Concluída
+107,2025-01-09,141,Cliente 141,Lucas Ribeiro,Webcam,Informática,5,113.16,20,565.8,113.16,452.64,Boleto,1,Loja Física,Goiânia,GO,Concluída
+108,2025-08-13,181,Cliente 181,Patrícia Gomes,Webcam,Informática,8,599.7,0,4797.6,0.0,4797.6,Transferência,1,Site,São Paulo,SP,Concluída
+109,2026-03-28,159,Cliente 159,Ana Souza,Impressora,Escritório,3,1775.08,15,5325.24,798.79,4526.45,PIX,1,Televendas,Goiânia,GO,Concluída
+110,2025-07-25,90,Cliente 090,Mariana Alves,Teclado,Informática,2,462.95,0,925.9,0.0,925.9,Boleto,1,Televendas,Belém,PA,Concluída
+111,2025-10-30,247,Cliente 247,Diego Carvalho,Smartphone,Eletrônicos,9,3208.26,0,28874.34,0.0,28874.34,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+112,2026-01-10,286,Cliente 286,Carlos Lima,Smart TV,Eletrônicos,2,2289.71,0,4579.42,0.0,4579.42,Boleto,1,Marketplace,Goiânia,GO,Concluída
+113,2026-01-26,300,Cliente 300,André Nunes,Cadeira,Escritório,2,1009.44,15,2018.88,302.83,1716.05,Cartão de Débito,1,Aplicativo,Belém,PA,Concluída
+114,2025-03-06,114,Cliente 114,Patrícia Gomes,Monitor,Informática,8,742.54,10,5940.32,594.03,5346.29,Transferência,1,Marketplace,Campinas,SP,Concluída
+115,2025-04-29,253,Cliente 253,Carlos Lima,Headset,Informática,7,205.17,0,1436.19,0.0,1436.19,Cartão de Débito,1,Site,Fortaleza,CE,Concluída
+116,2025-06-08,215,Cliente 215,Larissa Barros,Teclado,Informática,7,275.99,15,1931.93,289.79,1642.14,Transferência,1,Marketplace,Belém,PA,Concluída
+117,2026-03-31,112,Cliente 112,Bruno Martins,Roteador,Informática,8,600.21,0,4801.68,0.0,4801.68,Cartão de Débito,1,Site,Fortaleza,CE,Concluída
+118,2025-10-10,204,Cliente 204,João Santos,Mouse,Informática,6,217.9,15,1307.4,196.11,1111.29,PIX,1,Loja Física,Campinas,SP,Cancelada
+119,2025-02-21,11,Cliente 011,Beatriz Melo,Roteador,Informática,8,191.51,0,1532.08,0.0,1532.08,Transferência,1,Aplicativo,Goiânia,GO,Concluída
+120,2025-08-27,111,Cliente 111,Rafael Oliveira,Teclado,Informática,10,174.13,20,1741.3,348.26,1393.04,Cartão de Crédito,3,Televendas,Curitiba,PR,Concluída
+121,2025-01-27,57,Cliente 057,Mariana Alves,Roteador,Informática,3,890.27,10,2670.81,267.08,2403.73,Cartão de Crédito,1,Aplicativo,Jundiaí,SP,Concluída
+122,2026-03-08,65,Cliente 065,Camila Ferreira,Monitor,Informática,10,1250.41,0,12504.1,0.0,12504.1,PIX,1,Loja Física,Jundiaí,SP,Concluída
+123,2026-05-31,232,Cliente 232,João Santos,Smart TV,Eletrônicos,8,5412.28,10,43298.24,4329.82,38968.42,PIX,1,Televendas,Brasília,DF,Concluída
+124,2026-02-16,246,Cliente 246,Juliana Rocha,SSD 1TB,Informática,9,421.77,15,3795.93,569.39,3226.54,PIX,1,Loja Física,Fortaleza,CE,Concluída
+125,2025-03-09,76,Cliente 076,Mariana Alves,Caixa de Som,Eletrônicos,8,180.84,0,1446.72,0.0,1446.72,Transferência,1,Aplicativo,Campinas,SP,Concluída
+126,2026-04-10,151,Cliente 151,Camila Ferreira,Mesa,Escritório,9,1696.27,5,15266.43,763.32,14503.11,Transferência,1,Televendas,Brasília,DF,Concluída
+127,2026-04-08,221,Cliente 221,Larissa Barros,SSD 1TB,Informática,2,680.81,15,1361.62,204.24,1157.38,Cartão de Crédito,4,Marketplace,Curitiba,PR,Concluída
+128,2025-09-19,161,Cliente 161,Rafael Oliveira,Smart TV,Eletrônicos,7,3638.35,0,25468.45,0.0,25468.45,Boleto,1,Site,Campinas,SP,Concluída
+129,2026-01-17,50,Cliente 050,Beatriz Melo,Smart TV,Eletrônicos,2,2047.0,0,4094.0,0.0,4094.0,Boleto,1,Site,Recife,PE,Concluída
+130,2026-03-10,182,Cliente 182,André Nunes,Mesa,Escritório,9,1432.95,15,12896.55,1934.48,10962.07,Boleto,1,Loja Física,Recife,PE,Cancelada
+131,2026-05-09,80,Cliente 080,João Santos,Mesa,Escritório,5,1065.38,10,5326.9,532.69,4794.21,Cartão de Crédito,2,Aplicativo,Curitiba,PR,Concluída
+132,2026-07-25,288,Cliente 288,Ana Souza,Smartphone,Eletrônicos,2,4407.99,10,8815.98,881.6,7934.38,Boleto,1,Televendas,São Paulo,SP,Cancelada
+133,2025-12-26,174,Cliente 174,Ana Souza,Roteador,Informática,5,142.58,0,712.9,0.0,712.9,Cartão de Débito,1,Site,Belém,PA,Concluída
+134,2026-06-28,47,Cliente 047,João Santos,Mesa,Escritório,7,571.77,15,4002.39,600.36,3402.03,PIX,1,Marketplace,Goiânia,GO,Concluída
+135,2025-02-23,44,Cliente 044,Mariana Alves,Smartphone,Eletrônicos,3,2602.24,15,7806.72,1171.01,6635.71,Transferência,1,Site,Campinas,SP,Concluída
+136,2026-03-01,227,Cliente 227,Fernanda Costa,Notebook,Informática,2,4097.94,15,8195.88,1229.38,6966.5,Boleto,1,Site,Rio de Janeiro,RJ,Concluída
+137,2026-06-24,250,Cliente 250,Patrícia Gomes,Mouse,Informática,6,184.67,0,1108.02,0.0,1108.02,Transferência,1,Aplicativo,Goiânia,GO,Concluída
+138,2025-09-19,71,Cliente 071,Fernanda Costa,Tablet,Eletrônicos,10,853.39,0,8533.9,0.0,8533.9,Cartão de Crédito,6,Loja Física,Jundiaí,SP,Concluída
+139,2026-07-27,257,Cliente 257,André Nunes,Webcam,Informática,7,205.42,5,1437.94,71.9,1366.04,Cartão de Crédito,11,Aplicativo,Curitiba,PR,Concluída
+140,2026-03-16,295,Cliente 295,Lucas Ribeiro,Roteador,Informática,1,460.25,5,460.25,23.01,437.24,Cartão de Débito,1,Marketplace,Recife,PE,Concluída
+141,2026-01-06,236,Cliente 236,Carlos Lima,Tablet,Eletrônicos,5,1022.49,0,5112.45,0.0,5112.45,Cartão de Crédito,7,Loja Física,Campinas,SP,Concluída
+142,2025-12-08,114,Cliente 114,Beatriz Melo,Mesa,Escritório,7,1366.93,5,9568.51,478.43,9090.08,Cartão de Débito,1,Site,Jundiaí,SP,Concluída
+143,2025-08-30,76,Cliente 076,Carlos Lima,Impressora,Escritório,2,1584.68,0,3169.36,0.0,3169.36,Cartão de Débito,1,Site,Campinas,SP,Concluída
+144,2026-05-21,91,Cliente 091,Bruno Martins,Teclado,Informática,10,152.68,20,1526.8,305.36,1221.44,PIX,1,Televendas,Goiânia,GO,Concluída
+145,2026-03-27,78,Cliente 078,Carlos Lima,Smart TV,Eletrônicos,10,4750.66,10,47506.6,4750.66,42755.94,Cartão de Débito,1,Marketplace,Campinas,SP,Concluída
+146,2026-04-18,159,Cliente 159,Bruno Martins,Headset,Informática,5,551.74,0,2758.7,0.0,2758.7,PIX,1,Loja Física,Curitiba,PR,Concluída
+147,2026-01-29,260,Cliente 260,Bruno Martins,Roteador,Informática,5,179.85,20,899.25,179.85,719.4,Transferência,1,Televendas,Recife,PE,Concluída
+148,2026-05-03,165,Cliente 165,Camila Ferreira,SSD 1TB,Informática,1,491.37,20,491.37,98.27,393.1,Cartão de Crédito,3,Loja Física,Brasília,DF,Concluída
+149,2025-09-11,21,Cliente 021,Diego Carvalho,SSD 1TB,Informática,6,741.72,0,4450.32,0.0,4450.32,Cartão de Crédito,8,Marketplace,Curitiba,PR,Concluída
+150,2025-02-23,174,Cliente 174,Beatriz Melo,Mesa,Escritório,3,1086.82,0,3260.46,0.0,3260.46,Boleto,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+151,2025-12-08,77,Cliente 077,Carlos Lima,Mouse,Informática,9,256.73,0,2310.57,0.0,2310.57,Transferência,1,Televendas,Jundiaí,SP,Concluída
+152,2025-03-28,67,Cliente 067,Fernanda Costa,Caixa de Som,Eletrônicos,6,441.25,15,2647.5,397.12,2250.38,Boleto,1,Televendas,Belém,PA,Concluída
+153,2026-03-10,48,Cliente 048,Camila Ferreira,SSD 1TB,Informática,6,662.2,15,3973.2,595.98,3377.22,Transferência,1,Aplicativo,Belém,PA,Concluída
+154,2025-05-21,116,Cliente 116,Mariana Alves,Headset,Informática,3,814.35,0,2443.05,0.0,2443.05,Cartão de Crédito,2,Aplicativo,Belo Horizonte,MG,Concluída
+155,2025-12-11,20,Cliente 020,Larissa Barros,Mouse,Informática,9,283.55,20,2551.95,510.39,2041.56,Transferência,1,Televendas,Belém,PA,Concluída
+156,2026-03-25,85,Cliente 085,Ana Souza,Tablet,Eletrônicos,3,1154.29,20,3462.87,692.57,2770.3,Transferência,1,Marketplace,Belém,PA,Concluída
+157,2026-07-01,120,Cliente 120,João Santos,Webcam,Informática,4,681.75,10,2727.0,272.7,2454.3,Boleto,1,Aplicativo,Jundiaí,SP,Cancelada
+158,2026-04-18,226,Cliente 226,Beatriz Melo,SSD 1TB,Informática,8,704.87,0,5638.96,0.0,5638.96,Transferência,1,Aplicativo,Campinas,SP,Concluída
+159,2025-09-14,71,Cliente 071,Ana Souza,Cadeira,Escritório,9,957.06,0,8613.54,0.0,8613.54,Transferência,1,Marketplace,São Paulo,SP,Concluída
+160,2025-06-14,43,Cliente 043,Fernanda Costa,Cadeira,Escritório,2,1381.53,10,2763.06,276.31,2486.75,Cartão de Débito,1,Marketplace,Recife,PE,Concluída
+161,2026-03-01,14,Cliente 014,Ana Souza,Teclado,Informática,7,127.6,0,893.2,0.0,893.2,Cartão de Débito,1,Marketplace,Belo Horizonte,MG,Concluída
+162,2025-04-12,164,Cliente 164,André Nunes,Monitor,Informática,7,2390.69,0,16734.83,0.0,16734.83,PIX,1,Aplicativo,São Paulo,SP,Concluída
+163,2026-04-05,241,Cliente 241,Lucas Ribeiro,Teclado,Informática,1,207.62,20,207.62,41.52,166.1,Cartão de Crédito,1,Loja Física,Belo Horizonte,MG,Concluída
+164,2025-04-24,217,Cliente 217,Beatriz Melo,Monitor,Informática,3,1632.97,15,4898.91,734.84,4164.07,Transferência,1,Aplicativo,Brasília,DF,Concluída
+165,2025-04-24,33,Cliente 033,André Nunes,Mouse,Informática,1,129.15,15,129.15,19.37,109.78,Boleto,1,Marketplace,Brasília,DF,Concluída
+166,2025-01-02,220,Cliente 220,Lucas Ribeiro,Notebook,Informática,9,5097.66,15,45878.94,6881.84,38997.1,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+167,2026-06-23,35,Cliente 035,Camila Ferreira,Tablet,Eletrônicos,3,2560.24,0,7680.72,0.0,7680.72,Cartão de Débito,1,Televendas,Curitiba,PR,Concluída
+168,2026-01-18,199,Cliente 199,Fernanda Costa,Cadeira,Escritório,9,379.48,20,3415.32,683.06,2732.26,PIX,1,Loja Física,Belo Horizonte,MG,Concluída
+169,2025-12-07,298,Cliente 298,Mariana Alves,Mouse,Informática,6,129.93,15,779.58,116.94,662.64,PIX,1,Loja Física,Goiânia,GO,Concluída
+170,2025-05-19,94,Cliente 094,Carlos Lima,Smartphone,Eletrônicos,3,4719.76,15,14159.28,2123.89,12035.39,Boleto,1,Marketplace,Belo Horizonte,MG,Concluída
+171,2026-02-12,264,Cliente 264,André Nunes,Monitor,Informática,1,2044.89,0,2044.89,0.0,2044.89,Cartão de Débito,1,Televendas,Campinas,SP,Concluída
+172,2025-05-08,140,Cliente 140,Beatriz Melo,Notebook,Informática,4,4144.17,20,16576.68,3315.34,13261.34,Cartão de Débito,1,Aplicativo,Fortaleza,CE,Concluída
+173,2026-05-25,255,Cliente 255,Rafael Oliveira,Tablet,Eletrônicos,8,3204.98,5,25639.84,1281.99,24357.85,Cartão de Crédito,9,Aplicativo,Campinas,SP,Concluída
+174,2025-11-25,151,Cliente 151,Carlos Lima,Webcam,Informática,7,147.36,10,1031.52,103.15,928.37,Transferência,1,Loja Física,Salvador,BA,Concluída
+175,2025-12-26,228,Cliente 228,Bruno Martins,Headset,Informática,5,445.52,15,2227.6,334.14,1893.46,Cartão de Crédito,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+176,2026-01-08,208,Cliente 208,Camila Ferreira,Tablet,Eletrônicos,5,2490.51,20,12452.55,2490.51,9962.04,PIX,1,Site,Fortaleza,CE,Cancelada
+177,2025-08-30,35,Cliente 035,Beatriz Melo,Teclado,Informática,10,368.02,5,3680.2,184.01,3496.19,Cartão de Crédito,11,Aplicativo,Fortaleza,CE,Concluída
+178,2026-03-31,191,Cliente 191,Beatriz Melo,Mesa,Escritório,1,1508.92,15,1508.92,226.34,1282.58,Cartão de Débito,1,Loja Física,Belo Horizonte,MG,Concluída
+179,2025-01-27,59,Cliente 059,Diego Carvalho,Cadeira,Escritório,6,927.15,15,5562.9,834.43,4728.47,Cartão de Crédito,3,Marketplace,Jundiaí,SP,Concluída
+180,2025-10-20,110,Cliente 110,Diego Carvalho,Caixa de Som,Eletrônicos,9,229.54,20,2065.86,413.17,1652.69,Boleto,1,Marketplace,Jundiaí,SP,Concluída
+181,2025-12-22,164,Cliente 164,Diego Carvalho,Teclado,Informática,2,275.34,15,550.68,82.6,468.08,PIX,1,Loja Física,Belo Horizonte,MG,Concluída
+182,2026-06-05,186,Cliente 186,João Santos,Headset,Informática,5,741.49,15,3707.45,556.12,3151.33,Cartão de Crédito,2,Site,Belém,PA,Concluída
+183,2026-07-19,240,Cliente 240,Mariana Alves,Monitor,Informática,8,744.68,10,5957.44,595.74,5361.7,Cartão de Débito,1,Televendas,Brasília,DF,Concluída
+184,2026-02-25,270,Cliente 270,Beatriz Melo,Mouse,Informática,5,175.47,15,877.35,131.6,745.75,Boleto,1,Marketplace,Belém,PA,Concluída
+185,2026-06-14,239,Cliente 239,Rafael Oliveira,Mouse,Informática,3,341.99,15,1025.97,153.9,872.07,Boleto,1,Site,Recife,PE,Concluída
+186,2025-02-26,258,Cliente 258,André Nunes,SSD 1TB,Informática,9,580.7,0,5226.3,0.0,5226.3,Boleto,1,Loja Física,Salvador,BA,Concluída
+187,2025-10-18,266,Cliente 266,André Nunes,Headset,Informática,3,238.24,15,714.72,107.21,607.51,Cartão de Débito,1,Loja Física,São Paulo,SP,Concluída
+188,2025-04-06,274,Cliente 274,Camila Ferreira,Impressora,Escritório,9,1085.18,15,9766.62,1464.99,8301.63,Transferência,1,Site,Jundiaí,SP,Concluída
+189,2026-08-01,173,Cliente 173,Ana Souza,Mesa,Escritório,3,749.6,10,2248.8,224.88,2023.92,Transferência,1,Loja Física,Belém,PA,Concluída
+190,2026-05-25,16,Cliente 016,Larissa Barros,Impressora,Escritório,10,1066.08,0,10660.8,0.0,10660.8,Boleto,1,Televendas,Brasília,DF,Concluída
+191,2026-04-10,153,Cliente 153,Carlos Lima,Headset,Informática,8,298.76,20,2390.08,478.02,1912.06,Boleto,1,Loja Física,Goiânia,GO,Concluída
+192,2025-11-23,161,Cliente 161,Diego Carvalho,Tablet,Eletrônicos,8,2000.44,0,16003.52,0.0,16003.52,Cartão de Crédito,6,Marketplace,Brasília,DF,Concluída
+193,2025-10-01,63,Cliente 063,Bruno Martins,Smartphone,Eletrônicos,9,3483.6,0,31352.4,0.0,31352.4,Boleto,1,Site,São Paulo,SP,Concluída
+194,2025-06-13,128,Cliente 128,André Nunes,Notebook,Informática,5,6319.77,20,31598.85,6319.77,25279.08,Boleto,1,Aplicativo,Brasília,DF,Cancelada
+195,2026-05-26,240,Cliente 240,Larissa Barros,Webcam,Informática,6,213.9,0,1283.4,0.0,1283.4,Transferência,1,Aplicativo,Belo Horizonte,MG,Concluída
+196,2025-02-19,181,Cliente 181,Ana Souza,Mouse,Informática,7,206.58,0,1446.06,0.0,1446.06,Transferência,1,Aplicativo,São Paulo,SP,Concluída
+197,2025-09-28,69,Cliente 069,Diego Carvalho,Caixa de Som,Eletrônicos,8,414.32,0,3314.56,0.0,3314.56,Boleto,1,Aplicativo,Recife,PE,Concluída
+198,2026-07-21,186,Cliente 186,Fernanda Costa,Smartphone,Eletrônicos,1,2742.68,10,2742.68,274.27,2468.41,Cartão de Crédito,2,Marketplace,Curitiba,PR,Concluída
+199,2025-05-12,61,Cliente 061,Carlos Lima,SSD 1TB,Informática,9,411.47,10,3703.23,370.32,3332.91,Transferência,1,Marketplace,Goiânia,GO,Concluída
+200,2026-02-16,261,Cliente 261,Camila Ferreira,Smartphone,Eletrônicos,9,5219.16,20,46972.44,9394.49,37577.95,Cartão de Crédito,1,Loja Física,Salvador,BA,Concluída
+201,2025-05-24,264,Cliente 264,Rafael Oliveira,Webcam,Informática,6,582.38,10,3494.28,349.43,3144.85,Cartão de Crédito,10,Aplicativo,Belo Horizonte,MG,Concluída
+202,2026-07-31,251,Cliente 251,Fernanda Costa,Mesa,Escritório,5,1489.02,10,7445.1,744.51,6700.59,Transferência,1,Marketplace,Curitiba,PR,Concluída
+203,2026-05-01,14,Cliente 014,Fernanda Costa,Smartphone,Eletrônicos,6,3999.51,5,23997.06,1199.85,22797.21,Cartão de Débito,1,Televendas,Brasília,DF,Concluída
+204,2025-06-01,195,Cliente 195,André Nunes,Webcam,Informática,1,450.11,0,450.11,0.0,450.11,Transferência,1,Site,Curitiba,PR,Concluída
+205,2026-02-27,78,Cliente 078,Diego Carvalho,Webcam,Informática,2,214.47,5,428.94,21.45,407.49,Boleto,1,Site,Campinas,SP,Concluída
+206,2026-06-16,71,Cliente 071,João Santos,SSD 1TB,Informática,10,712.64,20,7126.4,1425.28,5701.12,PIX,1,Televendas,Belém,PA,Concluída
+207,2025-12-17,273,Cliente 273,Camila Ferreira,Impressora,Escritório,8,1574.68,0,12597.44,0.0,12597.44,Boleto,1,Aplicativo,Salvador,BA,Concluída
+208,2025-11-02,286,Cliente 286,João Santos,Roteador,Informática,5,595.86,0,2979.3,0.0,2979.3,Cartão de Débito,1,Aplicativo,São Paulo,SP,Concluída
+209,2026-07-28,179,Cliente 179,Larissa Barros,Webcam,Informática,4,514.14,5,2056.56,102.83,1953.73,Boleto,1,Aplicativo,Campinas,SP,Concluída
+210,2025-02-13,149,Cliente 149,Fernanda Costa,Mesa,Escritório,9,1114.46,5,10030.14,501.51,9528.63,Cartão de Crédito,12,Loja Física,Campinas,SP,Concluída
+211,2026-07-30,139,Cliente 139,Diego Carvalho,Smart TV,Eletrônicos,5,5261.96,0,26309.8,0.0,26309.8,Transferência,1,Aplicativo,São Paulo,SP,Concluída
+212,2025-08-27,116,Cliente 116,Ana Souza,Mesa,Escritório,10,868.74,0,8687.4,0.0,8687.4,Transferência,1,Loja Física,Goiânia,GO,Concluída
+213,2025-06-11,282,Cliente 282,Juliana Rocha,Webcam,Informática,8,160.33,20,1282.64,256.53,1026.11,PIX,1,Marketplace,Salvador,BA,Concluída
+214,2025-08-26,294,Cliente 294,Camila Ferreira,Monitor,Informática,5,1245.99,15,6229.95,934.49,5295.46,PIX,1,Loja Física,Fortaleza,CE,Concluída
+215,2025-07-10,254,Cliente 254,Larissa Barros,Teclado,Informática,7,451.72,0,3162.04,0.0,3162.04,Boleto,1,Aplicativo,Fortaleza,CE,Concluída
+216,2026-07-11,233,Cliente 233,Camila Ferreira,Notebook,Informática,5,5074.27,0,25371.35,0.0,25371.35,Cartão de Débito,1,Marketplace,Campinas,SP,Concluída
+217,2026-04-15,84,Cliente 084,Patrícia Gomes,Teclado,Informática,9,281.89,0,2537.01,0.0,2537.01,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+218,2026-02-20,90,Cliente 090,André Nunes,Notebook,Informática,6,5809.53,10,34857.18,3485.72,31371.46,Cartão de Crédito,7,Televendas,Goiânia,GO,Concluída
+219,2025-01-07,128,Cliente 128,Fernanda Costa,Tablet,Eletrônicos,2,1217.39,0,2434.78,0.0,2434.78,Cartão de Débito,1,Marketplace,Belo Horizonte,MG,Concluída
+220,2025-09-25,6,Cliente 006,Patrícia Gomes,SSD 1TB,Informática,5,728.4,0,3642.0,0.0,3642.0,Transferência,1,Aplicativo,Brasília,DF,Concluída
+221,2025-05-01,160,Cliente 160,Patrícia Gomes,Notebook,Informática,2,4735.8,0,9471.6,0.0,9471.6,Transferência,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+222,2026-03-02,192,Cliente 192,Diego Carvalho,Monitor,Informática,4,2327.51,5,9310.04,465.5,8844.54,Boleto,1,Televendas,Salvador,BA,Concluída
+223,2026-06-23,42,Cliente 042,Bruno Martins,SSD 1TB,Informática,9,656.94,20,5912.46,1182.49,4729.97,Cartão de Crédito,9,Aplicativo,São Paulo,SP,Concluída
+224,2026-07-04,294,Cliente 294,Mariana Alves,Mesa,Escritório,2,558.08,10,1116.16,111.62,1004.54,Cartão de Crédito,3,Aplicativo,Curitiba,PR,Concluída
+225,2026-06-07,47,Cliente 047,Bruno Martins,Smart TV,Eletrônicos,2,4933.45,15,9866.9,1480.04,8386.86,Boleto,1,Loja Física,Brasília,DF,Concluída
+226,2025-01-23,158,Cliente 158,Juliana Rocha,Cadeira,Escritório,7,1012.36,0,7086.52,0.0,7086.52,Boleto,1,Aplicativo,Curitiba,PR,Concluída
+227,2026-07-09,33,Cliente 033,Ana Souza,Webcam,Informática,4,446.99,0,1787.96,0.0,1787.96,Cartão de Débito,1,Loja Física,Rio de Janeiro,RJ,Cancelada
+228,2026-01-27,192,Cliente 192,Bruno Martins,Smart TV,Eletrônicos,1,3006.74,0,3006.74,0.0,3006.74,Boleto,1,Marketplace,Salvador,BA,Concluída
+229,2026-07-05,92,Cliente 092,Juliana Rocha,Impressora,Escritório,9,809.33,20,7283.97,1456.79,5827.18,PIX,1,Televendas,Campinas,SP,Concluída
+230,2026-06-29,218,Cliente 218,Juliana Rocha,Monitor,Informática,1,1985.51,0,1985.51,0.0,1985.51,Transferência,1,Site,Belo Horizonte,MG,Concluída
+231,2025-01-17,215,Cliente 215,João Santos,Smartphone,Eletrônicos,3,2167.99,15,6503.97,975.6,5528.37,PIX,1,Site,Recife,PE,Concluída
+232,2025-02-15,126,Cliente 126,Juliana Rocha,Mesa,Escritório,1,1231.27,15,1231.27,184.69,1046.58,PIX,1,Marketplace,Belém,PA,Concluída
+233,2026-08-15,164,Cliente 164,Lucas Ribeiro,Monitor,Informática,1,938.23,0,938.23,0.0,938.23,Transferência,1,Aplicativo,São Paulo,SP,Concluída
+234,2025-10-09,154,Cliente 154,Ana Souza,Caixa de Som,Eletrônicos,3,1184.27,10,3552.81,355.28,3197.53,Boleto,1,Televendas,São Paulo,SP,Cancelada
+235,2025-12-19,25,Cliente 025,Patrícia Gomes,Caixa de Som,Eletrônicos,3,788.59,5,2365.77,118.29,2247.48,Boleto,1,Marketplace,Curitiba,PR,Concluída
+236,2026-04-30,276,Cliente 276,João Santos,Smartphone,Eletrônicos,7,2777.99,0,19445.93,0.0,19445.93,Cartão de Crédito,4,Aplicativo,Rio de Janeiro,RJ,Concluída
+237,2026-06-27,286,Cliente 286,Mariana Alves,Teclado,Informática,8,465.04,10,3720.32,372.03,3348.29,Boleto,1,Marketplace,Rio de Janeiro,RJ,Concluída
+238,2025-07-15,275,Cliente 275,Ana Souza,Monitor,Informática,6,1799.4,5,10796.4,539.82,10256.58,PIX,1,Aplicativo,Campinas,SP,Concluída
+239,2025-08-11,287,Cliente 287,Bruno Martins,Mesa,Escritório,10,519.21,0,5192.1,0.0,5192.1,Transferência,1,Site,São Paulo,SP,Concluída
+240,2026-05-06,61,Cliente 061,Larissa Barros,Smartphone,Eletrônicos,5,5302.29,0,26511.45,0.0,26511.45,Cartão de Crédito,4,Televendas,São Paulo,SP,Concluída
+241,2026-07-01,239,Cliente 239,Patrícia Gomes,Tablet,Eletrônicos,4,2245.82,20,8983.28,1796.66,7186.62,Boleto,1,Aplicativo,Jundiaí,SP,Concluída
+242,2025-07-28,164,Cliente 164,Rafael Oliveira,Smartphone,Eletrônicos,9,4960.93,5,44648.37,2232.42,42415.95,Boleto,1,Aplicativo,Recife,PE,Concluída
+243,2026-08-17,300,Cliente 300,Diego Carvalho,Mesa,Escritório,4,1747.19,0,6988.76,0.0,6988.76,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+244,2025-12-12,282,Cliente 282,Fernanda Costa,Monitor,Informática,6,1091.03,10,6546.18,654.62,5891.56,Boleto,1,Marketplace,São Paulo,SP,Cancelada
+245,2026-07-14,72,Cliente 072,Bruno Martins,Impressora,Escritório,8,1448.62,15,11588.96,1738.34,9850.62,Cartão de Crédito,3,Televendas,Campinas,SP,Cancelada
+246,2026-02-27,4,Cliente 004,Mariana Alves,Notebook,Informática,9,3311.62,20,29804.58,5960.92,23843.66,PIX,1,Site,Recife,PE,Concluída
+247,2026-05-15,248,Cliente 248,Ana Souza,Teclado,Informática,1,179.68,5,179.68,8.98,170.7,PIX,1,Loja Física,Campinas,SP,Concluída
+248,2025-01-18,147,Cliente 147,Camila Ferreira,Tablet,Eletrônicos,1,746.83,15,746.83,112.02,634.81,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+249,2025-07-16,124,Cliente 124,Lucas Ribeiro,Caixa de Som,Eletrônicos,3,217.72,0,653.16,0.0,653.16,Cartão de Crédito,9,Aplicativo,Curitiba,PR,Concluída
+250,2025-08-20,125,Cliente 125,Fernanda Costa,Headset,Informática,7,177.68,5,1243.76,62.19,1181.57,Transferência,1,Loja Física,Belo Horizonte,MG,Concluída
+251,2025-02-27,244,Cliente 244,Patrícia Gomes,Roteador,Informática,1,192.93,5,192.93,9.65,183.28,Transferência,1,Loja Física,Rio de Janeiro,RJ,Concluída
+252,2026-06-25,49,Cliente 049,Larissa Barros,Mouse,Informática,8,305.15,15,2441.2,366.18,2075.02,Transferência,1,Loja Física,Campinas,SP,Concluída
+253,2026-08-01,279,Cliente 279,Patrícia Gomes,Caixa de Som,Eletrônicos,10,623.05,0,6230.5,0.0,6230.5,Cartão de Débito,1,Loja Física,Recife,PE,Concluída
+254,2025-03-20,204,Cliente 204,Fernanda Costa,Roteador,Informática,6,132.21,0,793.26,0.0,793.26,Cartão de Crédito,3,Televendas,Brasília,DF,Concluída
+255,2025-03-22,72,Cliente 072,Camila Ferreira,Roteador,Informática,7,648.09,10,4536.63,453.66,4082.97,Boleto,1,Aplicativo,Campinas,SP,Concluída
+256,2025-12-01,204,Cliente 204,Ana Souza,Tablet,Eletrônicos,4,3048.29,0,12193.16,0.0,12193.16,Transferência,1,Aplicativo,Brasília,DF,Concluída
+257,2026-08-23,96,Cliente 096,Patrícia Gomes,Smart TV,Eletrônicos,8,2717.88,10,21743.04,2174.3,19568.74,Boleto,1,Marketplace,Rio de Janeiro,RJ,Concluída
+258,2025-06-07,138,Cliente 138,Juliana Rocha,Mesa,Escritório,5,1846.6,15,9233.0,1384.95,7848.05,PIX,1,Site,Recife,PE,Concluída
+259,2025-10-04,185,Cliente 185,Carlos Lima,Smartphone,Eletrônicos,6,1390.13,0,8340.78,0.0,8340.78,Boleto,1,Site,Jundiaí,SP,Concluída
+260,2025-04-02,14,Cliente 014,Rafael Oliveira,Tablet,Eletrônicos,8,2259.56,10,18076.48,1807.65,16268.83,PIX,1,Televendas,Rio de Janeiro,RJ,Concluída
+261,2025-03-28,199,Cliente 199,Diego Carvalho,Mesa,Escritório,6,1961.51,0,11769.06,0.0,11769.06,Boleto,1,Televendas,Jundiaí,SP,Concluída
+262,2025-10-03,72,Cliente 072,Fernanda Costa,Monitor,Informática,10,1585.88,15,15858.8,2378.82,13479.98,Cartão de Crédito,5,Marketplace,Rio de Janeiro,RJ,Concluída
+263,2025-09-15,185,Cliente 185,João Santos,Teclado,Informática,7,203.14,0,1421.98,0.0,1421.98,PIX,1,Marketplace,Belo Horizonte,MG,Concluída
+264,2026-01-25,171,Cliente 171,Beatriz Melo,Monitor,Informática,8,881.85,0,7054.8,0.0,7054.8,Boleto,1,Aplicativo,Fortaleza,CE,Concluída
+265,2025-11-18,246,Cliente 246,Mariana Alves,Tablet,Eletrônicos,10,1081.15,0,10811.5,0.0,10811.5,Cartão de Crédito,7,Aplicativo,Brasília,DF,Concluída
+266,2025-10-15,193,Cliente 193,André Nunes,Webcam,Informática,8,680.66,20,5445.28,1089.06,4356.22,Cartão de Débito,1,Marketplace,São Paulo,SP,Concluída
+267,2026-04-18,14,Cliente 014,Diego Carvalho,Caixa de Som,Eletrônicos,10,319.78,10,3197.8,319.78,2878.02,Transferência,1,Site,Salvador,BA,Concluída
+268,2025-11-07,72,Cliente 072,João Santos,Headset,Informática,2,717.84,20,1435.68,287.14,1148.54,Boleto,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+269,2026-08-20,246,Cliente 246,Juliana Rocha,Webcam,Informática,7,573.45,0,4014.15,0.0,4014.15,Transferência,1,Televendas,Belo Horizonte,MG,Concluída
+270,2025-04-22,44,Cliente 044,Beatriz Melo,Caixa de Som,Eletrônicos,7,698.01,20,4886.07,977.21,3908.86,Transferência,1,Site,Campinas,SP,Concluída
+271,2026-03-17,170,Cliente 170,Carlos Lima,Smartphone,Eletrônicos,3,3876.2,0,11628.6,0.0,11628.6,Boleto,1,Loja Física,Brasília,DF,Concluída
+272,2026-04-02,114,Cliente 114,Rafael Oliveira,Monitor,Informática,9,1969.65,10,17726.85,1772.68,15954.17,Transferência,1,Marketplace,Brasília,DF,Concluída
+273,2025-04-18,248,Cliente 248,Fernanda Costa,Impressora,Escritório,10,1896.35,0,18963.5,0.0,18963.5,PIX,1,Marketplace,Campinas,SP,Cancelada
+274,2025-12-18,160,Cliente 160,Bruno Martins,Mouse,Informática,2,301.08,15,602.16,90.32,511.84,Cartão de Débito,1,Site,Salvador,BA,Concluída
+275,2025-03-10,164,Cliente 164,Fernanda Costa,Smartphone,Eletrônicos,8,1349.07,15,10792.56,1618.88,9173.68,Boleto,1,Loja Física,Belém,PA,Concluída
+276,2026-06-13,125,Cliente 125,Mariana Alves,Mouse,Informática,1,306.26,15,306.26,45.94,260.32,Cartão de Crédito,9,Site,Recife,PE,Concluída
+277,2026-03-19,96,Cliente 096,Juliana Rocha,Tablet,Eletrônicos,8,1349.2,5,10793.6,539.68,10253.92,Cartão de Crédito,1,Televendas,Goiânia,GO,Concluída
+278,2025-10-13,106,Cliente 106,Beatriz Melo,Smart TV,Eletrônicos,10,3704.81,0,37048.1,0.0,37048.1,Cartão de Crédito,12,Loja Física,Belém,PA,Concluída
+279,2025-09-26,59,Cliente 059,Patrícia Gomes,SSD 1TB,Informática,9,367.87,0,3310.83,0.0,3310.83,Boleto,1,Marketplace,São Paulo,SP,Concluída
+280,2025-12-23,59,Cliente 059,Rafael Oliveira,Impressora,Escritório,6,1714.09,10,10284.54,1028.45,9256.09,Transferência,1,Marketplace,Rio de Janeiro,RJ,Concluída
+281,2025-05-01,161,Cliente 161,João Santos,Roteador,Informática,5,836.57,10,4182.85,418.29,3764.56,Cartão de Crédito,5,Loja Física,Recife,PE,Concluída
+282,2026-01-28,295,Cliente 295,Juliana Rocha,Webcam,Informática,3,406.49,5,1219.47,60.97,1158.5,Cartão de Crédito,3,Marketplace,Brasília,DF,Concluída
+283,2025-11-19,96,Cliente 096,André Nunes,Webcam,Informática,3,432.95,5,1298.85,64.94,1233.91,Cartão de Crédito,8,Televendas,Jundiaí,SP,Concluída
+284,2026-05-22,259,Cliente 259,Juliana Rocha,Smartphone,Eletrônicos,1,3129.2,0,3129.2,0.0,3129.2,Transferência,1,Marketplace,Rio de Janeiro,RJ,Concluída
+285,2025-10-27,113,Cliente 113,Ana Souza,Roteador,Informática,8,501.19,0,4009.52,0.0,4009.52,PIX,1,Aplicativo,Brasília,DF,Concluída
+286,2026-06-08,282,Cliente 282,Carlos Lima,Headset,Informática,3,689.94,10,2069.82,206.98,1862.84,Boleto,1,Televendas,Belém,PA,Concluída
+287,2026-07-14,226,Cliente 226,João Santos,SSD 1TB,Informática,9,666.94,0,6002.46,0.0,6002.46,PIX,1,Marketplace,Curitiba,PR,Concluída
+288,2025-03-31,179,Cliente 179,Bruno Martins,Roteador,Informática,4,352.21,0,1408.84,0.0,1408.84,Cartão de Débito,1,Loja Física,Belo Horizonte,MG,Concluída
+289,2025-06-19,220,Cliente 220,Lucas Ribeiro,Monitor,Informática,4,2078.19,10,8312.76,831.28,7481.48,Cartão de Débito,1,Site,Belém,PA,Concluída
+290,2026-07-06,144,Cliente 144,Mariana Alves,Roteador,Informática,4,748.24,10,2992.96,299.3,2693.66,Transferência,1,Aplicativo,Campinas,SP,Cancelada
+291,2026-02-26,70,Cliente 070,Larissa Barros,Headset,Informática,5,538.1,20,2690.5,538.1,2152.4,PIX,1,Loja Física,Curitiba,PR,Cancelada
+292,2025-09-11,165,Cliente 165,Beatriz Melo,Roteador,Informática,3,667.11,0,2001.33,0.0,2001.33,Cartão de Crédito,11,Marketplace,São Paulo,SP,Concluída
+293,2026-02-17,48,Cliente 048,Camila Ferreira,Mesa,Escritório,5,1548.67,5,7743.35,387.17,7356.18,PIX,1,Aplicativo,Belo Horizonte,MG,Concluída
+294,2025-04-06,2,Cliente 002,Diego Carvalho,Caixa de Som,Eletrônicos,6,600.17,5,3601.02,180.05,3420.97,Transferência,1,Marketplace,Campinas,SP,Concluída
+295,2026-03-16,112,Cliente 112,André Nunes,Webcam,Informática,6,610.06,20,3660.36,732.07,2928.29,Boleto,1,Site,Curitiba,PR,Concluída
+296,2025-12-18,249,Cliente 249,Larissa Barros,Smartphone,Eletrônicos,5,2453.67,10,12268.35,1226.84,11041.51,Transferência,1,Loja Física,Salvador,BA,Concluída
+297,2025-01-01,234,Cliente 234,Juliana Rocha,Impressora,Escritório,8,581.75,20,4654.0,930.8,3723.2,Boleto,1,Site,Salvador,BA,Cancelada
+298,2026-01-05,48,Cliente 048,Fernanda Costa,Caixa de Som,Eletrônicos,3,1070.36,0,3211.08,0.0,3211.08,Cartão de Débito,1,Loja Física,Salvador,BA,Concluída
+299,2025-04-04,220,Cliente 220,Diego Carvalho,Caixa de Som,Eletrônicos,3,156.97,15,470.91,70.64,400.27,Cartão de Crédito,2,Loja Física,Jundiaí,SP,Concluída
+300,2025-01-09,5,Cliente 005,Diego Carvalho,Mouse,Informática,3,232.17,10,696.51,69.65,626.86,Boleto,1,Aplicativo,Goiânia,GO,Concluída
+301,2025-04-02,197,Cliente 197,Diego Carvalho,Roteador,Informática,7,661.34,5,4629.38,231.47,4397.91,Cartão de Crédito,2,Loja Física,Recife,PE,Concluída
+302,2026-06-28,36,Cliente 036,Lucas Ribeiro,Caixa de Som,Eletrônicos,5,250.84,20,1254.2,250.84,1003.36,Cartão de Crédito,1,Televendas,Salvador,BA,Concluída
+303,2026-03-30,211,Cliente 211,André Nunes,Smart TV,Eletrônicos,6,5139.92,15,30839.52,4625.93,26213.59,Cartão de Crédito,4,Loja Física,Belém,PA,Concluída
+304,2025-05-24,162,Cliente 162,João Santos,Teclado,Informática,2,331.73,5,663.46,33.17,630.29,Boleto,1,Aplicativo,Campinas,SP,Concluída
+305,2025-11-05,14,Cliente 014,João Santos,Monitor,Informática,9,1721.7,15,15495.3,2324.3,13171.0,Cartão de Débito,1,Televendas,Brasília,DF,Concluída
+306,2025-04-26,198,Cliente 198,João Santos,Monitor,Informática,7,1202.42,0,8416.94,0.0,8416.94,Boleto,1,Marketplace,São Paulo,SP,Concluída
+307,2026-02-01,68,Cliente 068,André Nunes,Mouse,Informática,9,317.73,0,2859.57,0.0,2859.57,Cartão de Débito,1,Televendas,Campinas,SP,Concluída
+308,2025-01-15,35,Cliente 035,Fernanda Costa,Cadeira,Escritório,3,1455.95,20,4367.85,873.57,3494.28,PIX,1,Site,Recife,PE,Concluída
+309,2026-03-10,213,Cliente 213,Diego Carvalho,Notebook,Informática,7,4871.81,15,34102.67,5115.4,28987.27,Transferência,1,Marketplace,Belém,PA,Concluída
+310,2026-06-08,41,Cliente 041,Larissa Barros,Cadeira,Escritório,9,1243.27,0,11189.43,0.0,11189.43,Cartão de Débito,1,Site,Recife,PE,Cancelada
+311,2026-03-24,159,Cliente 159,Diego Carvalho,Teclado,Informática,9,223.97,10,2015.73,201.57,1814.16,PIX,1,Site,Goiânia,GO,Concluída
+312,2025-06-29,159,Cliente 159,Carlos Lima,Mouse,Informática,7,93.64,10,655.48,65.55,589.93,PIX,1,Loja Física,Brasília,DF,Concluída
+313,2025-06-20,133,Cliente 133,Rafael Oliveira,Webcam,Informática,1,198.3,0,198.3,0.0,198.3,Transferência,1,Site,Curitiba,PR,Concluída
+314,2025-10-06,220,Cliente 220,Camila Ferreira,Roteador,Informática,5,691.69,0,3458.45,0.0,3458.45,Cartão de Débito,1,Loja Física,Fortaleza,CE,Concluída
+315,2026-08-04,256,Cliente 256,Mariana Alves,Mesa,Escritório,2,1318.26,10,2636.52,263.65,2372.87,PIX,1,Aplicativo,Campinas,SP,Concluída
+316,2026-06-06,117,Cliente 117,Ana Souza,SSD 1TB,Informática,2,700.31,15,1400.62,210.09,1190.53,PIX,1,Loja Física,Belém,PA,Concluída
+317,2025-02-06,92,Cliente 092,Camila Ferreira,Notebook,Informática,4,3351.74,0,13406.96,0.0,13406.96,Cartão de Crédito,12,Marketplace,Rio de Janeiro,RJ,Concluída
+318,2026-01-17,293,Cliente 293,Carlos Lima,Monitor,Informática,7,2256.95,0,15798.65,0.0,15798.65,PIX,1,Televendas,Jundiaí,SP,Concluída
+319,2026-04-22,36,Cliente 036,André Nunes,Notebook,Informática,3,3936.51,10,11809.53,1180.95,10628.58,Boleto,1,Aplicativo,Fortaleza,CE,Concluída
+320,2025-10-26,103,Cliente 103,Lucas Ribeiro,Headset,Informática,6,183.06,5,1098.36,54.92,1043.44,Cartão de Débito,1,Aplicativo,Fortaleza,CE,Concluída
+321,2025-06-04,126,Cliente 126,Ana Souza,Monitor,Informática,8,1326.07,5,10608.56,530.43,10078.13,Transferência,1,Marketplace,São Paulo,SP,Concluída
+322,2026-01-21,1,Cliente 001,André Nunes,Cadeira,Escritório,6,1272.12,15,7632.72,1144.91,6487.81,Cartão de Débito,1,Aplicativo,Fortaleza,CE,Concluída
+323,2025-02-14,48,Cliente 048,Larissa Barros,Cadeira,Escritório,4,958.73,0,3834.92,0.0,3834.92,Cartão de Débito,1,Site,Salvador,BA,Concluída
+324,2025-04-08,298,Cliente 298,Camila Ferreira,Cadeira,Escritório,7,1366.23,0,9563.61,0.0,9563.61,PIX,1,Site,Belo Horizonte,MG,Concluída
+325,2025-10-26,122,Cliente 122,Fernanda Costa,Tablet,Eletrônicos,2,2357.31,0,4714.62,0.0,4714.62,Cartão de Crédito,6,Marketplace,Rio de Janeiro,RJ,Concluída
+326,2025-05-20,104,Cliente 104,Beatriz Melo,Webcam,Informática,6,290.83,0,1744.98,0.0,1744.98,PIX,1,Televendas,São Paulo,SP,Concluída
+327,2026-01-02,275,Cliente 275,Beatriz Melo,Mouse,Informática,3,190.37,0,571.11,0.0,571.11,PIX,1,Site,Rio de Janeiro,RJ,Concluída
+328,2025-08-09,21,Cliente 021,André Nunes,Smart TV,Eletrônicos,5,5777.16,0,28885.8,0.0,28885.8,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+329,2025-09-24,154,Cliente 154,André Nunes,Webcam,Informática,4,681.04,5,2724.16,136.21,2587.95,PIX,1,Site,Curitiba,PR,Concluída
+330,2025-04-15,237,Cliente 237,Beatriz Melo,Tablet,Eletrônicos,8,2256.67,10,18053.36,1805.34,16248.02,PIX,1,Site,São Paulo,SP,Concluída
+331,2026-08-20,44,Cliente 044,Lucas Ribeiro,Notebook,Informática,4,3631.36,20,14525.44,2905.09,11620.35,Cartão de Débito,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+332,2025-04-05,66,Cliente 066,Larissa Barros,Mouse,Informática,1,349.18,0,349.18,0.0,349.18,Boleto,1,Aplicativo,Goiânia,GO,Concluída
+333,2025-01-31,255,Cliente 255,Juliana Rocha,Smart TV,Eletrônicos,1,2423.15,10,2423.15,242.31,2180.84,Boleto,1,Marketplace,Rio de Janeiro,RJ,Concluída
+334,2025-10-30,126,Cliente 126,Bruno Martins,Monitor,Informática,3,1167.47,5,3502.41,175.12,3327.29,PIX,1,Marketplace,Salvador,BA,Concluída
+335,2026-06-23,103,Cliente 103,João Santos,Smart TV,Eletrônicos,1,2029.84,5,2029.84,101.49,1928.35,Boleto,1,Televendas,Salvador,BA,Concluída
+336,2026-05-30,290,Cliente 290,Rafael Oliveira,Tablet,Eletrônicos,6,2043.12,20,12258.72,2451.74,9806.98,Cartão de Débito,1,Marketplace,Belo Horizonte,MG,Concluída
+337,2026-06-27,242,Cliente 242,Rafael Oliveira,Notebook,Informática,6,5170.48,0,31022.88,0.0,31022.88,PIX,1,Televendas,Jundiaí,SP,Cancelada
+338,2025-08-13,29,Cliente 029,Lucas Ribeiro,Teclado,Informática,2,191.62,0,383.24,0.0,383.24,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+339,2025-12-27,15,Cliente 015,Lucas Ribeiro,Roteador,Informática,3,257.36,10,772.08,77.21,694.87,Cartão de Débito,1,Televendas,Campinas,SP,Concluída
+340,2025-02-27,47,Cliente 047,João Santos,Monitor,Informática,8,1621.61,0,12972.88,0.0,12972.88,PIX,1,Televendas,Belo Horizonte,MG,Concluída
+341,2025-07-01,175,Cliente 175,Larissa Barros,Cadeira,Escritório,8,350.99,10,2807.92,280.79,2527.13,Cartão de Crédito,6,Loja Física,São Paulo,SP,Concluída
+342,2026-01-18,38,Cliente 038,Diego Carvalho,Mesa,Escritório,3,1805.14,20,5415.42,1083.08,4332.34,Cartão de Débito,1,Marketplace,Curitiba,PR,Concluída
+343,2025-11-21,250,Cliente 250,Mariana Alves,Smartphone,Eletrônicos,5,2383.97,0,11919.85,0.0,11919.85,Boleto,1,Televendas,Belém,PA,Concluída
+344,2026-01-23,90,Cliente 090,Fernanda Costa,Caixa de Som,Eletrônicos,10,965.69,0,9656.9,0.0,9656.9,Transferência,1,Aplicativo,Goiânia,GO,Concluída
+345,2025-07-06,17,Cliente 017,Lucas Ribeiro,Webcam,Informática,1,669.27,10,669.27,66.93,602.34,Transferência,1,Aplicativo,Rio de Janeiro,RJ,Cancelada
+346,2025-03-21,170,Cliente 170,João Santos,Mesa,Escritório,4,1569.38,0,6277.52,0.0,6277.52,Cartão de Crédito,6,Aplicativo,Belo Horizonte,MG,Concluída
+347,2025-01-12,229,Cliente 229,Fernanda Costa,Caixa de Som,Eletrônicos,2,1003.83,15,2007.66,301.15,1706.51,Cartão de Débito,1,Site,Goiânia,GO,Concluída
+348,2026-01-31,25,Cliente 025,Bruno Martins,Mouse,Informática,6,134.43,0,806.58,0.0,806.58,PIX,1,Marketplace,Belém,PA,Cancelada
+349,2025-04-14,193,Cliente 193,André Nunes,Caixa de Som,Eletrônicos,7,642.39,5,4496.73,224.84,4271.89,Transferência,1,Marketplace,Campinas,SP,Concluída
+350,2025-11-23,11,Cliente 011,Fernanda Costa,Mesa,Escritório,4,734.65,0,2938.6,0.0,2938.6,Cartão de Débito,1,Loja Física,Fortaleza,CE,Concluída
+351,2026-05-10,174,Cliente 174,Diego Carvalho,Teclado,Informática,7,155.97,0,1091.79,0.0,1091.79,PIX,1,Loja Física,Curitiba,PR,Concluída
+352,2025-12-06,52,Cliente 052,João Santos,Impressora,Escritório,3,1734.27,5,5202.81,260.14,4942.67,PIX,1,Site,Salvador,BA,Concluída
+353,2025-02-20,50,Cliente 050,Juliana Rocha,Cadeira,Escritório,9,734.63,0,6611.67,0.0,6611.67,Cartão de Crédito,10,Televendas,Jundiaí,SP,Concluída
+354,2025-07-24,246,Cliente 246,Carlos Lima,Teclado,Informática,1,237.94,5,237.94,11.9,226.04,Cartão de Débito,1,Loja Física,Recife,PE,Concluída
+355,2026-04-28,204,Cliente 204,Bruno Martins,Impressora,Escritório,5,2455.26,5,12276.3,613.82,11662.48,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+356,2025-02-15,229,Cliente 229,Fernanda Costa,Cadeira,Escritório,7,618.08,5,4326.56,216.33,4110.23,Cartão de Crédito,8,Marketplace,Campinas,SP,Concluída
+357,2025-12-19,44,Cliente 044,Beatriz Melo,Roteador,Informática,5,560.11,0,2800.55,0.0,2800.55,PIX,1,Televendas,Belém,PA,Concluída
+358,2026-07-03,215,Cliente 215,Patrícia Gomes,SSD 1TB,Informática,10,386.93,0,3869.3,0.0,3869.3,Transferência,1,Marketplace,Rio de Janeiro,RJ,Concluída
+359,2026-08-08,258,Cliente 258,Larissa Barros,Monitor,Informática,8,1208.05,5,9664.4,483.22,9181.18,PIX,1,Televendas,Belém,PA,Concluída
+360,2025-08-05,86,Cliente 086,Beatriz Melo,Impressora,Escritório,10,837.52,20,8375.2,1675.04,6700.16,Cartão de Crédito,4,Site,Belo Horizonte,MG,Concluída
+361,2025-11-24,133,Cliente 133,Larissa Barros,Mouse,Informática,7,118.56,20,829.92,165.98,663.94,Cartão de Crédito,12,Loja Física,Goiânia,GO,Concluída
+362,2025-01-13,235,Cliente 235,Beatriz Melo,Cadeira,Escritório,7,1150.48,20,8053.36,1610.67,6442.69,Transferência,1,Televendas,Jundiaí,SP,Concluída
+363,2025-04-13,299,Cliente 299,Larissa Barros,SSD 1TB,Informática,7,332.88,0,2330.16,0.0,2330.16,Transferência,1,Loja Física,Salvador,BA,Concluída
+364,2026-05-13,197,Cliente 197,Lucas Ribeiro,Mouse,Informática,5,311.57,0,1557.85,0.0,1557.85,Cartão de Débito,1,Televendas,Rio de Janeiro,RJ,Concluída
+365,2026-02-10,20,Cliente 020,Larissa Barros,Teclado,Informática,5,255.22,10,1276.1,127.61,1148.49,Boleto,1,Aplicativo,Brasília,DF,Concluída
+366,2025-11-15,156,Cliente 156,Fernanda Costa,Notebook,Informática,8,6238.76,0,49910.08,0.0,49910.08,Cartão de Débito,1,Marketplace,Fortaleza,CE,Concluída
+367,2025-11-25,227,Cliente 227,Fernanda Costa,Impressora,Escritório,2,2446.37,0,4892.74,0.0,4892.74,Cartão de Débito,1,Marketplace,Salvador,BA,Concluída
+368,2026-01-18,265,Cliente 265,André Nunes,Mouse,Informática,4,188.1,20,752.4,150.48,601.92,Boleto,1,Loja Física,Rio de Janeiro,RJ,Concluída
+369,2026-08-06,269,Cliente 269,Ana Souza,Teclado,Informática,2,217.56,10,435.12,43.51,391.61,Cartão de Crédito,3,Site,Rio de Janeiro,RJ,Concluída
+370,2025-10-08,102,Cliente 102,Rafael Oliveira,Monitor,Informática,1,1124.13,5,1124.13,56.21,1067.92,Cartão de Débito,1,Marketplace,Fortaleza,CE,Concluída
+371,2025-07-01,229,Cliente 229,André Nunes,Impressora,Escritório,2,1878.29,0,3756.58,0.0,3756.58,Boleto,1,Marketplace,Campinas,SP,Concluída
+372,2025-01-29,146,Cliente 146,Juliana Rocha,Smartphone,Eletrônicos,6,1652.16,0,9912.96,0.0,9912.96,PIX,1,Loja Física,Belém,PA,Concluída
+373,2026-02-24,138,Cliente 138,Camila Ferreira,Mesa,Escritório,4,1949.94,15,7799.76,1169.96,6629.8,Cartão de Crédito,1,Loja Física,São Paulo,SP,Concluída
+374,2025-10-09,157,Cliente 157,Juliana Rocha,Teclado,Informática,3,336.47,0,1009.41,0.0,1009.41,Cartão de Débito,1,Marketplace,São Paulo,SP,Concluída
+375,2026-08-22,204,Cliente 204,Carlos Lima,Smart TV,Eletrônicos,5,2669.22,0,13346.1,0.0,13346.1,Transferência,1,Loja Física,Goiânia,GO,Concluída
+376,2025-04-21,153,Cliente 153,Bruno Martins,Impressora,Escritório,6,1644.84,10,9869.04,986.9,8882.14,Cartão de Débito,1,Loja Física,Brasília,DF,Concluída
+377,2025-06-03,97,Cliente 097,Camila Ferreira,Headset,Informática,6,748.89,0,4493.34,0.0,4493.34,Cartão de Débito,1,Site,Goiânia,GO,Concluída
+378,2026-05-25,14,Cliente 014,Fernanda Costa,SSD 1TB,Informática,10,469.93,0,4699.3,0.0,4699.3,Cartão de Crédito,5,Marketplace,Goiânia,GO,Concluída
+379,2026-07-02,114,Cliente 114,Patrícia Gomes,Webcam,Informática,1,449.81,10,449.81,44.98,404.83,Cartão de Débito,1,Marketplace,São Paulo,SP,Concluída
+380,2025-10-28,93,Cliente 093,Carlos Lima,Impressora,Escritório,6,1539.26,20,9235.56,1847.11,7388.45,Transferência,1,Marketplace,Salvador,BA,Concluída
+381,2025-08-16,46,Cliente 046,Rafael Oliveira,Headset,Informática,9,676.93,0,6092.37,0.0,6092.37,Cartão de Débito,1,Site,Goiânia,GO,Concluída
+382,2025-10-29,300,Cliente 300,Bruno Martins,Headset,Informática,7,695.31,0,4867.17,0.0,4867.17,Cartão de Débito,1,Loja Física,Campinas,SP,Concluída
+383,2026-05-28,100,Cliente 100,Carlos Lima,Roteador,Informática,10,572.64,10,5726.4,572.64,5153.76,Boleto,1,Marketplace,Recife,PE,Concluída
+384,2026-02-24,176,Cliente 176,Lucas Ribeiro,Tablet,Eletrônicos,1,3138.38,0,3138.38,0.0,3138.38,Cartão de Crédito,8,Site,Salvador,BA,Concluída
+385,2025-03-01,161,Cliente 161,Ana Souza,Webcam,Informática,3,567.36,5,1702.08,85.1,1616.98,Cartão de Crédito,8,Aplicativo,Campinas,SP,Concluída
+386,2026-03-21,67,Cliente 067,Patrícia Gomes,SSD 1TB,Informática,3,550.85,0,1652.55,0.0,1652.55,PIX,1,Marketplace,Belo Horizonte,MG,Concluída
+387,2025-11-26,8,Cliente 008,Beatriz Melo,Smart TV,Eletrônicos,7,1622.88,10,11360.16,1136.02,10224.14,Cartão de Débito,1,Televendas,São Paulo,SP,Concluída
+388,2025-05-13,160,Cliente 160,Carlos Lima,Impressora,Escritório,1,1772.04,0,1772.04,0.0,1772.04,Cartão de Débito,1,Marketplace,São Paulo,SP,Concluída
+389,2026-06-17,234,Cliente 234,Lucas Ribeiro,Headset,Informática,3,167.66,0,502.98,0.0,502.98,Cartão de Débito,1,Televendas,Jundiaí,SP,Concluída
+390,2026-02-18,85,Cliente 085,Ana Souza,Caixa de Som,Eletrônicos,3,477.01,5,1431.03,71.55,1359.48,Cartão de Crédito,4,Site,Campinas,SP,Concluída
+391,2026-01-11,64,Cliente 064,Diego Carvalho,Teclado,Informática,4,390.97,10,1563.88,156.39,1407.49,Cartão de Crédito,11,Loja Física,Curitiba,PR,Concluída
+392,2025-04-21,25,Cliente 025,Patrícia Gomes,Impressora,Escritório,5,2053.94,10,10269.7,1026.97,9242.73,Transferência,1,Loja Física,Fortaleza,CE,Concluída
+393,2025-06-06,243,Cliente 243,João Santos,Mouse,Informática,7,188.85,0,1321.95,0.0,1321.95,Cartão de Débito,1,Loja Física,Curitiba,PR,Concluída
+394,2026-03-05,71,Cliente 071,André Nunes,Impressora,Escritório,2,1841.84,0,3683.68,0.0,3683.68,Transferência,1,Loja Física,Brasília,DF,Concluída
+395,2025-07-24,102,Cliente 102,Beatriz Melo,Mesa,Escritório,2,944.74,20,1889.48,377.9,1511.58,Boleto,1,Aplicativo,Recife,PE,Concluída
+396,2026-05-24,281,Cliente 281,Larissa Barros,Monitor,Informática,6,1895.84,0,11375.04,0.0,11375.04,PIX,1,Site,Salvador,BA,Concluída
+397,2026-08-11,57,Cliente 057,Patrícia Gomes,Smart TV,Eletrônicos,6,2749.08,0,16494.48,0.0,16494.48,PIX,1,Marketplace,Goiânia,GO,Concluída
+398,2026-04-13,119,Cliente 119,Fernanda Costa,Mouse,Informática,9,81.76,15,735.84,110.38,625.46,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+399,2026-03-13,161,Cliente 161,Diego Carvalho,Mouse,Informática,3,313.5,20,940.5,188.1,752.4,Cartão de Débito,1,Loja Física,Jundiaí,SP,Concluída
+400,2026-01-02,169,Cliente 169,Larissa Barros,SSD 1TB,Informática,1,284.55,0,284.55,0.0,284.55,Cartão de Crédito,8,Televendas,Goiânia,GO,Concluída
+401,2026-02-14,206,Cliente 206,Bruno Martins,Webcam,Informática,2,323.57,0,647.14,0.0,647.14,PIX,1,Aplicativo,Salvador,BA,Concluída
+402,2025-03-02,68,Cliente 068,André Nunes,Webcam,Informática,8,579.94,15,4639.52,695.93,3943.59,PIX,1,Site,Salvador,BA,Concluída
+403,2026-01-24,93,Cliente 093,Beatriz Melo,Caixa de Som,Eletrônicos,10,630.94,10,6309.4,630.94,5678.46,Boleto,1,Aplicativo,Goiânia,GO,Concluída
+404,2025-02-17,226,Cliente 226,Carlos Lima,Roteador,Informática,3,496.8,5,1490.4,74.52,1415.88,Boleto,1,Aplicativo,Recife,PE,Concluída
+405,2025-12-13,115,Cliente 115,Camila Ferreira,Notebook,Informática,9,5732.84,10,51595.56,5159.56,46436.0,Transferência,1,Televendas,Belém,PA,Concluída
+406,2026-01-30,178,Cliente 178,Mariana Alves,Mesa,Escritório,2,1207.48,15,2414.96,362.24,2052.72,Boleto,1,Televendas,São Paulo,SP,Concluída
+407,2025-06-19,254,Cliente 254,Carlos Lima,Mesa,Escritório,1,470.38,0,470.38,0.0,470.38,Boleto,1,Marketplace,Curitiba,PR,Concluída
+408,2025-08-29,207,Cliente 207,Carlos Lima,Smartphone,Eletrônicos,5,1131.61,0,5658.05,0.0,5658.05,Boleto,1,Marketplace,Curitiba,PR,Concluída
+409,2026-05-25,61,Cliente 061,Diego Carvalho,Mesa,Escritório,8,604.03,5,4832.24,241.61,4590.63,Cartão de Débito,1,Loja Física,Belo Horizonte,MG,Concluída
+410,2026-06-05,156,Cliente 156,Camila Ferreira,Tablet,Eletrônicos,1,2259.97,0,2259.97,0.0,2259.97,Transferência,1,Site,Recife,PE,Concluída
+411,2026-07-28,170,Cliente 170,Beatriz Melo,Smart TV,Eletrônicos,6,3380.38,0,20282.28,0.0,20282.28,Boleto,1,Televendas,São Paulo,SP,Concluída
+412,2025-12-16,2,Cliente 002,Rafael Oliveira,Webcam,Informática,6,529.55,0,3177.3,0.0,3177.3,Cartão de Crédito,11,Aplicativo,Recife,PE,Concluída
+413,2025-04-20,210,Cliente 210,Fernanda Costa,Smartphone,Eletrônicos,2,1110.58,0,2221.16,0.0,2221.16,Cartão de Crédito,10,Site,Belo Horizonte,MG,Concluída
+414,2026-03-01,56,Cliente 056,Ana Souza,Caixa de Som,Eletrônicos,7,337.15,20,2360.05,472.01,1888.04,Cartão de Débito,1,Televendas,São Paulo,SP,Concluída
+415,2025-01-05,256,Cliente 256,Camila Ferreira,Caixa de Som,Eletrônicos,8,603.13,10,4825.04,482.5,4342.54,Cartão de Crédito,12,Loja Física,Curitiba,PR,Concluída
+416,2025-05-12,89,Cliente 089,Carlos Lima,Tablet,Eletrônicos,10,2052.21,10,20522.1,2052.21,18469.89,Transferência,1,Marketplace,Salvador,BA,Concluída
+417,2025-10-08,128,Cliente 128,Juliana Rocha,Mesa,Escritório,6,1332.19,5,7993.14,399.66,7593.48,Transferência,1,Aplicativo,Rio de Janeiro,RJ,Cancelada
+418,2026-07-15,154,Cliente 154,André Nunes,Smart TV,Eletrônicos,3,2277.08,10,6831.24,683.12,6148.12,Transferência,1,Aplicativo,Belém,PA,Concluída
+419,2025-12-20,149,Cliente 149,Larissa Barros,Caixa de Som,Eletrônicos,9,795.84,0,7162.56,0.0,7162.56,Transferência,1,Site,São Paulo,SP,Cancelada
+420,2025-12-27,60,Cliente 060,Camila Ferreira,Impressora,Escritório,3,1532.59,15,4597.77,689.67,3908.1,Cartão de Débito,1,Marketplace,Goiânia,GO,Concluída
+421,2025-01-14,217,Cliente 217,Camila Ferreira,Impressora,Escritório,7,1864.77,20,13053.39,2610.68,10442.71,Cartão de Débito,1,Loja Física,Curitiba,PR,Concluída
+422,2025-09-14,147,Cliente 147,Mariana Alves,Teclado,Informática,1,364.8,0,364.8,0.0,364.8,Cartão de Crédito,1,Aplicativo,Jundiaí,SP,Concluída
+423,2025-08-18,288,Cliente 288,Diego Carvalho,Cadeira,Escritório,1,870.09,5,870.09,43.5,826.59,Transferência,1,Televendas,Recife,PE,Concluída
+424,2025-11-17,214,Cliente 214,Camila Ferreira,Cadeira,Escritório,5,1354.76,0,6773.8,0.0,6773.8,Boleto,1,Loja Física,Rio de Janeiro,RJ,Concluída
+425,2026-07-14,189,Cliente 189,Diego Carvalho,Headset,Informática,4,573.01,20,2292.04,458.41,1833.63,Cartão de Crédito,10,Site,Belo Horizonte,MG,Concluída
+426,2026-06-11,89,Cliente 089,Carlos Lima,Monitor,Informática,5,1462.99,15,7314.95,1097.24,6217.71,Cartão de Crédito,7,Loja Física,Recife,PE,Concluída
+427,2026-04-23,170,Cliente 170,Diego Carvalho,Cadeira,Escritório,5,538.6,10,2693.0,269.3,2423.7,PIX,1,Site,Jundiaí,SP,Concluída
+428,2026-05-18,155,Cliente 155,Beatriz Melo,Caixa de Som,Eletrônicos,6,756.57,20,4539.42,907.88,3631.54,Transferência,1,Televendas,Goiânia,GO,Concluída
+429,2025-06-13,259,Cliente 259,Juliana Rocha,Mouse,Informática,6,212.36,0,1274.16,0.0,1274.16,PIX,1,Televendas,Curitiba,PR,Concluída
+430,2026-01-05,170,Cliente 170,Fernanda Costa,Mouse,Informática,6,124.15,0,744.9,0.0,744.9,Cartão de Débito,1,Site,Goiânia,GO,Cancelada
+431,2025-12-21,59,Cliente 059,Bruno Martins,Mesa,Escritório,9,1281.0,10,11529.0,1152.9,10376.1,PIX,1,Site,Goiânia,GO,Concluída
+432,2025-04-27,196,Cliente 196,Juliana Rocha,Mesa,Escritório,10,876.7,0,8767.0,0.0,8767.0,Cartão de Débito,1,Aplicativo,Goiânia,GO,Concluída
+433,2026-04-02,261,Cliente 261,Bruno Martins,Headset,Informática,1,785.28,20,785.28,157.06,628.22,Transferência,1,Loja Física,Campinas,SP,Concluída
+434,2026-07-01,276,Cliente 276,Ana Souza,Impressora,Escritório,4,1174.61,0,4698.44,0.0,4698.44,Cartão de Crédito,11,Loja Física,Recife,PE,Concluída
+435,2026-03-22,276,Cliente 276,Patrícia Gomes,Impressora,Escritório,4,2236.65,5,8946.6,447.33,8499.27,Cartão de Crédito,2,Site,Recife,PE,Concluída
+436,2026-07-26,129,Cliente 129,Carlos Lima,Webcam,Informática,6,122.73,0,736.38,0.0,736.38,Cartão de Crédito,10,Site,Fortaleza,CE,Concluída
+437,2026-02-03,9,Cliente 009,Patrícia Gomes,Tablet,Eletrônicos,7,1963.15,5,13742.05,687.1,13054.95,Cartão de Débito,1,Loja Física,Rio de Janeiro,RJ,Concluída
+438,2026-01-02,38,Cliente 038,Larissa Barros,Impressora,Escritório,10,673.31,15,6733.1,1009.97,5723.13,PIX,1,Televendas,Brasília,DF,Concluída
+439,2025-02-01,203,Cliente 203,Bruno Martins,SSD 1TB,Informática,5,565.09,0,2825.45,0.0,2825.45,Boleto,1,Site,Belo Horizonte,MG,Concluída
+440,2025-11-02,74,Cliente 074,Patrícia Gomes,Teclado,Informática,7,416.68,20,2916.76,583.35,2333.41,Cartão de Débito,1,Aplicativo,Curitiba,PR,Cancelada
+441,2026-08-10,3,Cliente 003,Lucas Ribeiro,Notebook,Informática,9,6086.73,0,54780.57,0.0,54780.57,PIX,1,Marketplace,Recife,PE,Concluída
+442,2026-02-27,109,Cliente 109,Larissa Barros,Mouse,Informática,5,120.92,15,604.6,90.69,513.91,Cartão de Débito,1,Televendas,Belém,PA,Concluída
+443,2026-08-04,93,Cliente 093,André Nunes,Teclado,Informática,4,342.92,0,1371.68,0.0,1371.68,PIX,1,Loja Física,São Paulo,SP,Concluída
+444,2025-09-14,35,Cliente 035,Carlos Lima,Caixa de Som,Eletrônicos,9,607.39,10,5466.51,546.65,4919.86,Cartão de Débito,1,Site,Recife,PE,Concluída
+445,2025-10-19,52,Cliente 052,Lucas Ribeiro,Smart TV,Eletrônicos,6,3349.98,15,20099.88,3014.98,17084.9,Cartão de Crédito,2,Site,Goiânia,GO,Concluída
+446,2026-08-03,79,Cliente 079,Lucas Ribeiro,Smart TV,Eletrônicos,6,4620.08,0,27720.48,0.0,27720.48,Transferência,1,Aplicativo,Belém,PA,Concluída
+447,2026-01-04,142,Cliente 142,Mariana Alves,Tablet,Eletrônicos,3,713.53,0,2140.59,0.0,2140.59,Boleto,1,Aplicativo,São Paulo,SP,Concluída
+448,2025-06-29,56,Cliente 056,Patrícia Gomes,Smart TV,Eletrônicos,8,3357.83,0,26862.64,0.0,26862.64,Transferência,1,Televendas,Belo Horizonte,MG,Concluída
+449,2025-01-20,39,Cliente 039,André Nunes,Headset,Informática,3,770.65,0,2311.95,0.0,2311.95,PIX,1,Televendas,Jundiaí,SP,Concluída
+450,2026-07-19,19,Cliente 019,Fernanda Costa,Roteador,Informática,10,571.54,20,5715.4,1143.08,4572.32,Cartão de Crédito,9,Televendas,Brasília,DF,Concluída
+451,2026-04-21,69,Cliente 069,Camila Ferreira,SSD 1TB,Informática,3,451.93,0,1355.79,0.0,1355.79,Cartão de Débito,1,Televendas,Brasília,DF,Concluída
+452,2025-05-24,264,Cliente 264,Bruno Martins,Smartphone,Eletrônicos,9,948.72,0,8538.48,0.0,8538.48,Cartão de Crédito,3,Site,Brasília,DF,Concluída
+453,2026-05-15,113,Cliente 113,João Santos,Mesa,Escritório,3,1737.86,5,5213.58,260.68,4952.9,PIX,1,Loja Física,Campinas,SP,Concluída
+454,2026-04-11,241,Cliente 241,Larissa Barros,Monitor,Informática,1,1836.6,10,1836.6,183.66,1652.94,Boleto,1,Loja Física,Campinas,SP,Concluída
+455,2026-08-16,135,Cliente 135,Camila Ferreira,Impressora,Escritório,6,751.29,10,4507.74,450.77,4056.97,Cartão de Débito,1,Televendas,Goiânia,GO,Concluída
+456,2026-01-21,129,Cliente 129,Larissa Barros,Impressora,Escritório,7,1262.33,15,8836.31,1325.45,7510.86,Transferência,1,Site,Recife,PE,Concluída
+457,2025-05-23,257,Cliente 257,Bruno Martins,Smartphone,Eletrônicos,6,3139.56,5,18837.36,941.87,17895.49,PIX,1,Site,Brasília,DF,Concluída
+458,2025-08-24,61,Cliente 061,Juliana Rocha,Cadeira,Escritório,5,656.7,0,3283.5,0.0,3283.5,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+459,2025-09-07,12,Cliente 012,Ana Souza,Smart TV,Eletrônicos,8,3947.2,10,31577.6,3157.76,28419.84,Boleto,1,Site,Salvador,BA,Concluída
+460,2025-06-20,29,Cliente 029,Fernanda Costa,Teclado,Informática,3,348.11,0,1044.33,0.0,1044.33,Cartão de Crédito,3,Televendas,Brasília,DF,Cancelada
+461,2025-08-10,44,Cliente 044,Bruno Martins,Mesa,Escritório,10,1565.84,15,15658.4,2348.76,13309.64,Cartão de Débito,1,Televendas,Belém,PA,Cancelada
+462,2026-08-20,74,Cliente 074,André Nunes,Roteador,Informática,8,253.04,20,2024.32,404.86,1619.46,Transferência,1,Site,Rio de Janeiro,RJ,Concluída
+463,2025-08-24,36,Cliente 036,Juliana Rocha,Cadeira,Escritório,5,593.2,15,2966.0,444.9,2521.1,Boleto,1,Marketplace,Campinas,SP,Concluída
+464,2025-04-09,77,Cliente 077,Mariana Alves,Notebook,Informática,4,4924.95,10,19699.8,1969.98,17729.82,Boleto,1,Marketplace,Goiânia,GO,Concluída
+465,2026-05-09,48,Cliente 048,Patrícia Gomes,Mesa,Escritório,1,1986.07,10,1986.07,198.61,1787.46,PIX,1,Site,Curitiba,PR,Concluída
+466,2026-03-07,268,Cliente 268,Rafael Oliveira,Cadeira,Escritório,1,1650.6,20,1650.6,330.12,1320.48,Boleto,1,Loja Física,Goiânia,GO,Concluída
+467,2025-04-11,295,Cliente 295,Juliana Rocha,Tablet,Eletrônicos,4,3327.58,5,13310.32,665.52,12644.8,Cartão de Débito,1,Site,Rio de Janeiro,RJ,Concluída
+468,2026-02-23,279,Cliente 279,Fernanda Costa,SSD 1TB,Informática,4,707.74,0,2830.96,0.0,2830.96,Transferência,1,Site,Jundiaí,SP,Concluída
+469,2025-07-30,193,Cliente 193,Diego Carvalho,Webcam,Informática,1,446.79,0,446.79,0.0,446.79,PIX,1,Aplicativo,Curitiba,PR,Concluída
+470,2026-03-10,275,Cliente 275,Lucas Ribeiro,Mouse,Informática,3,183.56,10,550.68,55.07,495.61,Cartão de Débito,1,Aplicativo,Jundiaí,SP,Concluída
+471,2025-07-03,248,Cliente 248,Rafael Oliveira,Impressora,Escritório,7,2022.2,5,14155.4,707.77,13447.63,Transferência,1,Televendas,Curitiba,PR,Concluída
+472,2025-05-02,71,Cliente 071,Diego Carvalho,Headset,Informática,5,541.69,20,2708.45,541.69,2166.76,Boleto,1,Site,Belém,PA,Concluída
+473,2025-02-23,282,Cliente 282,Mariana Alves,Webcam,Informática,3,160.17,10,480.51,48.05,432.46,Cartão de Débito,1,Marketplace,Rio de Janeiro,RJ,Cancelada
+474,2025-03-07,46,Cliente 046,Fernanda Costa,Notebook,Informática,2,5916.74,5,11833.48,591.67,11241.81,Boleto,1,Site,Brasília,DF,Concluída
+475,2025-02-28,147,Cliente 147,Beatriz Melo,Mesa,Escritório,1,1717.87,5,1717.87,85.89,1631.98,Transferência,1,Site,Brasília,DF,Concluída
+476,2025-02-04,100,Cliente 100,Beatriz Melo,Smart TV,Eletrônicos,1,2588.37,15,2588.37,388.26,2200.11,Cartão de Débito,1,Televendas,Curitiba,PR,Concluída
+477,2025-01-01,123,Cliente 123,Mariana Alves,Webcam,Informática,4,469.11,15,1876.44,281.47,1594.97,Cartão de Débito,1,Loja Física,Fortaleza,CE,Cancelada
+478,2026-06-15,103,Cliente 103,Ana Souza,SSD 1TB,Informática,7,445.97,5,3121.79,156.09,2965.7,Transferência,1,Loja Física,Rio de Janeiro,RJ,Concluída
+479,2025-10-11,178,Cliente 178,João Santos,Cadeira,Escritório,5,1402.9,10,7014.5,701.45,6313.05,Cartão de Débito,1,Televendas,Brasília,DF,Cancelada
+480,2025-04-20,260,Cliente 260,Camila Ferreira,Smart TV,Eletrônicos,7,4417.04,0,30919.28,0.0,30919.28,Boleto,1,Loja Física,Salvador,BA,Concluída
+481,2026-03-30,129,Cliente 129,Juliana Rocha,Smartphone,Eletrônicos,2,4593.53,0,9187.06,0.0,9187.06,Transferência,1,Televendas,Curitiba,PR,Concluída
+482,2026-05-09,15,Cliente 015,Carlos Lima,Monitor,Informática,6,2334.11,5,14004.66,700.23,13304.43,Boleto,1,Aplicativo,Goiânia,GO,Concluída
+483,2026-06-13,181,Cliente 181,Camila Ferreira,Impressora,Escritório,4,1869.98,0,7479.92,0.0,7479.92,Boleto,1,Loja Física,Campinas,SP,Concluída
+484,2026-07-22,39,Cliente 039,Larissa Barros,Headset,Informática,4,329.72,5,1318.88,65.94,1252.94,Cartão de Débito,1,Site,Goiânia,GO,Concluída
+485,2025-07-24,256,Cliente 256,João Santos,Smartphone,Eletrônicos,4,5013.85,0,20055.4,0.0,20055.4,Cartão de Crédito,12,Site,Salvador,BA,Concluída
+486,2025-04-20,80,Cliente 080,Carlos Lima,Monitor,Informática,4,1044.7,0,4178.8,0.0,4178.8,Cartão de Débito,1,Loja Física,Brasília,DF,Concluída
+487,2026-01-16,247,Cliente 247,Lucas Ribeiro,Impressora,Escritório,8,1746.96,20,13975.68,2795.14,11180.54,PIX,1,Aplicativo,Curitiba,PR,Concluída
+488,2026-02-12,144,Cliente 144,João Santos,Caixa de Som,Eletrônicos,10,1055.65,5,10556.5,527.83,10028.67,Transferência,1,Televendas,Salvador,BA,Concluída
+489,2026-02-08,178,Cliente 178,André Nunes,Cadeira,Escritório,7,1043.56,10,7304.92,730.49,6574.43,Transferência,1,Site,Fortaleza,CE,Concluída
+490,2026-01-24,108,Cliente 108,Lucas Ribeiro,Mouse,Informática,9,193.42,15,1740.78,261.12,1479.66,PIX,1,Loja Física,Fortaleza,CE,Concluída
+491,2025-12-18,242,Cliente 242,Rafael Oliveira,Mesa,Escritório,5,777.52,0,3887.6,0.0,3887.6,Cartão de Débito,1,Site,São Paulo,SP,Concluída
+492,2026-04-07,144,Cliente 144,Mariana Alves,Monitor,Informática,7,1891.21,0,13238.47,0.0,13238.47,Boleto,1,Televendas,Campinas,SP,Concluída
+493,2026-03-19,285,Cliente 285,André Nunes,Mesa,Escritório,4,1874.83,15,7499.32,1124.9,6374.42,Cartão de Crédito,7,Site,Jundiaí,SP,Concluída
+494,2025-05-18,256,Cliente 256,Larissa Barros,Webcam,Informática,3,383.79,0,1151.37,0.0,1151.37,Boleto,1,Televendas,Salvador,BA,Concluída
+495,2025-04-12,204,Cliente 204,Diego Carvalho,Smartphone,Eletrônicos,8,2280.16,10,18241.28,1824.13,16417.15,PIX,1,Site,Brasília,DF,Concluída
+496,2025-09-24,172,Cliente 172,Rafael Oliveira,Roteador,Informática,5,491.7,15,2458.5,368.77,2089.73,Boleto,1,Aplicativo,Recife,PE,Concluída
+497,2026-08-14,102,Cliente 102,Lucas Ribeiro,Caixa de Som,Eletrônicos,5,478.55,5,2392.75,119.64,2273.11,Cartão de Débito,1,Televendas,Recife,PE,Concluída
+498,2025-03-22,229,Cliente 229,Juliana Rocha,SSD 1TB,Informática,5,446.9,15,2234.5,335.18,1899.32,Boleto,1,Televendas,Curitiba,PR,Concluída
+499,2026-02-19,293,Cliente 293,André Nunes,Impressora,Escritório,3,2243.1,15,6729.3,1009.39,5719.91,Boleto,1,Loja Física,Campinas,SP,Concluída
+500,2025-10-05,203,Cliente 203,Larissa Barros,Smartphone,Eletrônicos,4,2342.02,15,9368.08,1405.21,7962.87,Cartão de Débito,1,Marketplace,Jundiaí,SP,Concluída
+501,2025-01-24,95,Cliente 095,Mariana Alves,Smartphone,Eletrônicos,10,3296.3,5,32963.0,1648.15,31314.85,Cartão de Crédito,12,Site,Rio de Janeiro,RJ,Concluída
+502,2026-04-30,33,Cliente 033,Camila Ferreira,Webcam,Informática,2,226.34,5,452.68,22.63,430.05,PIX,1,Loja Física,Recife,PE,Concluída
+503,2025-03-28,80,Cliente 080,Patrícia Gomes,Tablet,Eletrônicos,9,2841.99,0,25577.91,0.0,25577.91,Cartão de Débito,1,Marketplace,Recife,PE,Concluída
+504,2025-01-30,88,Cliente 088,Ana Souza,Monitor,Informática,5,1453.37,0,7266.85,0.0,7266.85,Transferência,1,Aplicativo,Salvador,BA,Concluída
+505,2026-04-01,281,Cliente 281,Mariana Alves,Smartphone,Eletrônicos,8,3049.09,20,24392.72,4878.54,19514.18,Cartão de Débito,1,Televendas,Curitiba,PR,Concluída
+506,2026-07-01,269,Cliente 269,Fernanda Costa,Mesa,Escritório,8,1554.33,15,12434.64,1865.2,10569.44,Boleto,1,Aplicativo,Brasília,DF,Concluída
+507,2025-11-07,80,Cliente 080,Ana Souza,Monitor,Informática,2,1451.16,0,2902.32,0.0,2902.32,Cartão de Débito,1,Loja Física,Rio de Janeiro,RJ,Concluída
+508,2026-05-04,252,Cliente 252,Fernanda Costa,SSD 1TB,Informática,3,441.63,5,1324.89,66.24,1258.65,PIX,1,Loja Física,Curitiba,PR,Concluída
+509,2025-07-13,192,Cliente 192,Juliana Rocha,SSD 1TB,Informática,5,560.59,20,2802.95,560.59,2242.36,Transferência,1,Televendas,Fortaleza,CE,Concluída
+510,2025-09-27,113,Cliente 113,Carlos Lima,Monitor,Informática,3,1915.39,15,5746.17,861.93,4884.24,Boleto,1,Marketplace,Rio de Janeiro,RJ,Concluída
+511,2025-10-03,273,Cliente 273,Juliana Rocha,Cadeira,Escritório,10,1520.98,15,15209.8,2281.47,12928.33,Cartão de Débito,1,Site,Jundiaí,SP,Concluída
+512,2025-10-06,232,Cliente 232,Diego Carvalho,Teclado,Informática,3,208.73,15,626.19,93.93,532.26,Transferência,1,Televendas,Belo Horizonte,MG,Concluída
+513,2025-10-16,53,Cliente 053,Fernanda Costa,Smartphone,Eletrônicos,1,1599.89,10,1599.89,159.99,1439.9,Cartão de Crédito,3,Marketplace,Fortaleza,CE,Concluída
+514,2025-11-16,216,Cliente 216,Beatriz Melo,Monitor,Informática,2,956.16,5,1912.32,95.62,1816.7,Cartão de Débito,1,Marketplace,São Paulo,SP,Cancelada
+515,2026-02-06,137,Cliente 137,Carlos Lima,Smart TV,Eletrônicos,1,3218.22,20,3218.22,643.64,2574.58,PIX,1,Televendas,Salvador,BA,Concluída
+516,2026-01-30,128,Cliente 128,Beatriz Melo,Monitor,Informática,5,2089.33,20,10446.65,2089.33,8357.32,PIX,1,Marketplace,Fortaleza,CE,Concluída
+517,2026-04-30,107,Cliente 107,Juliana Rocha,Notebook,Informática,4,4720.75,20,18883.0,3776.6,15106.4,Transferência,1,Aplicativo,Recife,PE,Cancelada
+518,2026-05-08,130,Cliente 130,Patrícia Gomes,Teclado,Informática,1,395.34,10,395.34,39.53,355.81,PIX,1,Aplicativo,Curitiba,PR,Concluída
+519,2025-11-29,223,Cliente 223,Ana Souza,Caixa de Som,Eletrônicos,1,1050.02,0,1050.02,0.0,1050.02,Cartão de Crédito,3,Aplicativo,Recife,PE,Concluída
+520,2026-01-16,80,Cliente 080,Beatriz Melo,Tablet,Eletrônicos,4,725.0,0,2900.0,0.0,2900.0,Boleto,1,Loja Física,Brasília,DF,Concluída
+521,2025-12-31,31,Cliente 031,Patrícia Gomes,Smart TV,Eletrônicos,2,4961.13,0,9922.26,0.0,9922.26,PIX,1,Site,Goiânia,GO,Concluída
+522,2026-03-26,178,Cliente 178,Diego Carvalho,SSD 1TB,Informática,2,339.14,0,678.28,0.0,678.28,Transferência,1,Site,Campinas,SP,Concluída
+523,2026-07-27,225,Cliente 225,Fernanda Costa,Tablet,Eletrônicos,6,2728.32,0,16369.92,0.0,16369.92,Boleto,1,Televendas,Fortaleza,CE,Concluída
+524,2026-07-22,141,Cliente 141,Mariana Alves,Monitor,Informática,10,1017.27,0,10172.7,0.0,10172.7,Boleto,1,Loja Física,Campinas,SP,Concluída
+525,2026-06-03,1,Cliente 001,Juliana Rocha,Smart TV,Eletrônicos,5,5615.15,10,28075.75,2807.57,25268.18,Boleto,1,Site,Campinas,SP,Concluída
+526,2026-02-01,276,Cliente 276,João Santos,Mesa,Escritório,6,1808.03,0,10848.18,0.0,10848.18,PIX,1,Televendas,Campinas,SP,Concluída
+527,2025-04-24,165,Cliente 165,Carlos Lima,SSD 1TB,Informática,9,352.44,0,3171.96,0.0,3171.96,Boleto,1,Televendas,Campinas,SP,Concluída
+528,2025-07-16,249,Cliente 249,Carlos Lima,Notebook,Informática,3,3789.51,0,11368.53,0.0,11368.53,PIX,1,Loja Física,São Paulo,SP,Concluída
+529,2025-02-20,132,Cliente 132,Rafael Oliveira,Roteador,Informática,7,633.18,10,4432.26,443.23,3989.03,Transferência,1,Site,Brasília,DF,Concluída
+530,2026-04-25,41,Cliente 041,Beatriz Melo,Mouse,Informática,1,329.76,0,329.76,0.0,329.76,Boleto,1,Loja Física,Goiânia,GO,Concluída
+531,2026-06-26,137,Cliente 137,Ana Souza,Webcam,Informática,7,593.22,20,4152.54,830.51,3322.03,PIX,1,Loja Física,Belém,PA,Concluída
+532,2026-01-30,273,Cliente 273,João Santos,Mouse,Informática,4,338.57,0,1354.28,0.0,1354.28,Cartão de Crédito,4,Televendas,Recife,PE,Concluída
+533,2026-01-02,296,Cliente 296,Patrícia Gomes,Mesa,Escritório,3,1427.24,10,4281.72,428.17,3853.55,PIX,1,Marketplace,Rio de Janeiro,RJ,Concluída
+534,2025-12-12,259,Cliente 259,Patrícia Gomes,Tablet,Eletrônicos,2,1167.07,0,2334.14,0.0,2334.14,Boleto,1,Site,Curitiba,PR,Concluída
+535,2026-02-27,191,Cliente 191,Beatriz Melo,Mesa,Escritório,8,2083.66,0,16669.28,0.0,16669.28,Cartão de Débito,1,Marketplace,Curitiba,PR,Concluída
+536,2025-09-18,282,Cliente 282,Rafael Oliveira,Smartphone,Eletrônicos,10,2007.32,10,20073.2,2007.32,18065.88,Boleto,1,Marketplace,São Paulo,SP,Concluída
+537,2025-05-19,266,Cliente 266,Larissa Barros,Tablet,Eletrônicos,1,2733.68,0,2733.68,0.0,2733.68,PIX,1,Aplicativo,Brasília,DF,Concluída
+538,2026-06-08,284,Cliente 284,Camila Ferreira,Monitor,Informática,4,2154.72,0,8618.88,0.0,8618.88,Cartão de Débito,1,Televendas,Belém,PA,Cancelada
+539,2026-01-11,136,Cliente 136,Larissa Barros,Teclado,Informática,2,105.47,0,210.94,0.0,210.94,Cartão de Crédito,10,Site,Salvador,BA,Concluída
+540,2025-11-29,40,Cliente 040,Beatriz Melo,SSD 1TB,Informática,5,323.2,5,1616.0,80.8,1535.2,Cartão de Crédito,8,Site,Brasília,DF,Concluída
+541,2026-08-14,20,Cliente 020,Juliana Rocha,Caixa de Som,Eletrônicos,10,1001.47,0,10014.7,0.0,10014.7,Cartão de Débito,1,Loja Física,Brasília,DF,Concluída
+542,2025-08-21,62,Cliente 062,Diego Carvalho,Caixa de Som,Eletrônicos,6,482.72,20,2896.32,579.26,2317.06,Boleto,1,Televendas,Rio de Janeiro,RJ,Cancelada
+543,2026-08-02,277,Cliente 277,Mariana Alves,Impressora,Escritório,7,655.55,10,4588.85,458.88,4129.97,Cartão de Débito,1,Aplicativo,Fortaleza,CE,Concluída
+544,2026-06-01,295,Cliente 295,Carlos Lima,Monitor,Informática,3,785.88,15,2357.64,353.65,2003.99,Boleto,1,Site,Rio de Janeiro,RJ,Concluída
+545,2025-02-20,293,Cliente 293,Camila Ferreira,SSD 1TB,Informática,7,349.57,0,2446.99,0.0,2446.99,Boleto,1,Marketplace,Recife,PE,Concluída
+546,2026-07-27,247,Cliente 247,João Santos,Tablet,Eletrônicos,9,1916.58,15,17249.22,2587.38,14661.84,Cartão de Crédito,8,Marketplace,Salvador,BA,Concluída
+547,2025-03-15,125,Cliente 125,Fernanda Costa,Monitor,Informática,9,1747.19,15,15724.71,2358.71,13366.0,Cartão de Crédito,7,Aplicativo,Curitiba,PR,Concluída
+548,2025-07-15,179,Cliente 179,Rafael Oliveira,Mesa,Escritório,2,646.93,5,1293.86,64.69,1229.17,Cartão de Débito,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+549,2026-03-28,75,Cliente 075,Ana Souza,Notebook,Informática,5,3758.54,0,18792.7,0.0,18792.7,Boleto,1,Site,Brasília,DF,Concluída
+550,2025-09-06,28,Cliente 028,Lucas Ribeiro,Smartphone,Eletrônicos,3,4385.58,20,13156.74,2631.35,10525.39,PIX,1,Site,Recife,PE,Concluída
+551,2026-04-28,231,Cliente 231,Ana Souza,Roteador,Informática,5,130.71,15,653.55,98.03,555.52,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+552,2025-05-25,248,Cliente 248,Diego Carvalho,Cadeira,Escritório,4,645.51,10,2582.04,258.2,2323.84,Transferência,1,Loja Física,Jundiaí,SP,Concluída
+553,2025-10-05,103,Cliente 103,Ana Souza,Caixa de Som,Eletrônicos,9,147.83,0,1330.47,0.0,1330.47,Cartão de Débito,1,Marketplace,Fortaleza,CE,Concluída
+554,2025-01-20,56,Cliente 056,Fernanda Costa,Notebook,Informática,2,4482.53,0,8965.06,0.0,8965.06,Cartão de Débito,1,Marketplace,Goiânia,GO,Concluída
+555,2025-04-01,273,Cliente 273,Mariana Alves,Tablet,Eletrônicos,9,3434.51,0,30910.59,0.0,30910.59,Boleto,1,Site,Campinas,SP,Concluída
+556,2025-11-09,272,Cliente 272,Rafael Oliveira,Smart TV,Eletrônicos,9,6139.11,0,55251.99,0.0,55251.99,Cartão de Crédito,8,Marketplace,Fortaleza,CE,Concluída
+557,2026-05-29,121,Cliente 121,Fernanda Costa,Notebook,Informática,6,5458.23,0,32749.38,0.0,32749.38,Cartão de Débito,1,Loja Física,Goiânia,GO,Concluída
+558,2025-08-19,144,Cliente 144,Mariana Alves,Caixa de Som,Eletrônicos,7,1079.44,20,7556.08,1511.22,6044.86,Transferência,1,Aplicativo,Fortaleza,CE,Concluída
+559,2026-03-04,117,Cliente 117,João Santos,Impressora,Escritório,3,721.2,5,2163.6,108.18,2055.42,Transferência,1,Televendas,Curitiba,PR,Concluída
+560,2026-08-18,71,Cliente 071,Camila Ferreira,Headset,Informática,10,360.38,10,3603.8,360.38,3243.42,Cartão de Crédito,11,Site,Salvador,BA,Concluída
+561,2025-11-22,81,Cliente 081,Carlos Lima,Headset,Informática,9,783.98,5,7055.82,352.79,6703.03,Transferência,1,Televendas,Salvador,BA,Concluída
+562,2026-02-28,164,Cliente 164,Juliana Rocha,Webcam,Informática,2,210.48,20,420.96,84.19,336.77,PIX,1,Aplicativo,Salvador,BA,Concluída
+563,2025-01-27,95,Cliente 095,Beatriz Melo,Caixa de Som,Eletrônicos,5,267.15,0,1335.75,0.0,1335.75,Cartão de Crédito,10,Televendas,Recife,PE,Concluída
+564,2025-03-23,184,Cliente 184,Diego Carvalho,Mesa,Escritório,10,854.09,0,8540.9,0.0,8540.9,PIX,1,Marketplace,São Paulo,SP,Concluída
+565,2026-05-19,199,Cliente 199,Bruno Martins,Roteador,Informática,10,485.64,15,4856.4,728.46,4127.94,Cartão de Crédito,3,Site,Campinas,SP,Concluída
+566,2025-07-27,114,Cliente 114,Beatriz Melo,Notebook,Informática,7,5722.98,0,40060.86,0.0,40060.86,Boleto,1,Site,Jundiaí,SP,Concluída
+567,2025-09-10,235,Cliente 235,Juliana Rocha,Caixa de Som,Eletrônicos,8,1053.84,5,8430.72,421.54,8009.18,Cartão de Débito,1,Marketplace,Belém,PA,Concluída
+568,2026-06-22,275,Cliente 275,Patrícia Gomes,Mesa,Escritório,7,1710.35,5,11972.45,598.62,11373.83,Transferência,1,Loja Física,Brasília,DF,Concluída
+569,2026-02-10,276,Cliente 276,Diego Carvalho,Smart TV,Eletrônicos,8,5652.35,0,45218.8,0.0,45218.8,Transferência,1,Loja Física,São Paulo,SP,Concluída
+570,2026-04-18,147,Cliente 147,Mariana Alves,Cadeira,Escritório,1,625.28,5,625.28,31.26,594.02,Cartão de Débito,1,Marketplace,Rio de Janeiro,RJ,Concluída
+571,2026-05-28,47,Cliente 047,Carlos Lima,Caixa de Som,Eletrônicos,1,858.95,0,858.95,0.0,858.95,Boleto,1,Site,Belo Horizonte,MG,Concluída
+572,2025-07-03,13,Cliente 013,Bruno Martins,Caixa de Som,Eletrônicos,9,248.84,5,2239.56,111.98,2127.58,Boleto,1,Televendas,Campinas,SP,Concluída
+573,2025-05-07,84,Cliente 084,Carlos Lima,Caixa de Som,Eletrônicos,4,1070.8,0,4283.2,0.0,4283.2,Cartão de Débito,1,Loja Física,Jundiaí,SP,Concluída
+574,2026-01-23,82,Cliente 082,Camila Ferreira,Impressora,Escritório,6,716.35,15,4298.1,644.72,3653.38,Transferência,1,Marketplace,Rio de Janeiro,RJ,Concluída
+575,2025-07-03,75,Cliente 075,Beatriz Melo,Teclado,Informática,6,321.85,15,1931.1,289.67,1641.43,Cartão de Crédito,12,Loja Física,Salvador,BA,Concluída
+576,2025-01-04,104,Cliente 104,Lucas Ribeiro,Headset,Informática,8,330.81,0,2646.48,0.0,2646.48,Cartão de Crédito,5,Loja Física,Recife,PE,Concluída
+577,2025-08-11,122,Cliente 122,Lucas Ribeiro,Roteador,Informática,8,543.93,0,4351.44,0.0,4351.44,Boleto,1,Marketplace,Brasília,DF,Concluída
+578,2026-07-25,143,Cliente 143,André Nunes,Smart TV,Eletrônicos,2,4545.96,0,9091.92,0.0,9091.92,Transferência,1,Site,São Paulo,SP,Concluída
+579,2025-11-02,296,Cliente 296,Rafael Oliveira,Teclado,Informática,1,357.84,0,357.84,0.0,357.84,PIX,1,Loja Física,Salvador,BA,Concluída
+580,2026-07-30,294,Cliente 294,Mariana Alves,Tablet,Eletrônicos,3,1151.74,0,3455.22,0.0,3455.22,Transferência,1,Marketplace,Brasília,DF,Concluída
+581,2025-03-11,195,Cliente 195,Beatriz Melo,Smartphone,Eletrônicos,1,1328.38,0,1328.38,0.0,1328.38,Cartão de Débito,1,Marketplace,Campinas,SP,Concluída
+582,2026-06-24,169,Cliente 169,Juliana Rocha,Mouse,Informática,5,196.54,0,982.7,0.0,982.7,Cartão de Débito,1,Televendas,Belém,PA,Concluída
+583,2026-05-11,45,Cliente 045,Diego Carvalho,Monitor,Informática,10,798.91,10,7989.1,798.91,7190.19,Transferência,1,Televendas,Belém,PA,Cancelada
+584,2026-08-12,270,Cliente 270,Lucas Ribeiro,Webcam,Informática,5,356.23,20,1781.15,356.23,1424.92,Cartão de Débito,1,Aplicativo,Campinas,SP,Cancelada
+585,2025-07-04,253,Cliente 253,Larissa Barros,Mesa,Escritório,10,1318.69,15,13186.9,1978.04,11208.86,Boleto,1,Televendas,Goiânia,GO,Concluída
+586,2026-03-01,107,Cliente 107,Juliana Rocha,Headset,Informática,4,121.15,0,484.6,0.0,484.6,PIX,1,Loja Física,Belo Horizonte,MG,Concluída
+587,2025-03-11,131,Cliente 131,Fernanda Costa,Cadeira,Escritório,4,366.38,0,1465.52,0.0,1465.52,Cartão de Débito,1,Aplicativo,Belém,PA,Concluída
+588,2025-01-30,292,Cliente 292,André Nunes,Smartphone,Eletrônicos,1,1423.65,0,1423.65,0.0,1423.65,Boleto,1,Site,Campinas,SP,Concluída
+589,2026-05-09,70,Cliente 070,Mariana Alves,Roteador,Informática,6,839.38,5,5036.28,251.81,4784.47,PIX,1,Marketplace,Belo Horizonte,MG,Concluída
+590,2025-11-03,267,Cliente 267,Lucas Ribeiro,Cadeira,Escritório,6,1020.58,20,6123.48,1224.7,4898.78,PIX,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+591,2025-10-15,77,Cliente 077,André Nunes,Notebook,Informática,4,5105.41,0,20421.64,0.0,20421.64,PIX,1,Loja Física,Campinas,SP,Concluída
+592,2025-04-30,96,Cliente 096,André Nunes,Tablet,Eletrônicos,9,3058.74,10,27528.66,2752.87,24775.79,Boleto,1,Aplicativo,Brasília,DF,Concluída
+593,2026-04-08,191,Cliente 191,André Nunes,Smartphone,Eletrônicos,1,2148.89,0,2148.89,0.0,2148.89,Cartão de Crédito,5,Site,Belo Horizonte,MG,Concluída
+594,2026-06-03,228,Cliente 228,Ana Souza,Teclado,Informática,2,243.43,0,486.86,0.0,486.86,PIX,1,Marketplace,São Paulo,SP,Concluída
+595,2025-12-02,159,Cliente 159,Mariana Alves,Teclado,Informática,4,229.45,5,917.8,45.89,871.91,Transferência,1,Loja Física,Belém,PA,Concluída
+596,2025-04-29,268,Cliente 268,Ana Souza,Cadeira,Escritório,3,647.52,0,1942.56,0.0,1942.56,Boleto,1,Aplicativo,Belo Horizonte,MG,Cancelada
+597,2026-06-18,53,Cliente 053,Beatriz Melo,Impressora,Escritório,10,2250.16,0,22501.6,0.0,22501.6,PIX,1,Aplicativo,Belo Horizonte,MG,Concluída
+598,2025-10-21,99,Cliente 099,Fernanda Costa,SSD 1TB,Informática,5,580.26,0,2901.3,0.0,2901.3,Cartão de Crédito,9,Aplicativo,Campinas,SP,Concluída
+599,2026-07-28,8,Cliente 008,Camila Ferreira,Impressora,Escritório,2,1081.68,0,2163.36,0.0,2163.36,PIX,1,Loja Física,Jundiaí,SP,Concluída
+600,2025-09-08,294,Cliente 294,Mariana Alves,Smartphone,Eletrônicos,9,2365.03,0,21285.27,0.0,21285.27,Cartão de Débito,1,Loja Física,Belém,PA,Concluída
+601,2025-02-21,242,Cliente 242,Carlos Lima,Caixa de Som,Eletrônicos,6,694.63,0,4167.78,0.0,4167.78,PIX,1,Marketplace,Salvador,BA,Concluída
+602,2025-11-16,183,Cliente 183,Rafael Oliveira,Tablet,Eletrônicos,7,1201.15,10,8408.05,840.8,7567.25,Boleto,1,Site,Brasília,DF,Concluída
+603,2025-04-06,68,Cliente 068,André Nunes,Impressora,Escritório,9,703.16,20,6328.44,1265.69,5062.75,Transferência,1,Marketplace,Belo Horizonte,MG,Concluída
+604,2026-01-08,133,Cliente 133,Juliana Rocha,Headset,Informática,8,463.5,0,3708.0,0.0,3708.0,Transferência,1,Site,Salvador,BA,Concluída
+605,2025-03-08,16,Cliente 016,Bruno Martins,Impressora,Escritório,6,2088.12,0,12528.72,0.0,12528.72,Boleto,1,Loja Física,Belo Horizonte,MG,Concluída
+606,2026-06-05,66,Cliente 066,Carlos Lima,Smart TV,Eletrônicos,3,2983.06,0,8949.18,0.0,8949.18,Transferência,1,Marketplace,Brasília,DF,Concluída
+607,2026-04-18,273,Cliente 273,Juliana Rocha,SSD 1TB,Informática,2,433.16,15,866.32,129.95,736.37,Cartão de Débito,1,Televendas,Recife,PE,Concluída
+608,2025-08-02,175,Cliente 175,André Nunes,Mesa,Escritório,4,1408.91,5,5635.64,281.78,5353.86,PIX,1,Televendas,Rio de Janeiro,RJ,Concluída
+609,2025-03-21,89,Cliente 089,Diego Carvalho,Tablet,Eletrônicos,10,2904.51,10,29045.1,2904.51,26140.59,Cartão de Crédito,12,Televendas,Belém,PA,Concluída
+610,2025-06-30,228,Cliente 228,Fernanda Costa,Mouse,Informática,10,232.86,0,2328.6,0.0,2328.6,PIX,1,Marketplace,Curitiba,PR,Concluída
+611,2025-04-03,32,Cliente 032,João Santos,Mouse,Informática,10,283.69,5,2836.9,141.84,2695.06,Boleto,1,Site,Campinas,SP,Concluída
+612,2025-10-26,273,Cliente 273,Juliana Rocha,Caixa de Som,Eletrônicos,1,932.79,15,932.79,139.92,792.87,Boleto,1,Televendas,Salvador,BA,Concluída
+613,2026-03-22,156,Cliente 156,Diego Carvalho,Monitor,Informática,4,1858.58,0,7434.32,0.0,7434.32,Transferência,1,Aplicativo,Jundiaí,SP,Cancelada
+614,2025-03-05,151,Cliente 151,Rafael Oliveira,Mesa,Escritório,1,1520.11,10,1520.11,152.01,1368.1,Cartão de Crédito,9,Loja Física,Rio de Janeiro,RJ,Concluída
+615,2026-02-08,222,Cliente 222,Patrícia Gomes,Cadeira,Escritório,6,509.06,0,3054.36,0.0,3054.36,Cartão de Crédito,6,Marketplace,Fortaleza,CE,Concluída
+616,2026-07-23,97,Cliente 097,Juliana Rocha,Tablet,Eletrônicos,9,1291.41,0,11622.69,0.0,11622.69,Cartão de Crédito,6,Marketplace,Belo Horizonte,MG,Concluída
+617,2026-05-14,74,Cliente 074,Patrícia Gomes,Roteador,Informática,3,224.74,0,674.22,0.0,674.22,PIX,1,Marketplace,Goiânia,GO,Cancelada
+618,2025-07-04,218,Cliente 218,Bruno Martins,Teclado,Informática,2,146.26,20,292.52,58.5,234.02,Boleto,1,Televendas,Rio de Janeiro,RJ,Concluída
+619,2026-08-15,4,Cliente 004,Bruno Martins,Roteador,Informática,8,420.08,0,3360.64,0.0,3360.64,Boleto,1,Site,Salvador,BA,Concluída
+620,2026-08-05,20,Cliente 020,Bruno Martins,Headset,Informática,7,796.39,10,5574.73,557.47,5017.26,PIX,1,Aplicativo,Campinas,SP,Concluída
+621,2026-06-14,239,Cliente 239,Carlos Lima,Smart TV,Eletrônicos,2,2296.23,15,4592.46,688.87,3903.59,Cartão de Débito,1,Televendas,Curitiba,PR,Concluída
+622,2026-08-17,277,Cliente 277,Fernanda Costa,Mouse,Informática,4,197.01,15,788.04,118.21,669.83,PIX,1,Televendas,Goiânia,GO,Concluída
+623,2026-08-11,241,Cliente 241,Diego Carvalho,Smartphone,Eletrônicos,9,4481.22,5,40330.98,2016.55,38314.43,Transferência,1,Aplicativo,Belo Horizonte,MG,Concluída
+624,2026-08-01,156,Cliente 156,Fernanda Costa,SSD 1TB,Informática,5,415.93,0,2079.65,0.0,2079.65,Transferência,1,Loja Física,Belém,PA,Concluída
+625,2025-10-21,14,Cliente 014,Bruno Martins,Mesa,Escritório,3,1452.5,15,4357.5,653.62,3703.88,Transferência,1,Loja Física,Jundiaí,SP,Concluída
+626,2025-01-15,132,Cliente 132,Diego Carvalho,Mouse,Informática,5,133.09,10,665.45,66.55,598.9,Cartão de Débito,1,Loja Física,Jundiaí,SP,Concluída
+627,2025-09-25,90,Cliente 090,Beatriz Melo,Caixa de Som,Eletrônicos,10,912.86,15,9128.6,1369.29,7759.31,Cartão de Débito,1,Site,Belo Horizonte,MG,Concluída
+628,2026-05-23,79,Cliente 079,Beatriz Melo,SSD 1TB,Informática,9,685.15,0,6166.35,0.0,6166.35,Cartão de Crédito,7,Marketplace,Recife,PE,Concluída
+629,2025-04-29,136,Cliente 136,Ana Souza,Smart TV,Eletrônicos,3,2633.2,15,7899.6,1184.94,6714.66,PIX,1,Site,Campinas,SP,Concluída
+630,2026-02-04,195,Cliente 195,Bruno Martins,Smart TV,Eletrônicos,5,3933.7,20,19668.5,3933.7,15734.8,Cartão de Crédito,5,Site,Curitiba,PR,Concluída
+631,2026-06-27,162,Cliente 162,Patrícia Gomes,Tablet,Eletrônicos,1,1508.62,20,1508.62,301.72,1206.9,Boleto,1,Loja Física,Belo Horizonte,MG,Concluída
+632,2025-10-04,172,Cliente 172,Fernanda Costa,Cadeira,Escritório,6,1736.47,5,10418.82,520.94,9897.88,Cartão de Débito,1,Loja Física,Brasília,DF,Concluída
+633,2026-06-17,100,Cliente 100,Rafael Oliveira,Mesa,Escritório,7,1256.94,15,8798.58,1319.79,7478.79,Cartão de Crédito,11,Site,Belém,PA,Concluída
+634,2025-04-17,269,Cliente 269,Patrícia Gomes,Notebook,Informática,1,5944.58,0,5944.58,0.0,5944.58,PIX,1,Marketplace,Rio de Janeiro,RJ,Concluída
+635,2025-02-28,48,Cliente 048,Lucas Ribeiro,Webcam,Informática,5,251.14,0,1255.7,0.0,1255.7,Transferência,1,Site,Fortaleza,CE,Cancelada
+636,2026-01-20,67,Cliente 067,Patrícia Gomes,Impressora,Escritório,2,1930.75,0,3861.5,0.0,3861.5,Transferência,1,Televendas,Recife,PE,Concluída
+637,2026-04-10,39,Cliente 039,Larissa Barros,Teclado,Informática,2,375.22,0,750.44,0.0,750.44,Boleto,1,Aplicativo,Jundiaí,SP,Concluída
+638,2026-01-27,32,Cliente 032,Juliana Rocha,Webcam,Informática,6,254.4,20,1526.4,305.28,1221.12,Cartão de Débito,1,Aplicativo,Recife,PE,Cancelada
+639,2025-07-02,202,Cliente 202,Patrícia Gomes,Headset,Informática,5,249.89,0,1249.45,0.0,1249.45,Cartão de Crédito,8,Loja Física,Belo Horizonte,MG,Concluída
+640,2025-04-16,133,Cliente 133,Ana Souza,SSD 1TB,Informática,7,382.64,15,2678.48,401.77,2276.71,Boleto,1,Loja Física,Recife,PE,Concluída
+641,2025-02-08,1,Cliente 001,Patrícia Gomes,Webcam,Informática,5,566.34,0,2831.7,0.0,2831.7,Cartão de Crédito,7,Aplicativo,Belo Horizonte,MG,Concluída
+642,2026-03-23,245,Cliente 245,Juliana Rocha,Smartphone,Eletrônicos,7,3543.35,10,24803.45,2480.34,22323.11,Boleto,1,Loja Física,Belém,PA,Concluída
+643,2026-07-03,291,Cliente 291,Larissa Barros,Notebook,Informática,7,6348.71,20,44440.97,8888.19,35552.78,PIX,1,Aplicativo,Belo Horizonte,MG,Concluída
+644,2025-12-15,274,Cliente 274,Carlos Lima,Headset,Informática,7,160.29,15,1122.03,168.3,953.73,Cartão de Débito,1,Marketplace,Recife,PE,Concluída
+645,2026-02-04,154,Cliente 154,Larissa Barros,Headset,Informática,4,248.93,0,995.72,0.0,995.72,Cartão de Crédito,2,Aplicativo,Rio de Janeiro,RJ,Concluída
+646,2025-09-02,13,Cliente 013,Bruno Martins,Caixa de Som,Eletrônicos,8,908.86,0,7270.88,0.0,7270.88,Cartão de Crédito,7,Loja Física,Fortaleza,CE,Concluída
+647,2025-12-14,19,Cliente 019,Ana Souza,Impressora,Escritório,5,1524.38,20,7621.9,1524.38,6097.52,PIX,1,Aplicativo,Belo Horizonte,MG,Concluída
+648,2026-07-04,235,Cliente 235,Mariana Alves,Notebook,Informática,7,3590.02,20,25130.14,5026.03,20104.11,Transferência,1,Televendas,Goiânia,GO,Concluída
+649,2025-02-16,242,Cliente 242,João Santos,Mouse,Informática,1,273.28,5,273.28,13.66,259.62,PIX,1,Site,Goiânia,GO,Concluída
+650,2025-03-07,88,Cliente 088,André Nunes,Impressora,Escritório,1,2314.09,20,2314.09,462.82,1851.27,Boleto,1,Loja Física,Recife,PE,Concluída
+651,2026-02-16,173,Cliente 173,Rafael Oliveira,Mesa,Escritório,10,836.0,20,8360.0,1672.0,6688.0,Boleto,1,Loja Física,São Paulo,SP,Cancelada
+652,2025-12-10,89,Cliente 089,Carlos Lima,Mesa,Escritório,9,690.33,20,6212.97,1242.59,4970.38,PIX,1,Loja Física,São Paulo,SP,Concluída
+653,2025-09-07,225,Cliente 225,Larissa Barros,SSD 1TB,Informática,7,358.98,0,2512.86,0.0,2512.86,Cartão de Crédito,10,Loja Física,Curitiba,PR,Concluída
+654,2025-01-07,42,Cliente 042,Ana Souza,SSD 1TB,Informática,10,456.78,0,4567.8,0.0,4567.8,Boleto,1,Site,Fortaleza,CE,Cancelada
+655,2025-07-31,65,Cliente 065,Mariana Alves,Webcam,Informática,10,632.15,5,6321.5,316.07,6005.43,Boleto,1,Aplicativo,Belém,PA,Concluída
+656,2026-05-27,93,Cliente 093,Lucas Ribeiro,Tablet,Eletrônicos,4,3326.65,10,13306.6,1330.66,11975.94,PIX,1,Loja Física,Belém,PA,Concluída
+657,2025-05-01,99,Cliente 099,Camila Ferreira,SSD 1TB,Informática,5,443.49,0,2217.45,0.0,2217.45,Cartão de Crédito,2,Televendas,Curitiba,PR,Concluída
+658,2025-02-24,142,Cliente 142,João Santos,SSD 1TB,Informática,9,518.54,5,4666.86,233.34,4433.52,Cartão de Crédito,2,Site,Goiânia,GO,Concluída
+659,2026-01-08,28,Cliente 028,Fernanda Costa,Caixa de Som,Eletrônicos,8,647.27,0,5178.16,0.0,5178.16,PIX,1,Site,Goiânia,GO,Concluída
+660,2025-02-23,54,Cliente 054,Larissa Barros,Smartphone,Eletrônicos,10,4603.71,20,46037.1,9207.42,36829.68,PIX,1,Televendas,Belo Horizonte,MG,Concluída
+661,2026-08-17,228,Cliente 228,Rafael Oliveira,SSD 1TB,Informática,1,507.98,0,507.98,0.0,507.98,Cartão de Crédito,7,Site,Recife,PE,Concluída
+662,2025-08-31,51,Cliente 051,Diego Carvalho,Caixa de Som,Eletrônicos,6,353.07,0,2118.42,0.0,2118.42,Cartão de Crédito,7,Site,Campinas,SP,Concluída
+663,2025-08-10,75,Cliente 075,Larissa Barros,Monitor,Informática,2,1500.68,5,3001.36,150.07,2851.29,Boleto,1,Televendas,Fortaleza,CE,Concluída
+664,2025-07-27,139,Cliente 139,Rafael Oliveira,Tablet,Eletrônicos,6,1081.93,15,6491.58,973.74,5517.84,Cartão de Débito,1,Site,São Paulo,SP,Concluída
+665,2025-06-25,215,Cliente 215,Beatriz Melo,Mesa,Escritório,1,941.06,0,941.06,0.0,941.06,Boleto,1,Aplicativo,Belo Horizonte,MG,Concluída
+666,2026-08-15,88,Cliente 088,Camila Ferreira,Headset,Informática,10,234.46,20,2344.6,468.92,1875.68,Transferência,1,Site,Goiânia,GO,Concluída
+667,2025-10-13,237,Cliente 237,Ana Souza,Roteador,Informática,9,501.59,0,4514.31,0.0,4514.31,Boleto,1,Marketplace,Brasília,DF,Concluída
+668,2026-08-11,77,Cliente 077,Larissa Barros,Monitor,Informática,4,1256.4,10,5025.6,502.56,4523.04,Transferência,1,Loja Física,São Paulo,SP,Concluída
+669,2026-06-28,218,Cliente 218,Juliana Rocha,Notebook,Informática,1,6471.2,15,6471.2,970.68,5500.52,PIX,1,Marketplace,Curitiba,PR,Concluída
+670,2026-02-21,7,Cliente 007,João Santos,Webcam,Informática,2,371.46,0,742.92,0.0,742.92,Transferência,1,Site,Recife,PE,Concluída
+671,2026-08-08,236,Cliente 236,Diego Carvalho,Monitor,Informática,2,727.08,15,1454.16,218.12,1236.04,Cartão de Crédito,10,Loja Física,Jundiaí,SP,Cancelada
+672,2025-01-02,238,Cliente 238,André Nunes,Smart TV,Eletrônicos,3,5883.58,5,17650.74,882.54,16768.2,Cartão de Débito,1,Loja Física,Salvador,BA,Concluída
+673,2026-08-13,278,Cliente 278,Beatriz Melo,Webcam,Informática,6,418.55,0,2511.3,0.0,2511.3,Cartão de Débito,1,Site,Rio de Janeiro,RJ,Concluída
+674,2025-02-22,187,Cliente 187,Carlos Lima,Mouse,Informática,10,315.45,15,3154.5,473.18,2681.32,Transferência,1,Marketplace,Fortaleza,CE,Concluída
+675,2026-07-29,35,Cliente 035,Diego Carvalho,Mesa,Escritório,1,1089.75,0,1089.75,0.0,1089.75,Transferência,1,Site,Goiânia,GO,Concluída
+676,2025-08-19,108,Cliente 108,Rafael Oliveira,Smartphone,Eletrônicos,4,3382.32,15,13529.28,2029.39,11499.89,Transferência,1,Aplicativo,Belo Horizonte,MG,Concluída
+677,2026-05-13,232,Cliente 232,Camila Ferreira,Cadeira,Escritório,7,751.86,0,5263.02,0.0,5263.02,Cartão de Débito,1,Televendas,Campinas,SP,Concluída
+678,2025-03-09,189,Cliente 189,João Santos,Smart TV,Eletrônicos,9,4923.71,10,44313.39,4431.34,39882.05,Boleto,1,Marketplace,Jundiaí,SP,Concluída
+679,2025-04-25,142,Cliente 142,Diego Carvalho,Tablet,Eletrônicos,3,1507.44,0,4522.32,0.0,4522.32,Cartão de Crédito,3,Marketplace,Recife,PE,Concluída
+680,2025-05-16,278,Cliente 278,Bruno Martins,Monitor,Informática,9,2318.58,0,20867.22,0.0,20867.22,Boleto,1,Aplicativo,Jundiaí,SP,Concluída
+681,2025-12-10,267,Cliente 267,Juliana Rocha,Webcam,Informática,1,274.91,0,274.91,0.0,274.91,Cartão de Crédito,10,Aplicativo,Fortaleza,CE,Concluída
+682,2026-04-01,281,Cliente 281,Bruno Martins,SSD 1TB,Informática,6,508.49,15,3050.94,457.64,2593.3,Transferência,1,Aplicativo,Belém,PA,Concluída
+683,2025-10-23,191,Cliente 191,Beatriz Melo,Caixa de Som,Eletrônicos,5,288.91,0,1444.55,0.0,1444.55,Boleto,1,Loja Física,São Paulo,SP,Concluída
+684,2025-07-06,147,Cliente 147,Mariana Alves,Headset,Informática,8,818.04,10,6544.32,654.43,5889.89,Transferência,1,Site,Salvador,BA,Concluída
+685,2026-01-14,134,Cliente 134,Mariana Alves,Mouse,Informática,1,348.19,10,348.19,34.82,313.37,Boleto,1,Site,Salvador,BA,Concluída
+686,2025-06-16,277,Cliente 277,Camila Ferreira,Notebook,Informática,6,6427.47,0,38564.82,0.0,38564.82,Boleto,1,Aplicativo,Campinas,SP,Concluída
+687,2025-06-09,164,Cliente 164,Ana Souza,Notebook,Informática,7,6272.53,20,43907.71,8781.54,35126.17,Boleto,1,Televendas,Salvador,BA,Cancelada
+688,2026-03-29,290,Cliente 290,Rafael Oliveira,Smartphone,Eletrônicos,5,3079.99,0,15399.95,0.0,15399.95,Cartão de Crédito,12,Loja Física,Brasília,DF,Concluída
+689,2026-02-16,13,Cliente 013,Lucas Ribeiro,Caixa de Som,Eletrônicos,1,253.37,10,253.37,25.34,228.03,Cartão de Débito,1,Site,Recife,PE,Concluída
+690,2025-08-16,270,Cliente 270,Beatriz Melo,Mouse,Informática,6,75.96,15,455.76,68.36,387.4,Transferência,1,Aplicativo,São Paulo,SP,Concluída
+691,2026-02-08,263,Cliente 263,João Santos,Mouse,Informática,9,306.34,15,2757.06,413.56,2343.5,PIX,1,Marketplace,Goiânia,GO,Concluída
+692,2026-03-14,76,Cliente 076,Rafael Oliveira,Mesa,Escritório,9,2100.95,15,18908.55,2836.28,16072.27,Boleto,1,Marketplace,Campinas,SP,Concluída
+693,2026-03-31,111,Cliente 111,Diego Carvalho,Headset,Informática,6,376.49,5,2258.94,112.95,2145.99,PIX,1,Marketplace,Curitiba,PR,Concluída
+694,2025-03-30,72,Cliente 072,Mariana Alves,Headset,Informática,3,708.14,5,2124.42,106.22,2018.2,Boleto,1,Site,Belém,PA,Concluída
+695,2025-01-07,46,Cliente 046,Juliana Rocha,Roteador,Informática,9,889.58,0,8006.22,0.0,8006.22,Boleto,1,Aplicativo,Brasília,DF,Concluída
+696,2026-01-26,96,Cliente 096,Fernanda Costa,Cadeira,Escritório,8,1379.86,20,11038.88,2207.78,8831.1,Cartão de Crédito,9,Marketplace,Salvador,BA,Concluída
+697,2025-08-18,238,Cliente 238,Ana Souza,Roteador,Informática,5,770.98,0,3854.9,0.0,3854.9,Transferência,1,Loja Física,Belo Horizonte,MG,Concluída
+698,2026-05-19,92,Cliente 092,Larissa Barros,Headset,Informática,8,210.65,15,1685.2,252.78,1432.42,Boleto,1,Site,Jundiaí,SP,Concluída
+699,2026-05-08,298,Cliente 298,Lucas Ribeiro,SSD 1TB,Informática,5,511.73,0,2558.65,0.0,2558.65,Cartão de Débito,1,Marketplace,Brasília,DF,Concluída
+700,2026-08-13,263,Cliente 263,Ana Souza,Impressora,Escritório,8,2449.8,20,19598.4,3919.68,15678.72,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+701,2025-02-24,84,Cliente 084,Fernanda Costa,Notebook,Informática,3,4254.95,15,12764.85,1914.73,10850.12,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+702,2025-07-18,264,Cliente 264,Beatriz Melo,Caixa de Som,Eletrônicos,6,153.59,0,921.54,0.0,921.54,PIX,1,Site,Curitiba,PR,Concluída
+703,2026-01-07,139,Cliente 139,Carlos Lima,Mesa,Escritório,3,1401.5,20,4204.5,840.9,3363.6,Cartão de Débito,1,Televendas,Campinas,SP,Concluída
+704,2026-02-26,249,Cliente 249,Rafael Oliveira,Roteador,Informática,3,130.06,10,390.18,39.02,351.16,Cartão de Débito,1,Site,Jundiaí,SP,Concluída
+705,2026-06-29,270,Cliente 270,Diego Carvalho,Teclado,Informática,9,180.66,0,1625.94,0.0,1625.94,Transferência,1,Televendas,Curitiba,PR,Concluída
+706,2026-05-07,9,Cliente 009,Rafael Oliveira,SSD 1TB,Informática,2,476.15,0,952.3,0.0,952.3,Cartão de Crédito,5,Aplicativo,Recife,PE,Concluída
+707,2025-05-02,15,Cliente 015,João Santos,Smart TV,Eletrônicos,10,4163.29,0,41632.9,0.0,41632.9,Cartão de Débito,1,Site,Salvador,BA,Concluída
+708,2025-04-25,218,Cliente 218,Carlos Lima,Teclado,Informática,4,216.05,0,864.2,0.0,864.2,PIX,1,Loja Física,Salvador,BA,Concluída
+709,2026-04-26,31,Cliente 031,Carlos Lima,SSD 1TB,Informática,7,299.98,0,2099.86,0.0,2099.86,Transferência,1,Aplicativo,Fortaleza,CE,Concluída
+710,2025-07-24,106,Cliente 106,Mariana Alves,Headset,Informática,1,670.82,20,670.82,134.16,536.66,Transferência,1,Aplicativo,Recife,PE,Concluída
+711,2025-09-05,257,Cliente 257,Camila Ferreira,Teclado,Informática,5,479.0,0,2395.0,0.0,2395.0,Cartão de Crédito,10,Loja Física,Campinas,SP,Concluída
+712,2026-07-05,88,Cliente 088,Ana Souza,Mesa,Escritório,1,1375.47,15,1375.47,206.32,1169.15,Cartão de Débito,1,Loja Física,São Paulo,SP,Cancelada
+713,2026-03-27,95,Cliente 095,Patrícia Gomes,Caixa de Som,Eletrônicos,9,1036.43,5,9327.87,466.39,8861.48,Transferência,1,Loja Física,Campinas,SP,Concluída
+714,2025-11-18,58,Cliente 058,Carlos Lima,Smartphone,Eletrônicos,7,2850.82,10,19955.74,1995.57,17960.17,Boleto,1,Marketplace,São Paulo,SP,Concluída
+715,2025-03-26,21,Cliente 021,Rafael Oliveira,Teclado,Informática,8,402.53,15,3220.24,483.04,2737.2,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+716,2026-07-22,116,Cliente 116,Juliana Rocha,Headset,Informática,8,558.28,0,4466.24,0.0,4466.24,Boleto,1,Aplicativo,Goiânia,GO,Cancelada
+717,2025-01-14,92,Cliente 092,Patrícia Gomes,Tablet,Eletrônicos,4,3098.97,20,12395.88,2479.18,9916.7,Cartão de Débito,1,Marketplace,Belo Horizonte,MG,Concluída
+718,2026-02-09,74,Cliente 074,Juliana Rocha,Tablet,Eletrônicos,8,2163.45,15,17307.6,2596.14,14711.46,PIX,1,Televendas,Recife,PE,Cancelada
+719,2025-05-06,207,Cliente 207,João Santos,Webcam,Informática,3,138.83,0,416.49,0.0,416.49,Cartão de Crédito,7,Marketplace,Campinas,SP,Concluída
+720,2026-05-03,183,Cliente 183,Patrícia Gomes,Webcam,Informática,10,456.19,20,4561.9,912.38,3649.52,Boleto,1,Televendas,Goiânia,GO,Cancelada
+721,2025-09-14,63,Cliente 063,Bruno Martins,Smart TV,Eletrônicos,9,2966.56,20,26699.04,5339.81,21359.23,PIX,1,Marketplace,Belo Horizonte,MG,Concluída
+722,2025-07-03,14,Cliente 014,Juliana Rocha,Teclado,Informática,1,130.84,0,130.84,0.0,130.84,Boleto,1,Televendas,Recife,PE,Concluída
+723,2026-04-23,253,Cliente 253,João Santos,Teclado,Informática,5,345.01,0,1725.05,0.0,1725.05,Transferência,1,Aplicativo,Recife,PE,Concluída
+724,2025-02-02,10,Cliente 010,Juliana Rocha,Smart TV,Eletrônicos,9,2882.16,0,25939.44,0.0,25939.44,Transferência,1,Loja Física,Curitiba,PR,Concluída
+725,2025-11-07,286,Cliente 286,Larissa Barros,Smartphone,Eletrônicos,7,2935.76,0,20550.32,0.0,20550.32,Cartão de Crédito,12,Site,Fortaleza,CE,Concluída
+726,2026-07-22,252,Cliente 252,Patrícia Gomes,Teclado,Informática,5,383.45,5,1917.25,95.86,1821.39,Transferência,1,Televendas,Recife,PE,Concluída
+727,2026-05-22,135,Cliente 135,Lucas Ribeiro,Smart TV,Eletrônicos,9,5786.32,10,52076.88,5207.69,46869.19,Boleto,1,Marketplace,Fortaleza,CE,Concluída
+728,2026-01-11,66,Cliente 066,Rafael Oliveira,Smartphone,Eletrônicos,5,2374.22,0,11871.1,0.0,11871.1,PIX,1,Televendas,Brasília,DF,Concluída
+729,2025-12-26,211,Cliente 211,Ana Souza,Caixa de Som,Eletrônicos,6,518.63,5,3111.78,155.59,2956.19,Cartão de Débito,1,Site,Campinas,SP,Concluída
+730,2025-12-12,59,Cliente 059,Mariana Alves,Impressora,Escritório,5,1705.44,15,8527.2,1279.08,7248.12,Cartão de Débito,1,Loja Física,Recife,PE,Concluída
+731,2025-10-01,216,Cliente 216,Ana Souza,Notebook,Informática,8,5370.63,5,42965.04,2148.25,40816.79,Transferência,1,Marketplace,Brasília,DF,Concluída
+732,2025-04-13,251,Cliente 251,Diego Carvalho,Smartphone,Eletrônicos,7,3523.63,0,24665.41,0.0,24665.41,PIX,1,Site,Brasília,DF,Concluída
+733,2026-05-24,104,Cliente 104,Patrícia Gomes,Cadeira,Escritório,6,591.61,0,3549.66,0.0,3549.66,Boleto,1,Loja Física,Campinas,SP,Concluída
+734,2025-08-20,206,Cliente 206,Lucas Ribeiro,Cadeira,Escritório,4,766.67,0,3066.68,0.0,3066.68,Transferência,1,Loja Física,Jundiaí,SP,Concluída
+735,2026-05-02,272,Cliente 272,Juliana Rocha,Mesa,Escritório,2,1485.76,0,2971.52,0.0,2971.52,Transferência,1,Site,Recife,PE,Concluída
+736,2025-07-24,161,Cliente 161,Juliana Rocha,Mouse,Informática,5,206.35,0,1031.75,0.0,1031.75,Transferência,1,Marketplace,Rio de Janeiro,RJ,Concluída
+737,2025-07-11,265,Cliente 265,Lucas Ribeiro,Cadeira,Escritório,8,1323.76,10,10590.08,1059.01,9531.07,PIX,1,Marketplace,Salvador,BA,Concluída
+738,2026-08-03,223,Cliente 223,Diego Carvalho,Roteador,Informática,8,328.99,15,2631.92,394.79,2237.13,Transferência,1,Loja Física,Curitiba,PR,Concluída
+739,2026-02-25,223,Cliente 223,Rafael Oliveira,Smartphone,Eletrônicos,8,1579.62,0,12636.96,0.0,12636.96,Cartão de Débito,1,Loja Física,Belém,PA,Concluída
+740,2025-08-30,132,Cliente 132,Juliana Rocha,Roteador,Informática,7,328.21,0,2297.47,0.0,2297.47,Cartão de Crédito,4,Loja Física,Goiânia,GO,Concluída
+741,2026-03-23,287,Cliente 287,Juliana Rocha,Notebook,Informática,4,5830.25,0,23321.0,0.0,23321.0,Boleto,1,Loja Física,Belo Horizonte,MG,Concluída
+742,2025-02-13,91,Cliente 091,Diego Carvalho,Headset,Informática,3,141.27,20,423.81,84.76,339.05,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+743,2025-04-03,187,Cliente 187,Juliana Rocha,Notebook,Informática,2,4235.89,0,8471.78,0.0,8471.78,Boleto,1,Site,Recife,PE,Concluída
+744,2025-09-15,269,Cliente 269,Bruno Martins,Mesa,Escritório,9,2082.64,10,18743.76,1874.38,16869.38,Transferência,1,Loja Física,Goiânia,GO,Concluída
+745,2026-03-10,121,Cliente 121,João Santos,Mouse,Informática,6,155.49,10,932.94,93.29,839.65,Boleto,1,Site,Belém,PA,Concluída
+746,2026-07-01,252,Cliente 252,Rafael Oliveira,Monitor,Informática,5,1447.11,0,7235.55,0.0,7235.55,PIX,1,Loja Física,Brasília,DF,Concluída
+747,2026-01-12,244,Cliente 244,André Nunes,Tablet,Eletrônicos,8,2611.67,0,20893.36,0.0,20893.36,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+748,2025-09-17,123,Cliente 123,Camila Ferreira,Caixa de Som,Eletrônicos,10,138.29,15,1382.9,207.44,1175.46,PIX,1,Marketplace,Goiânia,GO,Concluída
+749,2026-03-30,122,Cliente 122,Juliana Rocha,Webcam,Informática,6,641.89,15,3851.34,577.7,3273.64,Transferência,1,Loja Física,Recife,PE,Concluída
+750,2025-06-14,108,Cliente 108,Larissa Barros,Tablet,Eletrônicos,5,1542.49,20,7712.45,1542.49,6169.96,Cartão de Débito,1,Marketplace,São Paulo,SP,Concluída
+751,2026-02-27,242,Cliente 242,Larissa Barros,Caixa de Som,Eletrônicos,7,968.25,0,6777.75,0.0,6777.75,Boleto,1,Aplicativo,Recife,PE,Concluída
+752,2025-12-27,34,Cliente 034,Juliana Rocha,Caixa de Som,Eletrônicos,2,1006.84,15,2013.68,302.05,1711.63,Transferência,1,Televendas,Jundiaí,SP,Concluída
+753,2025-05-20,228,Cliente 228,Ana Souza,Cadeira,Escritório,6,1007.23,0,6043.38,0.0,6043.38,Cartão de Crédito,7,Site,Fortaleza,CE,Concluída
+754,2026-02-25,67,Cliente 067,Beatriz Melo,Smartphone,Eletrônicos,10,1278.27,0,12782.7,0.0,12782.7,Transferência,1,Aplicativo,São Paulo,SP,Concluída
+755,2025-07-23,145,Cliente 145,Carlos Lima,Roteador,Informática,3,323.33,15,969.99,145.5,824.49,Cartão de Débito,1,Marketplace,Brasília,DF,Concluída
+756,2026-07-26,12,Cliente 012,Patrícia Gomes,Tablet,Eletrônicos,7,3345.32,10,23417.24,2341.72,21075.52,PIX,1,Televendas,São Paulo,SP,Concluída
+757,2026-02-15,26,Cliente 026,Lucas Ribeiro,Caixa de Som,Eletrônicos,2,1171.54,0,2343.08,0.0,2343.08,Cartão de Crédito,7,Televendas,Jundiaí,SP,Concluída
+758,2026-03-22,270,Cliente 270,Beatriz Melo,Mouse,Informática,6,109.34,10,656.04,65.6,590.44,PIX,1,Marketplace,Recife,PE,Concluída
+759,2026-05-22,148,Cliente 148,Juliana Rocha,Smart TV,Eletrônicos,2,2699.97,0,5399.94,0.0,5399.94,Cartão de Débito,1,Site,São Paulo,SP,Concluída
+760,2025-07-04,215,Cliente 215,Juliana Rocha,Monitor,Informática,10,1066.46,20,10664.6,2132.92,8531.68,Cartão de Crédito,3,Loja Física,Jundiaí,SP,Concluída
+761,2025-03-29,235,Cliente 235,Ana Souza,Headset,Informática,4,570.91,0,2283.64,0.0,2283.64,Transferência,1,Marketplace,Campinas,SP,Concluída
+762,2025-03-16,132,Cliente 132,Carlos Lima,Smartphone,Eletrônicos,7,4059.52,15,28416.64,4262.5,24154.14,Boleto,1,Televendas,Rio de Janeiro,RJ,Concluída
+763,2025-01-06,24,Cliente 024,Fernanda Costa,Smartphone,Eletrônicos,4,3066.29,0,12265.16,0.0,12265.16,Transferência,1,Televendas,Brasília,DF,Concluída
+764,2025-07-03,298,Cliente 298,Fernanda Costa,Headset,Informática,7,610.02,0,4270.14,0.0,4270.14,PIX,1,Site,Curitiba,PR,Concluída
+765,2026-03-20,272,Cliente 272,Mariana Alves,Caixa de Som,Eletrônicos,6,1065.69,0,6394.14,0.0,6394.14,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+766,2025-10-17,221,Cliente 221,Larissa Barros,Notebook,Informática,3,4847.4,20,14542.2,2908.44,11633.76,Cartão de Débito,1,Aplicativo,Jundiaí,SP,Concluída
+767,2025-06-04,252,Cliente 252,Camila Ferreira,SSD 1TB,Informática,5,522.98,5,2614.9,130.75,2484.15,Cartão de Débito,1,Marketplace,Salvador,BA,Concluída
+768,2026-04-24,84,Cliente 084,Juliana Rocha,Teclado,Informática,1,184.24,0,184.24,0.0,184.24,Cartão de Débito,1,Loja Física,Belo Horizonte,MG,Cancelada
+769,2026-04-14,249,Cliente 249,Bruno Martins,Caixa de Som,Eletrônicos,8,144.87,0,1158.96,0.0,1158.96,Transferência,1,Loja Física,Belém,PA,Concluída
+770,2025-06-22,93,Cliente 093,Diego Carvalho,Roteador,Informática,3,216.45,0,649.35,0.0,649.35,Cartão de Débito,1,Televendas,São Paulo,SP,Concluída
+771,2026-03-03,93,Cliente 093,Larissa Barros,Mesa,Escritório,10,821.69,0,8216.9,0.0,8216.9,Transferência,1,Loja Física,Curitiba,PR,Concluída
+772,2026-01-18,202,Cliente 202,Lucas Ribeiro,Smart TV,Eletrônicos,2,5948.1,0,11896.2,0.0,11896.2,PIX,1,Loja Física,Jundiaí,SP,Concluída
+773,2025-10-03,233,Cliente 233,Lucas Ribeiro,Teclado,Informática,1,123.24,20,123.24,24.65,98.59,Boleto,1,Loja Física,Belém,PA,Concluída
+774,2025-08-05,67,Cliente 067,André Nunes,Notebook,Informática,10,6337.96,0,63379.6,0.0,63379.6,Transferência,1,Loja Física,Belém,PA,Concluída
+775,2025-04-05,196,Cliente 196,Juliana Rocha,Headset,Informática,6,702.65,15,4215.9,632.38,3583.52,Transferência,1,Aplicativo,Recife,PE,Concluída
+776,2026-02-17,199,Cliente 199,Fernanda Costa,SSD 1TB,Informática,7,321.92,20,2253.44,450.69,1802.75,Cartão de Crédito,11,Site,São Paulo,SP,Concluída
+777,2026-01-03,68,Cliente 068,Patrícia Gomes,Smart TV,Eletrônicos,7,5205.86,0,36441.02,0.0,36441.02,Transferência,1,Loja Física,Goiânia,GO,Concluída
+778,2026-03-10,289,Cliente 289,Carlos Lima,Cadeira,Escritório,4,1059.95,5,4239.8,211.99,4027.81,Cartão de Débito,1,Marketplace,Belo Horizonte,MG,Concluída
+779,2025-12-16,263,Cliente 263,Bruno Martins,Mesa,Escritório,3,1209.69,5,3629.07,181.45,3447.62,PIX,1,Site,Recife,PE,Concluída
+780,2025-10-25,43,Cliente 043,Bruno Martins,Webcam,Informática,3,658.4,10,1975.2,197.52,1777.68,Transferência,1,Marketplace,Goiânia,GO,Concluída
+781,2026-06-20,128,Cliente 128,Juliana Rocha,SSD 1TB,Informática,8,421.18,0,3369.44,0.0,3369.44,Cartão de Débito,1,Aplicativo,Goiânia,GO,Concluída
+782,2026-02-27,218,Cliente 218,Carlos Lima,Cadeira,Escritório,2,1680.09,10,3360.18,336.02,3024.16,Transferência,1,Marketplace,Recife,PE,Concluída
+783,2025-04-27,9,Cliente 009,Diego Carvalho,Mesa,Escritório,5,1072.05,10,5360.25,536.02,4824.23,Transferência,1,Marketplace,Recife,PE,Concluída
+784,2026-04-11,161,Cliente 161,Beatriz Melo,Teclado,Informática,7,108.56,5,759.92,38.0,721.92,Cartão de Débito,1,Marketplace,Belém,PA,Concluída
+785,2025-03-22,95,Cliente 095,Diego Carvalho,Headset,Informática,6,825.71,20,4954.26,990.85,3963.41,Cartão de Crédito,10,Aplicativo,Salvador,BA,Concluída
+786,2025-06-25,7,Cliente 007,Patrícia Gomes,Mouse,Informática,7,214.97,0,1504.79,0.0,1504.79,PIX,1,Marketplace,Rio de Janeiro,RJ,Concluída
+787,2026-02-09,185,Cliente 185,Beatriz Melo,Tablet,Eletrônicos,10,2732.55,0,27325.5,0.0,27325.5,Transferência,1,Aplicativo,Brasília,DF,Concluída
+788,2025-08-03,14,Cliente 014,Bruno Martins,Teclado,Informática,1,168.23,20,168.23,33.65,134.58,Cartão de Crédito,11,Site,Fortaleza,CE,Concluída
+789,2026-03-09,243,Cliente 243,Ana Souza,Tablet,Eletrônicos,9,1234.56,0,11111.04,0.0,11111.04,Cartão de Crédito,2,Site,Belo Horizonte,MG,Concluída
+790,2025-09-06,300,Cliente 300,João Santos,Webcam,Informática,8,678.32,5,5426.56,271.33,5155.23,Boleto,1,Aplicativo,Fortaleza,CE,Concluída
+791,2026-05-23,213,Cliente 213,Diego Carvalho,Roteador,Informática,7,159.72,0,1118.04,0.0,1118.04,Boleto,1,Televendas,Recife,PE,Concluída
+792,2025-08-26,250,Cliente 250,Diego Carvalho,Cadeira,Escritório,5,403.67,5,2018.35,100.92,1917.43,Transferência,1,Loja Física,Belo Horizonte,MG,Concluída
+793,2025-04-30,243,Cliente 243,Bruno Martins,Tablet,Eletrônicos,10,1584.38,0,15843.8,0.0,15843.8,Boleto,1,Televendas,Jundiaí,SP,Cancelada
+794,2026-04-26,99,Cliente 099,Rafael Oliveira,Smartphone,Eletrônicos,8,4108.57,0,32868.56,0.0,32868.56,Cartão de Débito,1,Marketplace,Salvador,BA,Concluída
+795,2025-10-28,68,Cliente 068,Diego Carvalho,Monitor,Informática,10,2245.42,0,22454.2,0.0,22454.2,Boleto,1,Marketplace,Brasília,DF,Cancelada
+796,2025-10-17,107,Cliente 107,Diego Carvalho,Roteador,Informática,6,740.86,20,4445.16,889.03,3556.13,Transferência,1,Loja Física,Salvador,BA,Concluída
+797,2026-05-21,213,Cliente 213,Fernanda Costa,Teclado,Informática,3,171.79,10,515.37,51.54,463.83,PIX,1,Site,Belo Horizonte,MG,Concluída
+798,2026-05-31,90,Cliente 090,Ana Souza,Notebook,Informática,1,4384.0,0,4384.0,0.0,4384.0,Cartão de Crédito,2,Aplicativo,Campinas,SP,Concluída
+799,2025-12-30,175,Cliente 175,Beatriz Melo,Mesa,Escritório,4,661.2,0,2644.8,0.0,2644.8,Cartão de Débito,1,Loja Física,Belo Horizonte,MG,Concluída
+800,2025-02-21,54,Cliente 054,Larissa Barros,Cadeira,Escritório,5,1649.66,20,8248.3,1649.66,6598.64,Transferência,1,Marketplace,Belém,PA,Concluída
+801,2026-07-30,53,Cliente 053,Ana Souza,Roteador,Informática,2,880.23,20,1760.46,352.09,1408.37,Transferência,1,Televendas,Brasília,DF,Concluída
+802,2026-06-03,227,Cliente 227,Bruno Martins,Impressora,Escritório,2,2248.2,0,4496.4,0.0,4496.4,Cartão de Débito,1,Loja Física,Salvador,BA,Concluída
+803,2025-01-07,213,Cliente 213,João Santos,Smartphone,Eletrônicos,6,4668.14,0,28008.84,0.0,28008.84,Boleto,1,Marketplace,São Paulo,SP,Concluída
+804,2025-09-09,185,Cliente 185,Mariana Alves,Cadeira,Escritório,3,473.59,0,1420.77,0.0,1420.77,Boleto,1,Televendas,Belém,PA,Concluída
+805,2026-01-06,265,Cliente 265,Ana Souza,Monitor,Informática,3,2063.01,5,6189.03,309.45,5879.58,Boleto,1,Marketplace,Rio de Janeiro,RJ,Concluída
+806,2025-06-18,206,Cliente 206,Juliana Rocha,Notebook,Informática,9,6314.02,0,56826.18,0.0,56826.18,Cartão de Débito,1,Loja Física,Campinas,SP,Concluída
+807,2026-03-06,152,Cliente 152,Juliana Rocha,Notebook,Informática,3,6178.29,0,18534.87,0.0,18534.87,Transferência,1,Televendas,Goiânia,GO,Concluída
+808,2026-02-18,76,Cliente 076,Bruno Martins,Webcam,Informática,6,645.54,0,3873.24,0.0,3873.24,Transferência,1,Site,Jundiaí,SP,Concluída
+809,2025-11-05,102,Cliente 102,Carlos Lima,Mesa,Escritório,10,1591.06,15,15910.6,2386.59,13524.01,Boleto,1,Loja Física,Campinas,SP,Concluída
+810,2026-06-08,48,Cliente 048,Camila Ferreira,Tablet,Eletrônicos,3,2157.32,10,6471.96,647.2,5824.76,Cartão de Crédito,5,Televendas,Jundiaí,SP,Concluída
+811,2025-09-05,133,Cliente 133,André Nunes,Impressora,Escritório,3,595.67,20,1787.01,357.4,1429.61,Transferência,1,Aplicativo,Curitiba,PR,Concluída
+812,2025-12-29,260,Cliente 260,Carlos Lima,Cadeira,Escritório,2,1411.38,20,2822.76,564.55,2258.21,Cartão de Débito,1,Loja Física,Campinas,SP,Concluída
+813,2025-08-30,174,Cliente 174,Beatriz Melo,Mouse,Informática,8,146.41,15,1171.28,175.69,995.59,Boleto,1,Televendas,Fortaleza,CE,Concluída
+814,2026-08-10,146,Cliente 146,Patrícia Gomes,Caixa de Som,Eletrônicos,9,1028.95,0,9260.55,0.0,9260.55,Cartão de Débito,1,Site,Campinas,SP,Concluída
+815,2026-04-11,185,Cliente 185,Carlos Lima,Cadeira,Escritório,4,502.58,10,2010.32,201.03,1809.29,Cartão de Crédito,3,Marketplace,Brasília,DF,Concluída
+816,2025-03-21,229,Cliente 229,Rafael Oliveira,Mouse,Informática,2,78.04,0,156.08,0.0,156.08,Cartão de Crédito,11,Televendas,Belo Horizonte,MG,Concluída
+817,2026-03-10,256,Cliente 256,Bruno Martins,Cadeira,Escritório,9,1479.3,20,13313.7,2662.74,10650.96,Transferência,1,Marketplace,Jundiaí,SP,Concluída
+818,2026-06-10,67,Cliente 067,André Nunes,Tablet,Eletrônicos,3,1104.17,0,3312.51,0.0,3312.51,Boleto,1,Televendas,Belo Horizonte,MG,Concluída
+819,2025-05-02,190,Cliente 190,Lucas Ribeiro,Monitor,Informática,8,1504.7,15,12037.6,1805.64,10231.96,Transferência,1,Marketplace,Salvador,BA,Concluída
+820,2025-11-09,191,Cliente 191,Rafael Oliveira,Smartphone,Eletrônicos,10,2232.12,10,22321.2,2232.12,20089.08,PIX,1,Aplicativo,Salvador,BA,Concluída
+821,2025-10-18,157,Cliente 157,João Santos,Notebook,Informática,3,3669.06,10,11007.18,1100.72,9906.46,PIX,1,Site,Rio de Janeiro,RJ,Concluída
+822,2026-05-08,214,Cliente 214,Lucas Ribeiro,Smart TV,Eletrônicos,1,2199.41,0,2199.41,0.0,2199.41,PIX,1,Aplicativo,Recife,PE,Concluída
+823,2025-05-22,68,Cliente 068,Camila Ferreira,Caixa de Som,Eletrônicos,6,959.48,5,5756.88,287.84,5469.04,Transferência,1,Marketplace,Belém,PA,Concluída
+824,2026-02-01,210,Cliente 210,João Santos,Impressora,Escritório,8,840.52,15,6724.16,1008.62,5715.54,PIX,1,Marketplace,Campinas,SP,Concluída
+825,2026-08-09,13,Cliente 013,Patrícia Gomes,Notebook,Informática,8,5628.51,15,45028.08,6754.21,38273.87,Cartão de Crédito,12,Aplicativo,Recife,PE,Concluída
+826,2026-08-07,28,Cliente 028,Camila Ferreira,Mouse,Informática,9,84.69,10,762.21,76.22,685.99,Transferência,1,Site,Curitiba,PR,Concluída
+827,2025-07-30,141,Cliente 141,João Santos,Cadeira,Escritório,1,524.41,10,524.41,52.44,471.97,PIX,1,Televendas,Salvador,BA,Concluída
+828,2025-01-24,252,Cliente 252,Rafael Oliveira,SSD 1TB,Informática,9,565.22,5,5086.98,254.35,4832.63,PIX,1,Marketplace,Brasília,DF,Concluída
+829,2026-07-09,51,Cliente 051,Mariana Alves,Notebook,Informática,9,4247.36,0,38226.24,0.0,38226.24,PIX,1,Aplicativo,Recife,PE,Concluída
+830,2025-11-30,31,Cliente 031,Mariana Alves,Headset,Informática,2,232.59,5,465.18,23.26,441.92,Cartão de Crédito,1,Loja Física,Goiânia,GO,Concluída
+831,2025-02-23,62,Cliente 062,João Santos,Mouse,Informática,6,101.31,0,607.86,0.0,607.86,Boleto,1,Site,Jundiaí,SP,Concluída
+832,2025-10-03,59,Cliente 059,Ana Souza,Mesa,Escritório,4,1312.71,20,5250.84,1050.17,4200.67,Boleto,1,Aplicativo,Curitiba,PR,Concluída
+833,2025-10-03,10,Cliente 010,Camila Ferreira,Tablet,Eletrônicos,2,2055.68,5,4111.36,205.57,3905.79,Cartão de Crédito,10,Loja Física,Goiânia,GO,Concluída
+834,2025-07-28,257,Cliente 257,Beatriz Melo,Cadeira,Escritório,3,791.69,5,2375.07,118.75,2256.32,PIX,1,Site,Belo Horizonte,MG,Concluída
+835,2025-01-02,22,Cliente 022,André Nunes,Teclado,Informática,4,310.39,5,1241.56,62.08,1179.48,Boleto,1,Marketplace,Curitiba,PR,Cancelada
+836,2025-10-07,247,Cliente 247,Lucas Ribeiro,Mesa,Escritório,5,1592.85,0,7964.25,0.0,7964.25,PIX,1,Aplicativo,Fortaleza,CE,Concluída
+837,2025-02-16,145,Cliente 145,Mariana Alves,Tablet,Eletrônicos,6,3058.83,0,18352.98,0.0,18352.98,Transferência,1,Televendas,Brasília,DF,Concluída
+838,2026-03-19,144,Cliente 144,João Santos,Headset,Informática,2,408.57,0,817.14,0.0,817.14,Transferência,1,Televendas,Salvador,BA,Concluída
+839,2025-10-07,232,Cliente 232,João Santos,SSD 1TB,Informática,6,695.45,0,4172.7,0.0,4172.7,Cartão de Débito,1,Aplicativo,Goiânia,GO,Concluída
+840,2025-01-05,244,Cliente 244,Larissa Barros,Smart TV,Eletrônicos,10,3209.44,15,32094.4,4814.16,27280.24,PIX,1,Loja Física,Salvador,BA,Concluída
+841,2025-03-25,276,Cliente 276,Beatriz Melo,Tablet,Eletrônicos,9,3206.75,15,28860.75,4329.11,24531.64,Boleto,1,Loja Física,Belo Horizonte,MG,Concluída
+842,2026-02-01,184,Cliente 184,Mariana Alves,Caixa de Som,Eletrônicos,8,839.47,0,6715.76,0.0,6715.76,Transferência,1,Loja Física,Rio de Janeiro,RJ,Concluída
+843,2026-01-02,144,Cliente 144,João Santos,Smartphone,Eletrônicos,4,2945.06,0,11780.24,0.0,11780.24,PIX,1,Loja Física,Belém,PA,Concluída
+844,2025-02-07,186,Cliente 186,Fernanda Costa,Impressora,Escritório,5,2126.41,0,10632.05,0.0,10632.05,Boleto,1,Marketplace,São Paulo,SP,Concluída
+845,2025-10-12,57,Cliente 057,Lucas Ribeiro,Webcam,Informática,10,225.45,0,2254.5,0.0,2254.5,Boleto,1,Televendas,Goiânia,GO,Concluída
+846,2025-06-29,290,Cliente 290,Carlos Lima,Cadeira,Escritório,4,1306.77,10,5227.08,522.71,4704.37,Transferência,1,Televendas,Goiânia,GO,Concluída
+847,2025-07-16,141,Cliente 141,André Nunes,Mouse,Informática,3,135.29,10,405.87,40.59,365.28,Transferência,1,Loja Física,São Paulo,SP,Cancelada
+848,2026-03-14,2,Cliente 002,Patrícia Gomes,Webcam,Informática,9,468.67,15,4218.03,632.7,3585.33,Boleto,1,Loja Física,Curitiba,PR,Concluída
+849,2026-04-23,266,Cliente 266,Bruno Martins,Smartphone,Eletrônicos,7,4783.97,5,33487.79,1674.39,31813.4,PIX,1,Aplicativo,Jundiaí,SP,Concluída
+850,2025-01-06,162,Cliente 162,Juliana Rocha,Notebook,Informática,4,3354.98,5,13419.92,671.0,12748.92,Boleto,1,Site,Curitiba,PR,Concluída
+851,2025-09-13,39,Cliente 039,João Santos,Caixa de Som,Eletrônicos,10,988.44,15,9884.4,1482.66,8401.74,Boleto,1,Site,São Paulo,SP,Concluída
+852,2025-09-14,172,Cliente 172,João Santos,Mouse,Informática,2,68.08,5,136.16,6.81,129.35,Transferência,1,Loja Física,Fortaleza,CE,Concluída
+853,2025-04-08,225,Cliente 225,Patrícia Gomes,Smartphone,Eletrônicos,1,4679.52,10,4679.52,467.95,4211.57,PIX,1,Marketplace,São Paulo,SP,Concluída
+854,2025-03-05,66,Cliente 066,Larissa Barros,Mouse,Informática,1,325.85,5,325.85,16.29,309.56,PIX,1,Marketplace,Campinas,SP,Concluída
+855,2025-10-29,27,Cliente 027,André Nunes,Mesa,Escritório,7,565.13,15,3955.91,593.39,3362.52,Transferência,1,Marketplace,Fortaleza,CE,Concluída
+856,2026-04-10,6,Cliente 006,Juliana Rocha,Mesa,Escritório,7,857.95,10,6005.65,600.57,5405.08,Transferência,1,Marketplace,Goiânia,GO,Concluída
+857,2026-06-14,233,Cliente 233,Rafael Oliveira,Caixa de Som,Eletrônicos,10,781.15,0,7811.5,0.0,7811.5,PIX,1,Televendas,Goiânia,GO,Concluída
+858,2025-05-10,294,Cliente 294,Patrícia Gomes,Mouse,Informática,1,232.6,0,232.6,0.0,232.6,Cartão de Crédito,9,Aplicativo,Brasília,DF,Concluída
+859,2025-05-11,31,Cliente 031,Fernanda Costa,Smart TV,Eletrônicos,10,3778.66,0,37786.6,0.0,37786.6,PIX,1,Televendas,Salvador,BA,Concluída
+860,2025-11-13,241,Cliente 241,Lucas Ribeiro,Impressora,Escritório,6,1156.82,10,6940.92,694.09,6246.83,Cartão de Crédito,6,Aplicativo,Salvador,BA,Concluída
+861,2026-06-04,122,Cliente 122,André Nunes,Notebook,Informática,9,5135.25,15,46217.25,6932.59,39284.66,PIX,1,Televendas,Salvador,BA,Concluída
+862,2025-12-16,36,Cliente 036,João Santos,Tablet,Eletrônicos,6,1247.14,0,7482.84,0.0,7482.84,Cartão de Crédito,11,Marketplace,Goiânia,GO,Concluída
+863,2025-11-03,172,Cliente 172,Juliana Rocha,Smart TV,Eletrônicos,10,4992.83,20,49928.3,9985.66,39942.64,Transferência,1,Aplicativo,Brasília,DF,Concluída
+864,2026-04-23,118,Cliente 118,Lucas Ribeiro,Smart TV,Eletrônicos,1,4030.06,0,4030.06,0.0,4030.06,Cartão de Crédito,4,Site,Goiânia,GO,Concluída
+865,2025-01-07,95,Cliente 095,Rafael Oliveira,SSD 1TB,Informática,6,659.42,5,3956.52,197.83,3758.69,Boleto,1,Loja Física,São Paulo,SP,Concluída
+866,2026-01-04,300,Cliente 300,Ana Souza,Notebook,Informática,9,3580.12,0,32221.08,0.0,32221.08,Cartão de Crédito,1,Site,Belo Horizonte,MG,Concluída
+867,2025-09-09,284,Cliente 284,Mariana Alves,Teclado,Informática,4,453.01,15,1812.04,271.81,1540.23,Cartão de Débito,1,Site,Salvador,BA,Concluída
+868,2025-04-24,195,Cliente 195,Rafael Oliveira,Roteador,Informática,5,830.31,0,4151.55,0.0,4151.55,Cartão de Crédito,4,Aplicativo,Goiânia,GO,Concluída
+869,2025-05-02,34,Cliente 034,Mariana Alves,Smartphone,Eletrônicos,6,3940.18,10,23641.08,2364.11,21276.97,Boleto,1,Site,Brasília,DF,Concluída
+870,2025-09-08,220,Cliente 220,Larissa Barros,Monitor,Informática,9,1342.93,0,12086.37,0.0,12086.37,Transferência,1,Loja Física,Campinas,SP,Concluída
+871,2025-02-24,127,Cliente 127,Patrícia Gomes,Mesa,Escritório,4,1945.26,0,7781.04,0.0,7781.04,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+872,2025-03-08,241,Cliente 241,Mariana Alves,Roteador,Informática,9,875.34,5,7878.06,393.9,7484.16,PIX,1,Televendas,São Paulo,SP,Concluída
+873,2026-01-18,165,Cliente 165,Camila Ferreira,Caixa de Som,Eletrônicos,9,511.69,10,4605.21,460.52,4144.69,Cartão de Crédito,12,Marketplace,Belo Horizonte,MG,Concluída
+874,2025-08-01,19,Cliente 019,João Santos,Smart TV,Eletrônicos,8,2914.84,5,23318.72,1165.94,22152.78,Transferência,1,Site,Goiânia,GO,Concluída
+875,2026-01-19,81,Cliente 081,Fernanda Costa,Monitor,Informática,7,1071.61,5,7501.27,375.06,7126.21,Transferência,1,Televendas,Rio de Janeiro,RJ,Concluída
+876,2025-02-12,299,Cliente 299,Bruno Martins,SSD 1TB,Informática,2,418.67,10,837.34,83.73,753.61,Cartão de Crédito,9,Televendas,Campinas,SP,Concluída
+877,2026-01-27,140,Cliente 140,Ana Souza,Smart TV,Eletrônicos,8,3719.28,0,29754.24,0.0,29754.24,Cartão de Débito,1,Site,Belo Horizonte,MG,Concluída
+878,2026-07-14,263,Cliente 263,Patrícia Gomes,Headset,Informática,2,382.14,0,764.28,0.0,764.28,Transferência,1,Loja Física,Jundiaí,SP,Concluída
+879,2025-07-25,280,Cliente 280,Rafael Oliveira,Caixa de Som,Eletrônicos,4,208.25,0,833.0,0.0,833.0,PIX,1,Site,Campinas,SP,Concluída
+880,2025-05-22,98,Cliente 098,André Nunes,Headset,Informática,5,664.0,20,3320.0,664.0,2656.0,Cartão de Débito,1,Televendas,Goiânia,GO,Concluída
+881,2025-01-13,297,Cliente 297,Bruno Martins,Notebook,Informática,5,4130.09,0,20650.45,0.0,20650.45,Boleto,1,Televendas,Rio de Janeiro,RJ,Cancelada
+882,2025-08-28,243,Cliente 243,Camila Ferreira,Teclado,Informática,7,183.31,15,1283.17,192.48,1090.69,Cartão de Crédito,10,Televendas,Belém,PA,Concluída
+883,2026-03-04,220,Cliente 220,João Santos,Webcam,Informática,8,304.4,0,2435.2,0.0,2435.2,Cartão de Crédito,8,Marketplace,Campinas,SP,Concluída
+884,2026-05-27,5,Cliente 005,Beatriz Melo,Notebook,Informática,6,3658.54,20,21951.24,4390.25,17560.99,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+885,2025-11-30,154,Cliente 154,Lucas Ribeiro,Tablet,Eletrônicos,7,2620.14,5,18340.98,917.05,17423.93,Transferência,1,Loja Física,Belém,PA,Concluída
+886,2026-02-05,294,Cliente 294,Juliana Rocha,Notebook,Informática,3,3707.18,0,11121.54,0.0,11121.54,Transferência,1,Site,Brasília,DF,Cancelada
+887,2026-04-08,292,Cliente 292,Patrícia Gomes,Mouse,Informática,9,172.07,5,1548.63,77.43,1471.2,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+888,2025-01-28,251,Cliente 251,Mariana Alves,Mouse,Informática,9,111.51,20,1003.59,200.72,802.87,Transferência,1,Site,Belém,PA,Concluída
+889,2026-04-11,36,Cliente 036,Ana Souza,Tablet,Eletrônicos,5,1276.5,0,6382.5,0.0,6382.5,Transferência,1,Aplicativo,Goiânia,GO,Concluída
+890,2025-05-13,57,Cliente 057,Camila Ferreira,Teclado,Informática,6,442.48,5,2654.88,132.74,2522.14,Cartão de Crédito,7,Marketplace,Rio de Janeiro,RJ,Concluída
+891,2025-06-12,244,Cliente 244,Lucas Ribeiro,Tablet,Eletrônicos,4,1063.81,0,4255.24,0.0,4255.24,Boleto,1,Televendas,Jundiaí,SP,Cancelada
+892,2025-01-08,104,Cliente 104,Mariana Alves,Mesa,Escritório,4,1329.33,15,5317.32,797.6,4519.72,Cartão de Débito,1,Marketplace,Belo Horizonte,MG,Concluída
+893,2026-04-17,252,Cliente 252,Bruno Martins,Tablet,Eletrônicos,10,2961.18,10,29611.8,2961.18,26650.62,Transferência,1,Televendas,Campinas,SP,Concluída
+894,2025-06-29,201,Cliente 201,Juliana Rocha,Mouse,Informática,5,247.43,5,1237.15,61.86,1175.29,Cartão de Débito,1,Site,Campinas,SP,Concluída
+895,2026-02-07,49,Cliente 049,Diego Carvalho,Mesa,Escritório,7,1251.2,15,8758.4,1313.76,7444.64,Transferência,1,Loja Física,Salvador,BA,Concluída
+896,2025-08-11,35,Cliente 035,Larissa Barros,Roteador,Informática,3,333.55,15,1000.65,150.1,850.55,Cartão de Débito,1,Marketplace,Curitiba,PR,Concluída
+897,2025-11-30,259,Cliente 259,Juliana Rocha,SSD 1TB,Informática,9,336.98,0,3032.82,0.0,3032.82,PIX,1,Marketplace,Recife,PE,Concluída
+898,2025-12-18,196,Cliente 196,Diego Carvalho,Monitor,Informática,9,775.88,0,6982.92,0.0,6982.92,Boleto,1,Marketplace,Recife,PE,Concluída
+899,2026-04-21,168,Cliente 168,Bruno Martins,Tablet,Eletrônicos,1,730.06,0,730.06,0.0,730.06,Cartão de Crédito,8,Loja Física,Belém,PA,Concluída
+900,2025-06-15,143,Cliente 143,Mariana Alves,Impressora,Escritório,4,1941.48,5,7765.92,388.3,7377.62,Boleto,1,Loja Física,Salvador,BA,Concluída
+901,2025-01-12,40,Cliente 040,Patrícia Gomes,Teclado,Informática,5,140.9,15,704.5,105.67,598.83,Cartão de Crédito,5,Site,Rio de Janeiro,RJ,Concluída
+902,2025-02-18,227,Cliente 227,André Nunes,Teclado,Informática,4,382.91,15,1531.64,229.75,1301.89,Cartão de Crédito,11,Televendas,Curitiba,PR,Concluída
+903,2025-02-19,3,Cliente 003,Beatriz Melo,Webcam,Informática,2,334.37,0,668.74,0.0,668.74,PIX,1,Marketplace,Belo Horizonte,MG,Concluída
+904,2026-03-08,9,Cliente 009,Ana Souza,Caixa de Som,Eletrônicos,4,512.11,0,2048.44,0.0,2048.44,PIX,1,Loja Física,São Paulo,SP,Concluída
+905,2025-02-15,86,Cliente 086,Juliana Rocha,Monitor,Informática,2,1074.97,0,2149.94,0.0,2149.94,Cartão de Crédito,9,Loja Física,Goiânia,GO,Concluída
+906,2026-03-15,203,Cliente 203,Carlos Lima,Smartphone,Eletrônicos,9,3783.22,10,34048.98,3404.9,30644.08,Transferência,1,Site,São Paulo,SP,Concluída
+907,2026-02-03,7,Cliente 007,João Santos,Smartphone,Eletrônicos,6,1698.66,5,10191.96,509.6,9682.36,Cartão de Débito,1,Marketplace,Goiânia,GO,Concluída
+908,2026-02-25,112,Cliente 112,Fernanda Costa,Impressora,Escritório,5,1817.39,0,9086.95,0.0,9086.95,PIX,1,Televendas,Fortaleza,CE,Concluída
+909,2025-04-08,129,Cliente 129,Lucas Ribeiro,Mouse,Informática,9,289.47,20,2605.23,521.05,2084.18,Cartão de Crédito,6,Marketplace,Brasília,DF,Concluída
+910,2025-03-11,247,Cliente 247,Rafael Oliveira,SSD 1TB,Informática,3,436.06,15,1308.18,196.23,1111.95,Cartão de Débito,1,Loja Física,Belém,PA,Concluída
+911,2025-01-14,258,Cliente 258,João Santos,Mesa,Escritório,8,1119.15,15,8953.2,1342.98,7610.22,Cartão de Crédito,1,Televendas,Belém,PA,Concluída
+912,2025-03-03,41,Cliente 041,Mariana Alves,Mouse,Informática,5,128.55,5,642.75,32.14,610.61,Transferência,1,Aplicativo,São Paulo,SP,Concluída
+913,2025-12-03,228,Cliente 228,Mariana Alves,Monitor,Informática,3,1338.77,15,4016.31,602.45,3413.86,Cartão de Crédito,5,Aplicativo,Fortaleza,CE,Concluída
+914,2025-08-23,13,Cliente 013,André Nunes,SSD 1TB,Informática,1,524.81,5,524.81,26.24,498.57,Cartão de Débito,1,Aplicativo,Goiânia,GO,Concluída
+915,2026-06-18,196,Cliente 196,Rafael Oliveira,Monitor,Informática,9,791.93,15,7127.37,1069.11,6058.26,Cartão de Crédito,3,Marketplace,São Paulo,SP,Concluída
+916,2025-05-09,105,Cliente 105,Carlos Lima,Mouse,Informática,8,80.3,0,642.4,0.0,642.4,Cartão de Crédito,3,Televendas,Fortaleza,CE,Concluída
+917,2025-06-18,160,Cliente 160,Diego Carvalho,SSD 1TB,Informática,4,391.07,0,1564.28,0.0,1564.28,Boleto,1,Site,Rio de Janeiro,RJ,Concluída
+918,2025-10-06,104,Cliente 104,André Nunes,Teclado,Informática,10,192.08,0,1920.8,0.0,1920.8,Boleto,1,Marketplace,Brasília,DF,Concluída
+919,2026-03-20,259,Cliente 259,Beatriz Melo,Smartphone,Eletrônicos,7,2637.5,5,18462.5,923.12,17539.38,Boleto,1,Site,Belo Horizonte,MG,Concluída
+920,2026-07-05,154,Cliente 154,Mariana Alves,SSD 1TB,Informática,8,289.31,5,2314.48,115.72,2198.76,PIX,1,Televendas,Rio de Janeiro,RJ,Concluída
+921,2026-05-08,288,Cliente 288,Carlos Lima,Headset,Informática,7,458.47,5,3209.29,160.46,3048.83,Boleto,1,Aplicativo,Jundiaí,SP,Concluída
+922,2026-01-19,257,Cliente 257,Bruno Martins,Smart TV,Eletrônicos,4,2358.15,0,9432.6,0.0,9432.6,PIX,1,Marketplace,Fortaleza,CE,Cancelada
+923,2026-02-23,37,Cliente 037,Larissa Barros,Tablet,Eletrônicos,6,1775.3,0,10651.8,0.0,10651.8,Transferência,1,Loja Física,Goiânia,GO,Cancelada
+924,2025-12-23,131,Cliente 131,Camila Ferreira,Mouse,Informática,7,330.32,0,2312.24,0.0,2312.24,Boleto,1,Marketplace,São Paulo,SP,Concluída
+925,2026-05-05,125,Cliente 125,Ana Souza,Smartphone,Eletrônicos,1,3894.17,5,3894.17,194.71,3699.46,Cartão de Crédito,6,Loja Física,Belém,PA,Concluída
+926,2025-09-11,131,Cliente 131,Lucas Ribeiro,Impressora,Escritório,3,1059.59,5,3178.77,158.94,3019.83,Cartão de Crédito,10,Site,Goiânia,GO,Concluída
+927,2026-06-15,42,Cliente 042,Larissa Barros,SSD 1TB,Informática,2,582.87,5,1165.74,58.29,1107.45,Transferência,1,Site,Rio de Janeiro,RJ,Concluída
+928,2026-08-24,196,Cliente 196,Fernanda Costa,Teclado,Informática,7,193.68,0,1355.76,0.0,1355.76,Transferência,1,Marketplace,Curitiba,PR,Concluída
+929,2025-08-03,138,Cliente 138,Larissa Barros,Caixa de Som,Eletrônicos,2,220.2,10,440.4,44.04,396.36,Cartão de Crédito,12,Marketplace,Campinas,SP,Concluída
+930,2026-06-22,214,Cliente 214,Juliana Rocha,Notebook,Informática,3,5894.08,0,17682.24,0.0,17682.24,PIX,1,Aplicativo,Recife,PE,Concluída
+931,2025-07-06,250,Cliente 250,Camila Ferreira,Teclado,Informática,3,243.61,15,730.83,109.62,621.21,Cartão de Crédito,2,Marketplace,Salvador,BA,Concluída
+932,2026-02-23,133,Cliente 133,Bruno Martins,Monitor,Informática,3,1041.6,15,3124.8,468.72,2656.08,Cartão de Crédito,11,Televendas,Salvador,BA,Concluída
+933,2025-03-07,142,Cliente 142,Rafael Oliveira,Impressora,Escritório,3,705.63,0,2116.89,0.0,2116.89,PIX,1,Loja Física,Rio de Janeiro,RJ,Concluída
+934,2025-01-08,137,Cliente 137,Patrícia Gomes,Smart TV,Eletrônicos,8,4896.74,0,39173.92,0.0,39173.92,PIX,1,Televendas,Fortaleza,CE,Concluída
+935,2025-09-30,267,Cliente 267,Larissa Barros,Notebook,Informática,2,3896.53,20,7793.06,1558.61,6234.45,Boleto,1,Marketplace,Fortaleza,CE,Concluída
+936,2025-09-03,162,Cliente 162,Rafael Oliveira,Smartphone,Eletrônicos,10,2875.49,0,28754.9,0.0,28754.9,Cartão de Débito,1,Marketplace,Goiânia,GO,Concluída
+937,2026-02-16,234,Cliente 234,Diego Carvalho,Notebook,Informática,6,6081.16,20,36486.96,7297.39,29189.57,PIX,1,Site,Recife,PE,Concluída
+938,2026-05-02,232,Cliente 232,Camila Ferreira,Mouse,Informática,9,141.05,15,1269.45,190.42,1079.03,Cartão de Débito,1,Marketplace,São Paulo,SP,Concluída
+939,2025-08-28,228,Cliente 228,Lucas Ribeiro,Notebook,Informática,6,3254.88,0,19529.28,0.0,19529.28,Cartão de Débito,1,Marketplace,Fortaleza,CE,Concluída
+940,2025-10-28,198,Cliente 198,Lucas Ribeiro,Mesa,Escritório,2,1059.58,5,2119.16,105.96,2013.2,PIX,1,Site,Goiânia,GO,Concluída
+941,2025-05-11,17,Cliente 017,Bruno Martins,Roteador,Informática,9,803.46,20,7231.14,1446.23,5784.91,Transferência,1,Loja Física,Belém,PA,Concluída
+942,2026-05-09,60,Cliente 060,Patrícia Gomes,Impressora,Escritório,9,2475.08,5,22275.72,1113.79,21161.93,Boleto,1,Televendas,Salvador,BA,Concluída
+943,2026-03-22,55,Cliente 055,Diego Carvalho,Monitor,Informática,3,1980.53,15,5941.59,891.24,5050.35,PIX,1,Loja Física,Belém,PA,Concluída
+944,2026-05-03,132,Cliente 132,Larissa Barros,Caixa de Som,Eletrônicos,6,1092.91,20,6557.46,1311.49,5245.97,Cartão de Crédito,11,Loja Física,Jundiaí,SP,Concluída
+945,2026-08-13,115,Cliente 115,Beatriz Melo,Caixa de Som,Eletrônicos,9,796.9,5,7172.1,358.61,6813.49,Cartão de Débito,1,Televendas,Recife,PE,Concluída
+946,2026-03-24,288,Cliente 288,Beatriz Melo,Smartphone,Eletrônicos,7,5086.77,15,35607.39,5341.11,30266.28,Boleto,1,Site,Belém,PA,Concluída
+947,2025-04-29,97,Cliente 097,Lucas Ribeiro,Mouse,Informática,5,85.43,0,427.15,0.0,427.15,Transferência,1,Aplicativo,Campinas,SP,Concluída
+948,2025-07-14,275,Cliente 275,André Nunes,Smartphone,Eletrônicos,7,3553.82,0,24876.74,0.0,24876.74,PIX,1,Marketplace,Jundiaí,SP,Cancelada
+949,2025-04-20,114,Cliente 114,Juliana Rocha,Smartphone,Eletrônicos,6,4568.58,20,27411.48,5482.3,21929.18,Transferência,1,Loja Física,Salvador,BA,Concluída
+950,2025-05-31,234,Cliente 234,Lucas Ribeiro,Smart TV,Eletrônicos,6,2309.03,0,13854.18,0.0,13854.18,Boleto,1,Aplicativo,São Paulo,SP,Concluída
+951,2026-08-11,141,Cliente 141,Bruno Martins,Impressora,Escritório,1,1717.82,0,1717.82,0.0,1717.82,PIX,1,Site,Curitiba,PR,Concluída
+952,2025-08-19,108,Cliente 108,Diego Carvalho,Webcam,Informática,7,135.29,20,947.03,189.41,757.62,Cartão de Crédito,12,Loja Física,Campinas,SP,Cancelada
+953,2025-01-23,82,Cliente 082,Camila Ferreira,SSD 1TB,Informática,3,682.69,15,2048.07,307.21,1740.86,Cartão de Débito,1,Marketplace,Rio de Janeiro,RJ,Concluída
+954,2026-06-25,37,Cliente 037,Diego Carvalho,Impressora,Escritório,8,2481.11,20,19848.88,3969.78,15879.1,Boleto,1,Aplicativo,Rio de Janeiro,RJ,Concluída
+955,2025-11-28,68,Cliente 068,Beatriz Melo,Caixa de Som,Eletrônicos,4,871.22,10,3484.88,348.49,3136.39,PIX,1,Televendas,Rio de Janeiro,RJ,Concluída
+956,2026-05-10,227,Cliente 227,Fernanda Costa,Notebook,Informática,5,4709.86,0,23549.3,0.0,23549.3,Cartão de Crédito,3,Site,Brasília,DF,Concluída
+957,2025-06-01,53,Cliente 053,Juliana Rocha,Webcam,Informática,4,541.19,0,2164.76,0.0,2164.76,Transferência,1,Marketplace,Campinas,SP,Concluída
+958,2026-06-12,61,Cliente 061,Patrícia Gomes,Teclado,Informática,1,129.38,5,129.38,6.47,122.91,PIX,1,Aplicativo,Salvador,BA,Concluída
+959,2025-11-06,251,Cliente 251,Diego Carvalho,Teclado,Informática,7,190.45,0,1333.15,0.0,1333.15,Boleto,1,Televendas,São Paulo,SP,Cancelada
+960,2026-01-27,238,Cliente 238,Fernanda Costa,Impressora,Escritório,7,2062.91,20,14440.37,2888.07,11552.3,PIX,1,Marketplace,Goiânia,GO,Concluída
+961,2025-01-24,116,Cliente 116,Lucas Ribeiro,Mouse,Informática,2,83.96,5,167.92,8.4,159.52,Transferência,1,Televendas,Goiânia,GO,Cancelada
+962,2026-05-11,197,Cliente 197,Patrícia Gomes,Smart TV,Eletrônicos,5,4999.26,0,24996.3,0.0,24996.3,Cartão de Crédito,12,Marketplace,Brasília,DF,Concluída
+963,2025-01-21,208,Cliente 208,Juliana Rocha,Teclado,Informática,2,223.34,15,446.68,67.0,379.68,Cartão de Crédito,9,Televendas,Curitiba,PR,Concluída
+964,2025-08-01,64,Cliente 064,Patrícia Gomes,Cadeira,Escritório,8,442.7,20,3541.6,708.32,2833.28,Transferência,1,Loja Física,Brasília,DF,Concluída
+965,2025-05-12,21,Cliente 021,Lucas Ribeiro,Mesa,Escritório,3,459.32,5,1377.96,68.9,1309.06,PIX,1,Site,Campinas,SP,Concluída
+966,2026-06-03,64,Cliente 064,Fernanda Costa,Mouse,Informática,9,134.46,20,1210.14,242.03,968.11,PIX,1,Aplicativo,Fortaleza,CE,Cancelada
+967,2025-02-17,154,Cliente 154,Camila Ferreira,Teclado,Informática,7,490.61,15,3434.27,515.14,2919.13,Cartão de Crédito,5,Televendas,Fortaleza,CE,Concluída
+968,2026-06-07,276,Cliente 276,João Santos,Mesa,Escritório,8,1666.43,10,13331.44,1333.14,11998.3,Transferência,1,Loja Física,Campinas,SP,Concluída
+969,2026-07-20,69,Cliente 069,João Santos,Notebook,Informática,4,3321.22,0,13284.88,0.0,13284.88,Cartão de Crédito,10,Aplicativo,Jundiaí,SP,Concluída
+970,2025-06-17,196,Cliente 196,Juliana Rocha,Webcam,Informática,10,353.21,10,3532.1,353.21,3178.89,Cartão de Débito,1,Marketplace,Jundiaí,SP,Concluída
+971,2025-10-03,37,Cliente 037,Patrícia Gomes,Headset,Informática,7,806.35,0,5644.45,0.0,5644.45,Cartão de Crédito,12,Site,Curitiba,PR,Concluída
+972,2026-01-24,223,Cliente 223,Ana Souza,Mesa,Escritório,9,1508.65,5,13577.85,678.89,12898.96,Cartão de Débito,1,Televendas,Salvador,BA,Concluída
+973,2025-12-04,34,Cliente 034,Patrícia Gomes,Headset,Informática,2,507.97,15,1015.94,152.39,863.55,Boleto,1,Loja Física,Curitiba,PR,Concluída
+974,2025-04-11,6,Cliente 006,Juliana Rocha,Smartphone,Eletrônicos,5,1573.12,20,7865.6,1573.12,6292.48,Cartão de Débito,1,Site,São Paulo,SP,Concluída
+975,2025-04-08,251,Cliente 251,Camila Ferreira,Mouse,Informática,2,110.96,15,221.92,33.29,188.63,Transferência,1,Aplicativo,Jundiaí,SP,Concluída
+976,2025-11-22,88,Cliente 088,Beatriz Melo,Roteador,Informática,5,550.2,10,2751.0,275.1,2475.9,PIX,1,Marketplace,Recife,PE,Concluída
+977,2025-09-23,66,Cliente 066,Ana Souza,SSD 1TB,Informática,9,539.29,20,4853.61,970.72,3882.89,Boleto,1,Televendas,Rio de Janeiro,RJ,Concluída
+978,2026-01-15,28,Cliente 028,Diego Carvalho,Impressora,Escritório,3,828.21,10,2484.63,248.46,2236.17,Cartão de Débito,1,Site,Belém,PA,Concluída
+979,2025-10-10,147,Cliente 147,Juliana Rocha,Tablet,Eletrônicos,8,1212.69,0,9701.52,0.0,9701.52,Transferência,1,Televendas,Belo Horizonte,MG,Cancelada
+980,2025-11-17,209,Cliente 209,André Nunes,Caixa de Som,Eletrônicos,4,435.71,20,1742.84,348.57,1394.27,Cartão de Débito,1,Loja Física,Recife,PE,Concluída
+981,2025-10-20,44,Cliente 044,Camila Ferreira,Mouse,Informática,4,334.01,0,1336.04,0.0,1336.04,PIX,1,Marketplace,Brasília,DF,Concluída
+982,2026-06-12,255,Cliente 255,Patrícia Gomes,Notebook,Informática,7,5434.21,15,38039.47,5705.92,32333.55,Boleto,1,Televendas,Salvador,BA,Concluída
+983,2026-07-02,218,Cliente 218,Diego Carvalho,Tablet,Eletrônicos,1,2425.6,20,2425.6,485.12,1940.48,PIX,1,Aplicativo,Belém,PA,Concluída
+984,2026-06-21,87,Cliente 087,Larissa Barros,Webcam,Informática,9,510.45,0,4594.05,0.0,4594.05,Boleto,1,Site,Brasília,DF,Concluída
+985,2025-06-24,195,Cliente 195,Rafael Oliveira,Smartphone,Eletrônicos,3,3262.95,0,9788.85,0.0,9788.85,Boleto,1,Loja Física,Rio de Janeiro,RJ,Concluída
+986,2026-05-10,154,Cliente 154,Fernanda Costa,Impressora,Escritório,4,2171.87,20,8687.48,1737.5,6949.98,Cartão de Débito,1,Aplicativo,Recife,PE,Concluída
+987,2026-04-20,19,Cliente 019,Larissa Barros,Webcam,Informática,10,336.17,0,3361.7,0.0,3361.7,Transferência,1,Televendas,Goiânia,GO,Concluída
+988,2025-04-20,182,Cliente 182,Ana Souza,Notebook,Informática,6,3219.44,5,19316.64,965.83,18350.81,Cartão de Débito,1,Aplicativo,Campinas,SP,Concluída
+989,2025-03-28,102,Cliente 102,Camila Ferreira,Teclado,Informática,7,235.36,0,1647.52,0.0,1647.52,Boleto,1,Televendas,Rio de Janeiro,RJ,Concluída
+990,2026-04-27,116,Cliente 116,Juliana Rocha,Tablet,Eletrônicos,2,3256.71,0,6513.42,0.0,6513.42,Cartão de Débito,1,Aplicativo,Salvador,BA,Concluída
+991,2025-06-15,225,Cliente 225,Mariana Alves,Tablet,Eletrônicos,3,2202.0,0,6606.0,0.0,6606.0,Boleto,1,Aplicativo,Recife,PE,Concluída
+992,2025-10-19,98,Cliente 098,Ana Souza,Notebook,Informática,6,6115.8,15,36694.8,5504.22,31190.58,PIX,1,Site,São Paulo,SP,Concluída
+993,2025-09-30,246,Cliente 246,Carlos Lima,Webcam,Informática,6,640.6,0,3843.6,0.0,3843.6,Cartão de Crédito,7,Marketplace,Goiânia,GO,Concluída
+994,2025-05-15,200,Cliente 200,Carlos Lima,SSD 1TB,Informática,3,432.7,20,1298.1,259.62,1038.48,Transferência,1,Loja Física,Rio de Janeiro,RJ,Concluída
+995,2025-12-17,27,Cliente 027,Juliana Rocha,Teclado,Informática,3,231.09,0,693.27,0.0,693.27,Cartão de Crédito,10,Loja Física,Goiânia,GO,Concluída
+996,2026-06-08,79,Cliente 079,Mariana Alves,Headset,Informática,5,474.73,20,2373.65,474.73,1898.92,Cartão de Crédito,4,Aplicativo,Rio de Janeiro,RJ,Concluída
+997,2026-05-01,102,Cliente 102,Diego Carvalho,Roteador,Informática,5,895.52,0,4477.6,0.0,4477.6,Boleto,1,Loja Física,Goiânia,GO,Concluída
+998,2025-05-04,118,Cliente 118,Mariana Alves,Cadeira,Escritório,10,612.72,20,6127.2,1225.44,4901.76,Cartão de Crédito,7,Loja Física,Brasília,DF,Concluída
+999,2026-01-25,27,Cliente 027,Juliana Rocha,Monitor,Informática,3,1424.72,10,4274.16,427.42,3846.74,PIX,1,Televendas,São Paulo,SP,Concluída
+1000,2026-03-14,262,Cliente 262,Patrícia Gomes,Impressora,Escritório,4,982.46,5,3929.84,196.49,3733.35,PIX,1,Loja Física,Belo Horizonte,MG,Concluída
