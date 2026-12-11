@@ -72,6 +72,24 @@ Script desenvolvido em Python para automatizar o preenchimento de formulários e
 
 ---
 
+### 5. Análise de Dados de Vendas com Pandas
+
+Projeto de análise exploratória de dados utilizando Python e Pandas, com uma base fictícia de 1.000 registros de vendas.
+
+**Análises realizadas:**
+- Faturamento por vendedor e produto
+- Produtos mais vendidos
+- Vendas por categoria e cidade
+- Faturamento mensal
+- Ticket médio
+- Descontos concedidos
+
+**Tecnologias:** Python, Pandas, Jupyter Notebook e Excel
+
+[Ver projeto](./projetos/analise-vendas-pandas)
+
+---
+
 ## Tecnologias e ferramentas
 
 - Python
@@ -80,6 +98,7 @@ Script desenvolvido em Python para automatizar o preenchimento de formulários e
 - Pandas
 - Plotly
 - PyAutoGUI
+- Jupyter Notebook
 - APIs
 - Git e GitHub
 
