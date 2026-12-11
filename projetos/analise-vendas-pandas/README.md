@@ -10,7 +10,7 @@ A base original possui 1.000 registros. Após a filtragem, foram consideradas 92
 
 ## Análises realizadas
 
-O projeto contempla 14 análises:
+O projeto contempla 20 análises:
 
 1. Vendedor com maior faturamento.
 2. Produto mais vendido.
@@ -22,10 +22,16 @@ O projeto contempla 14 análises:
 8. Faturamento por categoria.
 9. Vendas por mês em 2025.
 10. Vendas por mês em 2026.
-11. Ticket médio.
+11. Ticket médio geral.
 12. Vendas por cidade.
 13. Total de descontos concedidos.
 14. Desempenho por vendedor, considerando o ticket médio.
+15. Desempenho por vendedor.
+16. Faturamento por canal de venda.
+17. Faturamento por cidade e canal de venda.
+18. Quantidade de vendas por estado.
+19. Ticket médio por estado.
+20. Participação dos canais no faturamento.
 
 ## Principais resultados
 
@@ -34,7 +40,13 @@ O projeto contempla 14 análises:
 - **Faturamento total:** R$ 7.073.428,12.
 - **Produto com maior faturamento:** Notebook — R$ 1.427.911,28.
 - **Categoria com maior faturamento:** Eletrônicos — R$ 3.359.120,91.
-- **Ticket médio:** R$ 7.638,69.
+- **Ticket médio geral:** R$ 7.638,69.
+- **Maior ticket médio por vendedor:** Rafael Oliveira — R$ 9.393,38.
+- **Canal com maior faturamento:** Marketplace — R$ 1.655.724,19.
+- **Maior faturamento por cidade e canal:** Belém — Loja Física — R$ 290.186,20.
+- **Estado com maior número de vendas:** São Paulo (SP) — 235 vendas.
+- **Estado com maior ticket médio:** Bahia (BA) — R$ 10.565,24.
+- **Canal com maior participação no faturamento:** Marketplace — 23,41%.
 
 ## Tecnologias utilizadas
 
@@ -82,4 +94,6 @@ jupyter notebook
 
 ## Conclusão
 
-O projeto permitiu praticar conceitos de manipulação e análise de dados com Python e Pandas, explorando informações de vendas por meio de filtros, agrupamentos, ordenações e cálculos estatísticos.
+O projeto permitiu praticar conceitos de manipulação e análise de dados com Python e Pandas, explorando informações de vendas por meio de filtros, agrupamentos, ordenações, agregações e cálculos estatísticos.
+
+As análises possibilitaram identificar padrões de faturamento, desempenho de vendedores, produtos de destaque e diferenças entre regiões e canais de venda.

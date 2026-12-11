@@ -75,18 +75,27 @@ Script desenvolvido em Python para automatizar o preenchimento de formulários e
 
 ### 5. Análise de Dados de Vendas com Pandas
 
-Projeto de análise exploratória de dados utilizando Python e Pandas, com uma base fictícia de 1.000 registros de vendas.
+Projeto de análise exploratória de dados desenvolvido com Python e Pandas, utilizando uma base fictícia de 1.000 registros de vendas. Após a preparação e filtragem dos dados, foram consideradas 926 vendas concluídas.
 
 **Análises realizadas:**
-- Faturamento por vendedor
-- Faturamento por produto
-- Produtos mais vendidos
-- Vendas por categoria e cidade
-- Quantidade de produtos vendidos por mês
-- Ticket médio
-- Descontos concedidos
+- Faturamento total e faturamento por vendedor.
+- Produto mais vendido e produto com maior faturamento.
+- Forma de pagamento mais utilizada.
+- Vendedor com maior número de vendas.
+- Quantidade de produtos vendidos por categoria.
+- Faturamento por categoria.
+- Quantidade de produtos vendidos por mês em 2025 e 2026.
+- Ticket médio geral.
+- Quantidade de produtos vendidos por cidade.
+- Total de descontos concedidos.
+- Desempenho dos vendedores por ticket médio.
+- Faturamento por canal de venda.
+- Faturamento por cidade e canal de venda.
+- Quantidade de vendas por estado.
+- Ticket médio por estado.
+- Participação percentual dos canais no faturamento.
 
-**Tecnologias:** Python, Pandas, Jupyter Notebook e Excel
+**Tecnologias:** Python, Pandas, Jupyter Notebook, CSV e Excel.
 
 [Ver projeto](./projetos/analise-vendas-pandas)
 
