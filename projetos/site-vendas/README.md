@@ -61,4 +61,4 @@ A aplicação será aberta no navegador, geralmente no endereço `http://localho
 
 ## Objetivo
 
-Projeto desenvolvido durante os estudos de Python e Streamlit, com o objetivo de praticar manipulação de dados com Pandas, leitura e gravação de arquivos CSV, criação de interfaces web e visual
+Projeto desenvolvido durante os estudos de Python e Streamlit, com o objetivo de praticar manipulação de dados com Pandas, leitura e gravação de arquivos CSV, criação de interfaces web e visualização de dados por meio de gráficos.
